@@ -113,3 +113,4 @@ for image_path in image_paths:
         json.dump(final_results, f_out, indent=4, ensure_ascii=False)
 
 print(f"/n All structured results saved to: {output_json}")
+
