@@ -14,9 +14,9 @@ Please refer to the table below for an overview of the available baselines, thei
 | Model Name | Script Name | Environment File | Source Paper | Hugging Face Repository |
 |-----------|-------------|------------------|--------------|-------------------------|
 | PP-Chart2Table | `chart_pp_chart2table.py` | `env_model_a.yml` | *PaddleOCR 3.0 Technical Report* | [PaddlePaddle/PP-Chart2Table](https://huggingface.co/PaddlePaddle/PP-Chart2Table) |
-| ChartVLM | `Chart_VLM.py` | `env_model_b.yml` | *ChartX & ChartVLM: A Versatile Benchmark and Foundation Model for Complicated Chart Reasoning* | [U4R/ChartVLM-base](https://huggingface.co/U4R/ChartVLM-base) |
+| ChartVLM | `chart_VLM.py` | `env_model_b.yml` | *ChartX & ChartVLM: A Versatile Benchmark and Foundation Model for Complicated Chart Reasoning* | [U4R/ChartVLM-base](https://huggingface.co/U4R/ChartVLM-base) |
 | chart-to-table | `chart_to_table.py` | `env_model_c.yml` | *Do LVLMsUnderstand Charts? Analyzing and Correcting Factual Errors in Chart Captioning* | [khhuang/chart-to-table](https://huggingface.co/khhuang/chart-to-table) |
-| OneChart | `One_Chart.py` | `env_model_c.yml` | *OneChart: Purify the Chart Structural Extraction via One Auxiliary Token* | [kppkkp/OneChart](https://huggingface.co/kppkkp/OneChart/tree/main) |
+| OneChart | `one_Chart.py` | `env_model_c.yml` | *OneChart: Purify the Chart Structural Extraction via One Auxiliary Token* | [kppkkp/OneChart](https://huggingface.co/kppkkp/OneChart/tree/main) |
 | chart-rvr-3b | `chart_RVR.py` | `env_model_c.yml` | *Chart-RVR: Reinforcement Learning with Verifiable Rewards for Explainable Chart Reasoning* | [sanchit97/chart-rvr-3b](https://huggingface.co/sanchit97/chart-rvr-3b) |
 
 ### Notes
