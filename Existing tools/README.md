@@ -4,8 +4,7 @@ This section contains the baseline models used in our experiments.
 For each baseline, we provide the full implementation along with the required parsing steps and environment specifications.
 
 Each baseline includes:
-- The original or adapted model code
-- A parsing/preprocessing step required to run the model
+- The adapted model code w/ a parsing/preprocessing step required to run the model
 - A dedicated environment file to ensure reproducibility
 
 Please refer to the table below for an overview of the available baselines, their corresponding scripts, environments, and original sources.
@@ -20,5 +19,5 @@ Please refer to the table below for an overview of the available baselines, thei
 
 ### Notes
 - Each script assumes that the corresponding environment has been correctly installed.
-- Parsing steps are included either within the main script or as a separate preprocessing module.
+- Parsing steps are included in each script.
 - Hugging Face repositories are referenced to credit the original implementations and configurations used.
