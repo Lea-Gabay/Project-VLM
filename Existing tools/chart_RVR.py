@@ -151,7 +151,6 @@ if os.path.exists(output_json):
 else:
     final_results = {}
 
-imageNbr = 0
 for image_path in image_paths:
     image_file = os.path.basename(image_path)
     if image_file in final_results:
@@ -159,7 +158,6 @@ for image_path in image_paths:
         continue
 
     # Format text and vision input
-    print(f'opened: {imageNbr}')
     image = Image.open(image_path).convert("RGB")
     messages = [
     {
@@ -210,3 +208,4 @@ for image_path in image_paths:
     torch.cuda.empty_cache()
 
 print("Done.")
+
