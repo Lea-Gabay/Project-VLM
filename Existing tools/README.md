@@ -38,7 +38,7 @@ cd Project-VLM
 
 ##### PP-Chart2Table
 ```bash
-cd models/PP-Chart2Table
+cd baseline_models/PP-Chart2Table
 pip install -r requirements.txt
 python run_pp_chart2table.py \
   --image_folder /path/to/images \ 
@@ -47,7 +47,7 @@ python run_pp_chart2table.py \
 
 ##### Chart-to-table
 ```bash
-cd models/Chart-to-table
+cd baseline_models/Chart-to-table
 pip install -r requirements.txt
 python run_chart_to_table.py \
   --image_folder /path/to/images \
@@ -56,7 +56,7 @@ python run_chart_to_table.py \
 
 #####  OneChart
 ```bash
-cd ../OneChart
+cd baseline_models/OneChart
 pip install -r requirements.txt
 python run_onechart.py \
   --image_folder /path/to/images \
@@ -65,7 +65,7 @@ python run_onechart.py \
 
 ##### Chart-RVR 
 ```bash
-cd models/Chart-RVR
+cd baseline_models/Chart-RVR
 pip install -r requirements.txt
 python run_qwen.py \
   --image_folder /path/to/images \
@@ -75,7 +75,7 @@ python run_qwen.py \
 ##### ChartVLM
 ```bash
 git clone https://github.com/U4R/ChartVLM.git
-cd models/ChartVLM
+cd baseline_models/ChartVLM
 pip install -r requirements.txt
 python run_chartvlm.py \
   --image_folder /path/to/images \
