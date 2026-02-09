@@ -42,15 +42,11 @@ python run_chartvlm.py \
   --output_json chartvlm_results.json
 
   ```bash
-# ====================================================
-# 🚀 How to Run Each Model (all commands in one block)
-# ====================================================
 
-# ------------------------------
-# Common Setup (once)
-# ------------------------------
-git clone https://github.com/your-username/your-repo.git
-cd your-repo
+git clone https://github.com/Lea-Gabay/Project-VLM.git
+
+cd Project-VLM
+```
 
 # Create and activate virtual environment
 python -m venv venv
