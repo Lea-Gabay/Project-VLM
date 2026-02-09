@@ -36,32 +36,14 @@ cd Project-VLM
 
 ##### PP-Chart2Table
 ```bash
-cd models/pp_chart2table
+cd models/PP-Chart2Table
 pip install -r requirements.txt
 python run_pp_chart2table.py \
   --image_folder /path/to/images \ 
   --output_json pp_chart2table_results.json
 ```
 
-##### Chart-RVR 
-```bash
-cd models/Chart-RVR
-pip install -r requirements.txt
-python run_qwen.py \
-  --image_folder /path/to/images \
-  --output_json qwen_results.json
-```
-
-#####  OneChart
-```bash
-cd ../onechart
-pip install -r requirements.txt
-python run_onechart.py \
-  --image_folder /path/to/images \
-  --output_json onechart_results.json
-```
-
-#### Chart-to-table
+##### Chart-to-table
 ```bash
 cd models/Chart-to-table
 pip install -r requirements.txt
@@ -70,15 +52,13 @@ python run_chart_to_table.py \
   --output_json chart_to_table_results.json
 ```
 
-
-#### ChartVLM
+#####  OneChart
 ```bash
-git clone https://github.com/U4R/ChartVLM.git
-cd models/chartvlm
+cd ../OneChart
 pip install -r requirements.txt
-python run_chartvlm.py \
+python run_onechart.py \
   --image_folder /path/to/images \
-  --output_json chartvlm_results.json
+  --output_json onechart_results.json
 ```
 
 ##### Chart-RVR 
@@ -89,6 +69,18 @@ python run_qwen.py \
   --image_folder /path/to/images \
   --output_json qwen_results.json
 ```
+
+#### ChartVLM
+```bash
+git clone https://github.com/U4R/ChartVLM.git
+cd models/ChartVLM
+pip install -r requirements.txt
+python run_chartvlm.py \
+  --image_folder /path/to/images \
+  --output_json chartvlm_results.json
+```
+
+
 
 
 ### Important Considerations
