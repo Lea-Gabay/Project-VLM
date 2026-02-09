@@ -25,7 +25,9 @@ Please refer to the table below for an overview of the available baselines, thei
 - Hugging Face repositories are referenced to credit the original implementations and configurations used.
 
 
-### How to run each model:
+### How to run each model?
+
+Firstly, this repo should be cloned, for the files here presented to be accessible!
 
 ```bash
 
@@ -70,7 +72,7 @@ python run_qwen.py \
   --output_json qwen_results.json
 ```
 
-#### ChartVLM
+##### ChartVLM
 ```bash
 git clone https://github.com/U4R/ChartVLM.git
 cd models/ChartVLM
