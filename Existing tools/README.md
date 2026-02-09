@@ -41,5 +41,86 @@ python run_chartvlm.py \
   --image_folder /path/to/images \
   --output_json chartvlm_results.json
 
+  ```bash
+# ====================================================
+# 🚀 How to Run Each Model (all commands in one block)
+# ====================================================
+
+# ------------------------------
+# Common Setup (once)
+# ------------------------------
+git clone https://github.com/your-username/your-repo.git
+cd your-repo
+
+# Create and activate virtual environment
+python -m venv venv
+source venv/bin/activate   # Linux / macOS
+venv\Scripts\activate      # Windows
+
+# ------------------------------
+# Donut (chart-to-table)
+# ------------------------------
+# No external repository needed
+cd models/donut
+pip install -r requirements.txt
+python run_donut.py \
+  --image_folder /path/to/images \
+  --output_json donut_results.json
+
+# ------------------------------
+# Qwen / Chart-RVR
+# ------------------------------
+# No external repository needed
+cd ../qwen_rvr
+pip install -r requirements.txt
+python run_qwen.py \
+  --image_folder /path/to/images \
+  --output_json qwen_results.json
+
+# ------------------------------
+# PP-Chart2Table
+# ------------------------------
+# No external repository needed
+cd ../pp_chart2table
+pip install -r requirements.txt
+python run_pp.py \
+  --image_folder /path/to/images \
+  --output_json pp_results.json
+
+# ------------------------------
+# OneChart
+# ------------------------------
+# No external repository needed
+cd ../onechart
+pip install -r requirements.txt
+python run_onechart.py \
+  --image_folder /path/to/images \
+  --output_json onechart_results.json
+
+# ------------------------------
+# ChartVLM (requires cloning)
+# ------------------------------
+# Clone the official repository
+cd ../chartvlm
+git clone https://github.com/U4R/ChartVLM.git
+# Make sure tools/ChartVLM path is accessible
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Run ChartVLM
+python run_chartvlm.py \
+  --image_folder /path/to/images \
+  --output_json chartvlm_results.json
+
+# ------------------------------
+# Notes
+# ------------------------------
+# - Each model has its own requirements.txt
+# - Only ChartVLM requires cloning an external repository
+# - Python 3.9+ recommended
+# - CUDA-enabled GPU recommended for best performance
+
+
 
 
