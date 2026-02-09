@@ -90,16 +90,15 @@ python run_qwen.py \
   --output_json qwen_results.json
 ```
 
-# ------------------------------
-# Notes
-# ------------------------------
-# - Each model has its own requirements.txt, so an environment should be created for each model
-# - Only ChartVLM requires cloning an external repository
-# - Python 3.9+ recommended
-# - CUDA-enabled GPU recommended for best performance
-# - OneChart only runs on Linux systems
 
-## Additional files
+### Important Considerations
+ - Each model has its own requirements.txt, so an environment should be created for each model
+ - Only ChartVLM requires cloning an external repository
+ - Python 3.9+ recommended
+ - CUDA-enabled GPU recommended for best performance
+ - OneChart only runs on Linux systems
+
+##### Additional files
 - An additional file is presented in this section for post-processing, just for cases where the final JSON contains some NA values.
 
 
