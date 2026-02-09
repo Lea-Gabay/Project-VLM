@@ -23,3 +23,23 @@ Please refer to the table below for an overview of the available baselines, thei
 - Each script assumes that the corresponding environment has been correctly installed.
 - Parsing steps are included in each script.
 - Hugging Face repositories are referenced to credit the original implementations and configurations used.
+
+
+### How to run each model:
+
+###### Chart-RVR 
+cd models/qwen_rvr
+pip install -r requirements.txt
+python run_qwen.py \
+  --image_folder /path/to/images \
+  --output_json qwen_results.json
+
+git clone https://github.com/U4R/ChartVLM.git
+cd models/chartvlm
+pip install -r requirements.txt
+python run_chartvlm.py \
+  --image_folder /path/to/images \
+  --output_json chartvlm_results.json
+
+
+
