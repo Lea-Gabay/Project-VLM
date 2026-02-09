@@ -30,7 +30,6 @@ Please refer to the table below for an overview of the available baselines, thei
 Firstly, this repo should be cloned, for the files here presented to be accessible!
 
 ```bash
-
 git clone https://github.com/Lea-Gabay/Project-VLM.git
 
 cd Project-VLM
@@ -94,6 +93,13 @@ python run_chartvlm.py \
 
 ##### Additional files
 - An additional file is presented in this section for post-processing, just for cases where the final JSON contains some NA values.
+
+```bash
+cd baseline_models
+python clean_chart_json.py \
+  --input_json /path/to/test.json  \
+  --output_json /path/to/test_clean.json
+```
 
 
 
