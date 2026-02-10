@@ -1,6 +1,6 @@
-# Scatter Plot Labeling Tool
+# Literature charts annotator
 
-A GUI-based tool for annotating scatter plots with precise coordinate mapping. This tool helps you digitize scatter plot data by calibrating axes and clicking on data points.
+A GUI-based tool for annotating scatter plots with precise coordinate mapping. This tool helps to annotate all literature charts by calibrating axes and clicking on data points.
 
 ## Features
 
@@ -86,6 +86,7 @@ For each image, you'll calibrate both axes:
 
 **X Axis:**
 1. Click 2 points on the X axis (left to right)
+   <img width="718" height="395" alt="Screenshot 2026-02-10 115139" src="https://github.com/user-attachments/assets/5820523a-2b64-4bc9-a58a-d11b595e2584" />
 2. Enter the real data values for each point
 
 **Y Axis:**
@@ -126,12 +127,12 @@ Results are automatically saved after each image is completed.
 {
   "plot1.png": {
     "Series 1": {
-      "Temperature": [10.5, 20.3, 30.7],
-      "Pressure": [1.2, 2.4, 3.6]
+      "x axis title": [x_1, x_2, x_3, ...],
+      "y axis title": [y_1, y_2, y_3, ...]
     },
     "Series 2": {
-      "Temperature": [15.0, 25.0, 35.0],
-      "Pressure": [1.5, 2.5, 3.5]
+      "x axis title": [x_1, x_2, x_3, ...],
+      "y axis title": [y_1, y_2, y_3, ...]
     }
   }
 }
@@ -182,3 +183,9 @@ Results are automatically saved after each image is completed.
 - Ensure reference points are selected accurately
 - Verify that data values entered match the axis labels
 - Check that reference points span a significant portion of the axis
+- 
+
+### Future Updates
+
+- Handling 3 axes;
+- Handling log scale.
