@@ -91,27 +91,60 @@ For each image, you'll calibrate both axes:
   <img
     src="https://github.com/user-attachments/assets/d2cb32fc-ed3c-41ac-a599-ef0c1d271129"
     alt="GUI annotation interface"
-    width="250"
+    width="200"
   />
 </p>
 
-
-   
 3. Enter the real data values for each point
+
+<p align="center">
+  <img
+      src="https://github.com/user-attachments/assets/00a426c5-2395-4d69-af0b-517379063c86" 
+      alt="GUI annotation interface"
+      width="200"
+  />
+</p>
 
 **Y Axis:**
 1. Click 2 points on the Y axis (bottom to top)
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/2896071c-fe55-472a-9ce8-80aef9b770ac"
+    alt="GUI annotation interface"
+    width="200"
+  />
+</p>
+
 2. Enter the real data values for each point
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/e946f2fc-1d3f-4e46-8479-bfb12b8883ae" 
+    alt="GUI annotation interface"
+    width="200"
+  />
+</p>
 
 ### 2. Axis Names
 
 Enter the names for X and Y axes (e.g., "Temperature", "Pressure")
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/db1efcd1-f006-4257-a8ae-3b40457844ec"
+    alt="GUI annotation interface"
+    width="200"
+  />
+</p>
 
 ### 3. Series Labeling
 
 For each data series in the plot:
 1. Enter a series name (or Cancel to finish)
+
+<img width="2212" height="2251" alt="Screenshot 2026-02-10 114848" src="https://github.com/user-attachments/assets/dc987d85-bb26-4414-8817-caab993e35e3" />
+
 2. Click on each data point in the series
+<img width="2287" height="2284" alt="Screenshot 2026-02-10 115024" src="https://github.com/user-attachments/assets/a92d000e-d213-4e74-8f17-713eff263314" />
+
 3. Press `u` to undo the last point
 4. Press `ESC` when done with the series
 
