@@ -58,6 +58,9 @@ scatter_plot_labeler/
 ### Basic Usage
 
 ```bash
+
+git clone https://github.com/Lea-Gabay/Project-VLM.git
+cd Project-VLM/annotator
 python scatter_plot_labeler.py --image_folder ./plots
 ```
 
@@ -199,14 +202,14 @@ Results are automatically saved after each image is completed.
 {
   "plot1.png": {
     "reference": {
-      "x_pixels": [[50, 400], [450, 400]],
-      "x_data": [0, 100],
-      "y_pixels": [[50, 400], [50, 50]],
-      "y_data": [0, 10]
+      "x_pixels": [[px_a, py_a], [px_b, py_a]],
+      "x_data": [x_a, x_b],
+      "y_pixels": [[px_a, py_a], [px_a, py_b]]],
+      "y_data": [y_a, y_b]
     },
     "series": {
       "Series 1": {
-        "pixel_points": [[100, 350], [200, 300], [300, 250]]
+        "pixel_points": [[px_1, py_1], [px_2, py_2], [px_3, py_3]]
       }
     }
   }
