@@ -140,10 +140,22 @@ Enter the names for X and Y axes (e.g., "Temperature", "Pressure")
 For each data series in the plot:
 1. Enter a series name (or Cancel to finish)
 
-<img width="2212" height="2251" alt="Screenshot 2026-02-10 114848" src="https://github.com/user-attachments/assets/dc987d85-bb26-4414-8817-caab993e35e3" />
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/dc987d85-bb26-4414-8817-caab993e35e3"
+    alt="GUI annotation interface"
+    width="300"
+  />
+</p>
 
 2. Click on each data point in the series
-<img width="2287" height="2284" alt="Screenshot 2026-02-10 115024" src="https://github.com/user-attachments/assets/a92d000e-d213-4e74-8f17-713eff263314" />
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/a92d000e-d213-4e74-8f17-713eff263314"
+    alt="GUI annotation interface"
+    width="300"
+  />
+</p>
 
 3. Press `u` to undo the last point
 4. Press `ESC` when done with the series
