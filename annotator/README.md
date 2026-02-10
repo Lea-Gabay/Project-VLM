@@ -228,7 +228,6 @@ Results are automatically saved after each image is completed.
 
 ### Image Not Displaying
 
-- Check that the image file is valid and not corrupted
 - Supported formats: PNG, JPG, JPEG, TIFF, BMP
 
 ### Dialog Not Appearing
