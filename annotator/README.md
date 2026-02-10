@@ -11,7 +11,6 @@ A GUI-based tool for annotating scatter plots with precise coordinate mapping. T
 - **Resume Capability**: Skip to a specific image to resume interrupted work
 - **Auto-resize**: Automatically resizes large images for better visibility
 - **Scale Correction**: Automatically converts display coordinates to original image coordinates for accurate pixel tracking
-- **Centered Display**: Image window automatically centers on screen for comfortable viewing
 
 ## Installation
 
@@ -34,21 +33,15 @@ pip install opencv-python numpy
 scatter_plot_labeler/
 ├── scatter_plot_labeler.py       # Main entry point
 ├── labeling/
-│   ├── __init__.py
-│   ├── workflow.py               # Main workflow orchestration
-│   ├── ui/
-│   │   ├── __init__.py
+│   ├── workflow.py
+│   └── series_labeler.py    # Series point collection
+├── display
 │   │   ├── dialogs.py           # Tkinter dialog management
 │   │   └── image_display.py     # OpenCV image display
 │   ├── calibration/
-│   │   ├── __init__.py
 │   │   ├── axis_calibrator.py   # Axis calibration logic
 │   │   └── coordinate_converter.py  # Pixel-to-data conversion
-│   ├── labeling/
-│   │   ├── __init__.py
-│   │   └── series_labeler.py    # Series point collection
 │   └── utils/
-│       ├── __init__.py
 │       └── file_utils.py        # File I/O utilities
 └── README.md
 ```
