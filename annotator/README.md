@@ -87,11 +87,14 @@ For each image, you'll calibrate both axes:
 **X Axis:**
 1. Click 2 points on the X axis (left to right)
 
-<img
-  src="https://github.com/user-attachments/assets/5820523a-2b64-4bc9-a58a-d11b595e2584"
-  alt="GUI annotation interface"
-  width="400"
-/>
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/d2cb32fc-ed3c-41ac-a599-ef0c1d271129"
+    alt="GUI annotation interface"
+    width="250"
+  />
+</p>
+
 
    
 3. Enter the real data values for each point
