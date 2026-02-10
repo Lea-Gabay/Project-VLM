@@ -7,11 +7,11 @@ import json
 from pathlib import Path
 from typing import Optional
 
-from dialogs import DialogManager
-from image_display import ImageDisplay
-from axis_calibrator import AxisCalibrator
-from series_labeler import SeriesLabeler
-from file_utils import get_image_files, load_json, save_json
+from display.dialogs import DialogManager
+from display.image_display import ImageDisplay
+from calibration.axis_calibrator import AxisCalibrator
+from labeling.series_labeler import SeriesLabeler
+from utils.file_utils import get_image_files, load_json, save_json
 
 
 class LabelingWorkflow:
