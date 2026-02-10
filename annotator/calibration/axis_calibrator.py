@@ -4,7 +4,7 @@ Axis calibration for scatter plot coordinate mapping.
 
 from typing import List, Tuple, Dict
 from image_display import ImageDisplay
-from dialogs import DialogManager
+from display.dialogs import DialogManager
 
 
 class AxisCalibrator:
