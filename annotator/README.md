@@ -1,0 +1,184 @@
+# Scatter Plot Labeling Tool
+
+A GUI-based tool for annotating scatter plots with precise coordinate mapping. This tool helps you digitize scatter plot data by calibrating axes and clicking on data points.
+
+## Features
+
+- **Axis Calibration**: Define reference points to map pixel coordinates to real data values
+- **Multiple Series**: Label multiple data series in a single plot
+- **Interactive UI**: Click-based point selection with undo functionality
+- **Dual Output**: Saves both pixel coordinates and converted data coordinates
+- **Resume Capability**: Skip to a specific image to resume interrupted work
+- **Auto-resize**: Automatically resizes large images for better visibility
+- **Scale Correction**: Automatically converts display coordinates to original image coordinates for accurate pixel tracking
+- **Centered Display**: Image window automatically centers on screen for comfortable viewing
+
+## Installation
+
+### Requirements
+
+- Python 3.7+
+- OpenCV
+- NumPy
+- tkinter (usually comes with Python)
+
+Install dependencies:
+
+```bash
+pip install opencv-python numpy
+```
+
+## Project Structure
+
+```
+scatter_plot_labeler/
+├── scatter_plot_labeler.py       # Main entry point
+├── labeling/
+│   ├── __init__.py
+│   ├── workflow.py               # Main workflow orchestration
+│   ├── ui/
+│   │   ├── __init__.py
+│   │   ├── dialogs.py           # Tkinter dialog management
+│   │   └── image_display.py     # OpenCV image display
+│   ├── calibration/
+│   │   ├── __init__.py
+│   │   ├── axis_calibrator.py   # Axis calibration logic
+│   │   └── coordinate_converter.py  # Pixel-to-data conversion
+│   ├── labeling/
+│   │   ├── __init__.py
+│   │   └── series_labeler.py    # Series point collection
+│   └── utils/
+│       ├── __init__.py
+│       └── file_utils.py        # File I/O utilities
+└── README.md
+```
+
+## Usage
+
+### Basic Usage
+
+```bash
+python scatter_plot_labeler.py --image_folder ./plots
+```
+
+### Advanced Options
+
+```bash
+python scatter_plot_labeler.py \
+    --image_folder ./plots \
+    --json_save_path ./output/annotations.json \
+    --pixel_save_path ./output/pixels.json \
+    --start_image plot_005.png
+```
+
+### Arguments
+
+- `--image_folder` (required): Folder containing scatter plot images to annotate
+- `--json_save_path` (optional): Path to save data coordinate annotations (default: `<image_folder>/annotations.json`)
+- `--pixel_save_path` (optional): Path to save pixel coordinate annotations (default: `<image_folder>/pixel_coordinates.json`)
+- `--start_image` (optional): Image filename to start from (skips earlier images, useful for resuming)
+
+## Workflow
+
+### 1. Axis Calibration
+
+For each image, you'll calibrate both axes:
+
+**X Axis:**
+1. Click 2 points on the X axis (left to right)
+2. Enter the real data values for each point
+
+**Y Axis:**
+1. Click 2 points on the Y axis (bottom to top)
+2. Enter the real data values for each point
+
+### 2. Axis Names
+
+Enter the names for X and Y axes (e.g., "Temperature", "Pressure")
+
+### 3. Series Labeling
+
+For each data series in the plot:
+1. Enter a series name (or Cancel to finish)
+2. Click on each data point in the series
+3. Press `u` to undo the last point
+4. Press `ESC` when done with the series
+
+Repeat for all series, then press Cancel when all series are labeled.
+
+### 4. Auto-Save
+
+Results are automatically saved after each image is completed.
+
+## Keyboard Controls
+
+- **ESC**: 
+  - During axis calibration: Undo last reference point
+  - During series labeling: Finish current series
+- **u**: Undo last point (during series labeling)
+- **Ctrl+C**: Stop the program (progress is saved)
+
+## Output Format
+
+### Data Coordinates (`annotations.json`)
+
+```json
+{
+  "plot1.png": {
+    "Series 1": {
+      "Temperature": [10.5, 20.3, 30.7],
+      "Pressure": [1.2, 2.4, 3.6]
+    },
+    "Series 2": {
+      "Temperature": [15.0, 25.0, 35.0],
+      "Pressure": [1.5, 2.5, 3.5]
+    }
+  }
+}
+```
+
+### Pixel Coordinates (`pixel_coordinates.json`)
+
+```json
+{
+  "plot1.png": {
+    "reference": {
+      "x_pixels": [[50, 400], [450, 400]],
+      "x_data": [0, 100],
+      "y_pixels": [[50, 400], [50, 50]],
+      "y_data": [0, 10]
+    },
+    "series": {
+      "Series 1": {
+        "pixel_points": [[100, 350], [200, 300], [300, 250]]
+      }
+    }
+  }
+}
+```
+
+## Tips
+
+1. **Choose Clear Reference Points**: Select axis tick marks or grid intersections for calibration
+2. **Work Systematically**: Label series in a consistent order across images
+3. **Use Start Image**: If interrupted, use `--start_image` to resume from where you left off
+4. **Check Coordinates**: The terminal displays converted coordinates as you click points
+5. **Undo Liberally**: Don't hesitate to use `u` or `ESC` to fix mistakes
+
+## Troubleshooting
+
+### Image Not Displaying
+
+- Check that the image file is valid and not corrupted
+- Supported formats: PNG, JPG, JPEG, TIFF, BMP
+
+### Dialog Not Appearing
+
+- Make sure tkinter is installed (`python -m tkinter` should open a test window)
+- On Linux, you may need: `sudo apt-get install python3-tk`
+
+### Coordinate Conversion Issues
+
+- Ensure reference points are selected accurately
+- Verify that data values entered match the axis labels
+- Check that reference points span a significant portion of the axis
