@@ -86,7 +86,7 @@ For each image, you'll calibrate both axes:
 
 **X Axis:**
 1. Click 2 points on the X axis (left to right)
-   <img width="718" height="395" alt="Screenshot 2026-02-10 115139" src="https://github.com/user-attachments/assets/5820523a-2b64-4bc9-a58a-d11b595e2584" />
+   <img width="300" height="165" alt="Screenshot 2026-02-10 115139" src="https://github.com/user-attachments/assets/5820523a-2b64-4bc9-a58a-d11b595e2584" />
 2. Enter the real data values for each point
 
 **Y Axis:**
