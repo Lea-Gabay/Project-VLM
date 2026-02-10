@@ -54,13 +54,13 @@ scatter_plot_labeler/
 ```
 
 ## Usage
-
+```bash
+git clone https://github.com/Lea-Gabay/Project-VLM.git
+cd Project-VLM/annotator
+```
 ### Basic Usage
 
 ```bash
-
-git clone https://github.com/Lea-Gabay/Project-VLM.git
-cd Project-VLM/annotator
 python scatter_plot_labeler.py --image_folder ./plots
 ```
 
