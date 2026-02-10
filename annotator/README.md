@@ -86,8 +86,15 @@ For each image, you'll calibrate both axes:
 
 **X Axis:**
 1. Click 2 points on the X axis (left to right)
-   <img width="300" height="165" alt="Screenshot 2026-02-10 115139" src="https://github.com/user-attachments/assets/5820523a-2b64-4bc9-a58a-d11b595e2584" />
-2. Enter the real data values for each point
+
+<img
+  src="https://github.com/user-attachments/assets/5820523a-2b64-4bc9-a58a-d11b595e2584"
+  alt="GUI annotation interface"
+  width="400"
+/>
+
+   
+3. Enter the real data values for each point
 
 **Y Axis:**
 1. Click 2 points on the Y axis (bottom to top)
@@ -183,9 +190,9 @@ Results are automatically saved after each image is completed.
 - Ensure reference points are selected accurately
 - Verify that data values entered match the axis labels
 - Check that reference points span a significant portion of the axis
-- 
-
+  
 ### Future Updates
 
-- Handling 3 axes;
-- Handling log scale.
+- [ ] Handling 3 axes
+- [ ] Handling log scale
+
