@@ -3,7 +3,7 @@ Axis calibration for scatter plot coordinate mapping.
 """
 
 from typing import List, Tuple, Dict
-from image_display import ImageDisplay
+from display.image_display import ImageDisplay
 from display.dialogs import DialogManager
 
 
