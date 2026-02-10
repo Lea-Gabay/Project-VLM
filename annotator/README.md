@@ -30,7 +30,7 @@ pip install opencv-python numpy
 ## Project Structure
 
 ```
-scatter_plot_labeler/
+annotator/
 ├── scatter_plot_labeler.py       # Main entry point
 ├── labeling/
 │   ├── workflow.py
@@ -38,11 +38,11 @@ scatter_plot_labeler/
 ├── display
 │   │   ├── dialogs.py           # Tkinter dialog management
 │   │   └── image_display.py     # OpenCV image display
-│   ├── calibration/
-│   │   ├── axis_calibrator.py   # Axis calibration logic
-│   │   └── coordinate_converter.py  # Pixel-to-data conversion
-│   └── utils/
-│       └── file_utils.py        # File I/O utilities
+├── calibration/
+│   ├── axis_calibrator.py   # Axis calibration logic
+|   └── coordinate_converter.py  # Pixel-to-data conversion
+└── utils/
+|    └── file_utils.py        # File I/O utilities
 └── README.md
 ```
 
