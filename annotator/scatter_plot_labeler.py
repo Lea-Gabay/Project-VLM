@@ -13,7 +13,7 @@ Press Ctrl+C to stop - all labeled images will be saved.
 
 import argparse
 from pathlib import Path
-from workflow import LabelingWorkflow
+from labeling.workflow import LabelingWorkflow
 
 
 def parse_arguments():
