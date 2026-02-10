@@ -4,8 +4,8 @@ Series labeling for scatter plot data points.
 
 from typing import List, Tuple, Dict
 from image_display import ImageDisplay
-from dialogs import DialogManager
-from coordinate_converter import CoordinateConverter
+from display.dialogs import DialogManager
+from calibration.coordinate_converter import CoordinateConverter
 
 
 class SeriesLabeler:
