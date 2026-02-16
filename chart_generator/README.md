@@ -87,12 +87,15 @@ The project requires:
 
 - **matplotlib** - Plot generation and styling
 - **numpy** - Numerical computations
-- **Python 3.6+** - Standard library
+- **scipy** - Scientific computing tools
+- **scikit-learn** - Machine learning utilities
+- **pillow** - Image processing
+- **Python 3.8+** - Standard library
 
 Install dependencies:
 
 ```bash
-pip install matplotlib numpy
+pip install numpy scipy scikit-learn matplotlib pillow
 ```
 
 ## Module Reference
@@ -106,8 +109,11 @@ Handles axis label generation and text positioning. Loads labels from JSON and a
 ### `math_utils.py`
 Mathematical utilities for data generation and transformations.
 
+**Note:** for the points generation, different functions were considered, and the plotting function can handle all these functions with minimal adjustments. Namely, using the function "points_generator_lit_based", this functiom generate points based on the typical trends found in catalysis according to previous studies "Extracting kinetic information in catalysis: an automated tool for the exploration of small data", P. S. F. Mendes, J. React. Chem. Eng, 2022, 7, 142-155. 
+Some of the functions receive a range of x and y, and generate points only on this range for realistic output, e.g., the y being a percentage and having points between -1000 and -200.
+
 ### `style_utils.py`
-Visual styling utilities including font size selection and color management.
+Visual styling utilities, including font size selection and color management.
 
 **Key functions:**
 - `choose_font_size()` - Select a random font size from available options
@@ -167,5 +173,6 @@ configs['max_perc_overlap'] = 20  # More strict overlap prevention
 
 - Figures are generated with randomized characteristics within the defined ranges
 - The fixed seed ensures reproducible results for testing and validation
-- Labels are sourced from `Resources/processed_real_labels.json` for realistic axis names
+- Labels are sourced from `Resources/processed_real_labels.json` for realistic axis names and axes limits, which came from the annotated images.
+- Labels can also be sourced from `Resources/merged_catalysis.json`, where typical catalysis terms, expression terms, symbols, greek symbols, units, molecular names, reaction mechanisms, reaction types, and descriptors were asked to different LLMs and aggregated into a single JSON file.
 - All numerical ranges are inclusive
