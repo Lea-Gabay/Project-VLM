@@ -482,6 +482,55 @@ Noise:
 y_{noise} \sim \mathcal{N}(0, \sigma^2), \quad \sigma \sim U(0.5, 1.0)
 ```
 
-# Literature-based example
+# Literature-Based Example
 
-To generate this example we base our knowledge 
+This example was developed based on a statistical analysis of the real dataset. The analysis was conducted using the data provided in data.json together with the associated Python script. These resources were used to estimate the statistical distributions of key dataset features and to generate a synthetic dataset with similar structural properties.
+
+The generated dataset was then quantitatively compared with the original dataset using distribution fitting (based on SSE) and visually inspected through comparative plots.
+
+1. Distribution Fitting Results
+Feature	Best-Fit Distribution	Parameters	SSE
+Number of Series	Normal	μ = 3.37, σ = 1.53	0.745635209
+Max Points per Series	Log-Normal	s = 0.562, loc = -0.196, scale = 7.81	0.009085211
+Total Points	Log-Normal	s = 0.788, loc = 0.178, scale = 20.7	7.37893E-05
+Percentage of Overlap	Gamma	a = 0.447, scale = 15.9	0.008769583
+Original Width	Normal	μ = 600, σ = 146	5.40246E-06
+Original Height	Log-Normal	s ≈ 0	6.15642E-06
+Resolution	Normal	μ = 2.54e+05, σ = 8.57e+04	7.58721E-12
+Ratio	Log-Normal	s = 0.168, scale = 1.53	1.994798862
+Minimum Dimension	Normal	μ = 455, σ = 84.8	4.81756E-06
+2. Statistical Characterization of the Original Dataset
+<div align="center"> <img src="https://github.com/user-attachments/assets/d7901cb4-e644-4fdc-ae79-c4ad57303f70" width="45%" /> <img src="https://github.com/user-attachments/assets/0201025f-a1c0-4626-9f96-e427a4efc8d8" width="45%" />
+
+Figure 1. Distribution analysis of key structural features of the original dataset.
+
+<br> <img src="https://github.com/user-attachments/assets/74e839e4-e006-46f2-8cbc-3cd6e48b05da" width="45%" /> <img src="https://github.com/user-attachments/assets/aa484bdd-9241-4706-b71a-980a895ee72a" width="45%" />
+
+Figure 2. Fitted probability distributions for dataset attributes.
+
+<br> <img src="https://github.com/user-attachments/assets/702f2ad0-9092-4805-a76c-183a63be64a5" width="45%" /> <img src="https://github.com/user-attachments/assets/497e0071-1f8e-4cbd-920d-54fba7035286" width="45%" />
+
+Figure 3. Goodness-of-fit evaluation and error analysis.
+
+<br> <img src="https://github.com/user-attachments/assets/2269ee5f-1e02-47b3-94bc-d1124b9e1e7d" width="90%" />
+
+Figure 4. Summary visualization of fitted statistical models.
+
+</div>
+3. Comparison Between Original and Synthetic Datasets
+
+To validate the synthetic data generation process, the distributions of both datasets were compared visually.
+
+<div align="center"> <img src="https://github.com/user-attachments/assets/499400c3-fb06-425d-af2b-444c4193de2f" width="45%" /> <img src="https://github.com/user-attachments/assets/6f72ebf0-581c-4d1e-83a8-d0e44aaa7369" width="45%" />
+
+Figure 5. Trend-line percentage and total points comparison.
+
+<br> <img src="https://github.com/user-attachments/assets/23ebb265-7cb5-4658-bc9b-01eda4264b36" width="45%" /> <img src="https://github.com/user-attachments/assets/69a17f26-cfe5-473e-abd7-27f3b1e828a9" width="45%" />
+
+Figure 6. Scale and resolution comparison.
+
+<br> <img src="https://github.com/user-attachments/assets/2d342c32-ba0c-47c3-b253-db7b60ea5f6d" width="45%" /> <img src="https://github.com/user-attachments/assets/0fc18262-5049-4b7f-b916-fc46c4cec60d" width="45%" />
+
+Figure 7. Ratio and overlap percentage comparison.
+
+</div>
