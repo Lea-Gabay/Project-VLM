@@ -2,11 +2,11 @@ import matplotlib.pyplot as plt
 import numpy as np
 import random
 
-import labelsandtext_utils as lt
-import path_utils as p
-import style_utils as s
+import utils.labelsandtext_utils as lt
+import utils.path_utils as p
+import utils.style_utils as s
 
-import math_utils as m
+import utils.math_utils as m
 
 SEED = 5  # escolhe um número fixo
 np.random.seed(SEED)
@@ -98,4 +98,5 @@ def generate_series_data(configs):
         "x_max": x_max,
         "y_min": y_min,
         "y_max": y_max,
+
     }
