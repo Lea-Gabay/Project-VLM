@@ -5,6 +5,8 @@ A Python tool for generating synthetic annotated figures with configurable plot 
 ## Quick Start
 
 ```bash
+cd chart_generator
+
 python main.py
 ```
 
