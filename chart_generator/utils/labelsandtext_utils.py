@@ -1,9 +1,9 @@
 import numpy as np
 import random
 
-import labelsandtext_utils as lt
-import math_utils as m
-import style_utils as s
+import utils.labelsandtext_utils as lt
+import utils.math_utils as m
+import utils.style_utils as s
 
 SEED = 5  
 np.random.seed(SEED)
@@ -279,4 +279,5 @@ def format_equation2(params, trend_type="linear"):
 def random_plot_letter():
     """Pick a random subplot letter label."""
     return random.choice(["A)", "B)", "C)", "D)", "E)", "F)", "a)", "b)", "c)","d)","A.", "B.", "C.", "D.", "E.", "F.", "a.", "b.", "c.","d."])
+
 
