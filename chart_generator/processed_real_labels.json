@@ -1,0 +1,4309 @@
+[
+    {
+        "image": "10.1039_c5dt05002b_Figure6_a.tiff",
+        "series": [
+            "MIL-53(Fe)",
+            "FeMOF-71",
+            "FeMOF-31",
+            "FeMOF-11",
+            "FeMOF-13",
+            "FeMOF-17",
+            "Fe(BDC)(DMF,F)"
+        ],
+        "axes": [
+            "Time/min",
+            "Phenol conversion/%"
+        ],
+        "x_min": -1.08,
+        "x_max": 180.36,
+        "y_min": 0.33,
+        "y_max": 91.87
+    },
+    {
+        "image": "10.1021-ef050085v_Figure8.tiff",
+        "series": [
+            "350°C (34% C23= Conv)",
+            "355°C (50% C23+ Conv)",
+            "360°C (84% C23+ Conv)"
+        ],
+        "axes": [
+            "Carbon number",
+            "ln($\\mathdefault{C_C-No}$ in/$\\mathdefault{C_C-No}$ out)*LHSV, h-1"
+        ],
+        "x_min": 39.6594427244582,
+        "x_max": 80.24767801857585,
+        "y_min": 0.38786279683377306,
+        "y_max": 2.3984168865435356
+    },
+    {
+        "image": "10.1021-acscatal.6b02833_Figure8_a.tiff",
+        "series": [
+            "$\\mathdefault{MNO_2}$ nanosheet (dry air)",
+            "$\\mathdefault{MNO_2}$ nanowire (dry air)",
+            "3D-$\\mathdefault{MNO_2}$ (dry air)",
+            "$\\mathdefault{MNO_2}$ nanosheet (humid air)",
+            "$\\mathdefault{MNO_2}$ nanowire (humid air)",
+            "3D-$\\mathdefault{MNO_2}$ (humid air)"
+        ],
+        "axes": [
+            "Temperature (°C)",
+            "HCHO conversion (%)"
+        ],
+        "x_min": 25.724508050089447,
+        "x_max": 181.00178890876566,
+        "y_min": 0.5571030640668524,
+        "y_max": 101.39275766016713
+    },
+    {
+        "image": "10.1002-smll.202102496_Figure4_h.tiff",
+        "series": [
+            "Ru@CDs",
+            "CDs -400",
+            "Ru powder"
+        ],
+        "axes": [
+            "Scan rate (mV s⁻¹)",
+            "Δj (mA cm⁻²)"
+        ],
+        "x_min": 11.48,
+        "x_max": 120.33,
+        "y_min": 0.09,
+        "y_max": 30.09
+    },
+    {
+        "image": "10.1002-chem.201300245_Figure6.tiff",
+        "series": [
+            "ZSM-5",
+            "ZSM-5-SM",
+            "ZSM-5-ODM",
+            "Al-MCM-41"
+        ],
+        "axes": [
+            "Reaction time / h",
+            "Conversion / %"
+        ],
+        "x_min": 0.96,
+        "x_max": 8.06,
+        "y_min": 12.22,
+        "y_max": 75.45
+    },
+    {
+        "image": "10.1021-acs.accounts.8b00403_Figure8_g.tiff",
+        "series": [
+            "FeC₄H₄-",
+            "FeC₄H₂-",
+            "FeC₂H₂-"
+        ],
+        "axes": [
+            "T (K)",
+            "Branching ratio (%)"
+        ],
+        "x_min": 298.8805970149254,
+        "x_max": 615.6716417910447,
+        "y_min": 3.4782608695652173,
+        "y_max": 84.52173913043478
+    },
+    {
+        "image": "10.1021-acs.langmuir.9b03760_Figure6_d.tiff",
+        "series": [
+            "Dark",
+            "Visible Light",
+            "Full spectrum"
+        ],
+        "axes": [
+            "Time (min)",
+            "C/C₀"
+        ],
+        "x_min": 0.0,
+        "x_max": 50.42857142857143,
+        "y_min": 0.01568627450980392,
+        "y_max": 1.007843137254902
+    },
+    {
+        "image": "10.1021-acs.iecr.6b04337_Figure6_d.tiff",
+        "series": [
+            "473 K",
+            "453 K"
+        ],
+        "axes": [
+            "Cu particle size (nm)",
+            "TOF (s-1)"
+        ],
+        "x_min": 2.287671232876712,
+        "x_max": 6.041095890410959,
+        "y_min": 0.007972027972027973,
+        "y_max": 0.012797202797202797
+    },
+    {
+        "image": "10.1007_s11426-020-9749-8_Figure4.tiff",
+        "series": [
+            "NiO",
+            "Co₃O₄",
+            "NiO-Co₃O₄"
+        ],
+        "axes": [
+            "Z' (Ω)",
+            "-Z'' (Ω)"
+        ],
+        "x_min": 4.69,
+        "x_max": 297.66,
+        "y_min": 0.0,
+        "y_max": 272.31
+    },
+    {
+        "image": "10.1021-acs.est.8b01448_Figure2_b.tiff",
+        "series": [
+            "CuFe-110",
+            "CuFe-012"
+        ],
+        "axes": [
+            "Reaction time (min)",
+            "ln(Cₜ/C₀)"
+        ],
+        "x_min": 0.0,
+        "x_max": 119.54802259887006,
+        "y_min": -2.506806282722513,
+        "y_max": 0.0
+    },
+    {
+        "image": "10.1021-acs.iecr.6b04337_Figure6_b.tiff",
+        "series": [
+            "30%Cu/$\\mathdefault{Zn_0.5}$Al",
+            "30%Cu/Zn₁Al",
+            "30%Cu/Zn₂Al",
+            "30%Cu/Zn₄Al"
+        ],
+        "axes": [
+            "Temperature (K)",
+            "CO conversion (%)"
+        ],
+        "x_min": 452.5890410958904,
+        "x_max": 624.0958904109589,
+        "y_min": 39.86013986013986,
+        "y_max": 98.95104895104895
+    },
+    {
+        "image": "10.1039_c3cy20809e_Figure10_a.tiff",
+        "series": [
+            "1,4- and 3,6-anhydrosorbitol",
+            "isosorbide",
+            "galactitol",
+            "1,5- and 2,5-anhydrides"
+        ],
+        "axes": [
+            "Sorbitol conversion (%)",
+            "Selectivity (%)"
+        ],
+        "x_min": 0.56,
+        "x_max": 61.25,
+        "y_min": 0.0,
+        "y_max": 101.25
+    },
+    {
+        "image": "10.1021-ja403671u_Figure5_b.tiff",
+        "series": [
+            "C6D20",
+            "C6D40",
+            "C10D40",
+            "C16D40",
+            "BTMA20"
+        ],
+        "axes": [
+            "Temperature (°C)",
+            "Water uptake (wt %)"
+        ],
+        "x_min": 19.724137931034484,
+        "x_max": 80.13793103448276,
+        "y_min": 9.456521739130435,
+        "y_max": 35.85403726708074
+    },
+    {
+        "image": "10.1039_c5cp00896d_Figure3_b.tiff",
+        "series": [
+            "Cr-HP(3)/TP",
+            "Cr-HP(0)/TP"
+        ],
+        "axes": [
+            "Time/h",
+            "NO Conversion/%"
+        ],
+        "x_min": 0.02,
+        "x_max": 9.0,
+        "y_min": 10.15,
+        "y_max": 69.44
+    },
+    {
+        "image": "10.1039_d2nj00067a_Figure7_b.tiff",
+        "series": [
+            "Blank",
+            "WO₃₋ₓ",
+            "ZnF",
+            "10WZF",
+            "15WZF",
+            "20WZF"
+        ],
+        "axes": [
+            "Time (min)",
+            "In C/C₀"
+        ],
+        "x_min": 0.07,
+        "x_max": 30.07,
+        "y_min": -3.0,
+        "y_max": 0.02
+    },
+    {
+        "image": "10.1021-cs300198u_Figure17_b.tiff",
+        "series": [
+            "C₃H₈ Conversion (%)"
+        ],
+        "axes": [
+            "Soft/Total Cr(VI) area",
+            "C₃H₈ Conversion (%)"
+        ],
+        "x_min": 0.08906,
+        "x_max": 0.30234,
+        "y_min": 20.82192,
+        "y_max": 44.79452
+    },
+    {
+        "image": "10.1021-acs.est.2c06514_Figure2_a.tiff",
+        "series": [
+            "AC",
+            "AC-M"
+        ],
+        "axes": [
+            "Temperature (°C)",
+            "Acetone conversion (%)"
+        ],
+        "x_min": 75.13227513227514,
+        "x_max": 294.70899470899474,
+        "y_min": 49.312714776632305,
+        "y_max": 100.34364261168385
+    },
+    {
+        "image": "10.1021-cs5020496_Figure8.tiff",
+        "series": [
+            "Pt/γ-Fe₂O₃-C",
+            "Pt/α-Fe₂O₃₃H₈-C"
+        ],
+        "axes": [
+            "Temperature (°C)",
+            "CO conversion (%)"
+        ],
+        "x_min": 13.19672131147541,
+        "x_max": 260.4918032786885,
+        "y_min": 0.60790273556231,
+        "y_max": 100.30395136778115
+    },
+    {
+        "image": "10.1021-ja808855v_Figure8.tiff",
+        "series": [
+            "$\\mathdefault{ln(k_H-Me}$(T)/T)"
+        ],
+        "axes": [
+            "T*10³/K",
+            "$\\mathdefault{ln(k_H-Me}$(T)/T)"
+        ],
+        "x_min": 3.24643,
+        "x_max": 3.5875,
+        "y_min": -10.47436,
+        "y_max": -8.64103
+    },
+    {
+        "image": "10.1002-cssc.201900481_Figure2.tiff",
+        "series": [
+            "2",
+            "3",
+            "Sn(Oct)₂"
+        ],
+        "axes": [
+            "[I]/mol/L⁻¹",
+            "kapp10⁻⁴/s⁻¹"
+        ],
+        "x_min": 0.00157,
+        "x_max": 0.00791,
+        "y_min": 0.85714,
+        "y_max": 37.82857
+    },
+    {
+        "image": "10.1021-acscatal.2c02137_Figure9_d.tiff",
+        "series": [
+            "M100",
+            "M150",
+            "M200",
+            "M250"
+        ],
+        "axes": [
+            "Charge (C)",
+            "F.E. (%)"
+        ],
+        "x_min": 38.3756345177665,
+        "x_max": 200.40609137055839,
+        "y_min": 9.157894736842106,
+        "y_max": 29.29824561403509
+    },
+    {
+        "image": "10.1021-ie070295q_Figure2_b.tiff",
+        "series": [
+            "Methanol/Oil=6:1",
+            "Methanol/Oil=5:1",
+            "Methanol/Oil=4:1",
+            "Methanol/Oil=3:1"
+        ],
+        "axes": [
+            "Residence Time (min)",
+            "Methyl ester Yield (%)"
+        ],
+        "x_min": 1.2385466034755135,
+        "x_max": 13.15955766192733,
+        "y_min": 65.625,
+        "y_max": 94.50431034482759
+    },
+    {
+        "image": "10.1021-acs.est.7b00136_Figure7_c.tiff",
+        "series": [
+            "Mn₃O₄",
+            "FeMnOₓ",
+            "FeOₓ"
+        ],
+        "axes": [
+            "Temperature (°C)",
+            "CO₂ yield (%)"
+        ],
+        "x_min": 100.0,
+        "x_max": 288.97893030794165,
+        "y_min": 0.0,
+        "y_max": 99.78213507625273
+    },
+    {
+        "image": "10.1002-smll.202102496_Figure4_e.tiff",
+        "series": [
+            "Ru@CN",
+            "0.27-RuO₂@C",
+            "Ru ND/C",
+            "Cu2₋XS@Ru NPs",
+            "RuO₂/N-C",
+            "Ru-NGC",
+            "Ru/C-CH₃CH₂OH",
+            "Ru@MWCNT",
+            "This work"
+        ],
+        "axes": [
+            "Overpotential (mV) @ 10mA cm⁻²",
+            "Tafel slope (mV dec⁻¹)"
+        ],
+        "x_min": 16.86,
+        "x_max": 82.25,
+        "y_min": 22.09,
+        "y_max": 53.22
+    },
+    {
+        "image": "10.1002-chem.200900499_Figure2.tiff",
+        "series": [
+            "(S)-1-(2-piridil)-1-feniletanol",
+            "(S)-1-(2-piridil)etanol",
+            "(S,S)-2,2'-(etano-1,2-diil)bis(1-(2-piridil)-1-feniletanol)",
+            "(S,S)-2,2'-(etano-1,2-diil)bis(1-(2-piridil)etanol)"
+        ],
+        "axes": [
+            "1/T x 10⁻³",
+            "10 x ln(S/R)"
+        ],
+        "x_min": 2.75,
+        "x_max": 4.48,
+        "y_min": -10.81,
+        "y_max": 15.17
+    },
+    {
+        "image": "10.1039_c3cy20809e_Figure9.tiff",
+        "series": [
+            "220°C",
+            "200°C",
+            "180°C"
+        ],
+        "axes": [
+            "Reaction time (min)",
+            "Calculated yields of unknown (%)"
+        ],
+        "x_min": -0.66,
+        "x_max": 299.34,
+        "y_min": -0.14,
+        "y_max": 32.61
+    },
+    {
+        "image": "10.1002-aic.14764_Figure8_c.tiff",
+        "series": [
+            "With H₂ extraction",
+            "Without H₂ extraction"
+        ],
+        "axes": [
+            "Temperature [°C]",
+            "MCH conversion [-]"
+        ],
+        "x_min": 229.8,
+        "x_max": 270.2,
+        "y_min": 0.24,
+        "y_max": 0.98
+    },
+    {
+        "image": "10.3390-app2030641_Figure7.tiff",
+        "series": [
+            "Yield of biodiesel (%)"
+        ],
+        "axes": [
+            "Catalyst bed height (mm)",
+            "Yield of biodiesel (%)"
+        ],
+        "x_min": 149.65986,
+        "x_max": 299.65986,
+        "y_min": 61.56627,
+        "y_max": 89.63855
+    },
+    {
+        "image": "10.1002-smll.202102089_Figure7_b.tiff",
+        "series": [
+            "CN light",
+            "70-ZGOE/CN-SS light"
+        ],
+        "axes": [
+            "Zre (ohms)",
+            "Zim (ohms)"
+        ],
+        "x_min": 14.44,
+        "x_max": 989.17,
+        "y_min": 5.88,
+        "y_max": 555.88
+    },
+    {
+        "image": "10.1021-jacs.2c00719_Figure6_a.tiff",
+        "series": [
+            "SA-Fe-NGM",
+            "FePc-NGM",
+            "NGM",
+            "Commercial Pt/C"
+        ],
+        "axes": [
+            "Potential (V vs. RHE)",
+            "Current density (mA cm⁻²)"
+        ],
+        "x_min": 0.033950617283950615,
+        "x_max": 1.1158436213991771,
+        "y_min": -5.715877437325905,
+        "y_max": 0.06685236768802216
+    },
+    {
+        "image": "10.1021-la504162u_Figure6.tiff",
+        "series": [
+            "Conductivity [ln(Ω⁻¹cm⁻¹)]"
+        ],
+        "axes": [
+            "1/T (K⁻¹)",
+            "Conductivity [ln(Ω⁻¹cm⁻¹)]"
+        ],
+        "x_min": 0.0033,
+        "x_max": 0.0093,
+        "y_min": -2.81667,
+        "y_max": -1.52222
+    },
+    {
+        "image": "10.1002-adsc.200700132_Figure6_a.tiff",
+        "series": [
+            "octenes",
+            "aldehydes",
+            "branched amine",
+            "linear amine",
+            "enamine",
+            "aldol product"
+        ],
+        "axes": [
+            "t [min]",
+            "amount [%]"
+        ],
+        "x_min": 0.0,
+        "x_max": 1086.09,
+        "y_min": -0.8,
+        "y_max": 100.27
+    },
+    {
+        "image": "10.1021-acscatal.5b00998_Figure7_b.tiff",
+        "series": [
+            "1.08%Pd",
+            "0.67%Pd",
+            "0.28%Pd"
+        ],
+        "axes": [
+            "Reaction Time (min)",
+            "Nitrobenzene conversion (%)"
+        ],
+        "x_min": 14.836272040302267,
+        "x_max": 65.46599496221663,
+        "y_min": 14.539007092198581,
+        "y_max": 100.0
+    },
+    {
+        "image": "10.1016_j.molcata.2013.04.011_Figure10_b.tiff",
+        "series": [
+            "140°C",
+            "140°C",
+            "100°C"
+        ],
+        "axes": [
+            "Xylose conversion, %",
+            "Xylitol selectivity, %"
+        ],
+        "x_min": 27.53,
+        "x_max": 100.0,
+        "y_min": 77.14,
+        "y_max": 98.27
+    },
+    {
+        "image": "10.1021-ja403671u_Figure7_a.tiff",
+        "series": [
+            "C6Dx",
+            "C16Dx",
+            "C10Dx",
+            "BTMAX"
+        ],
+        "axes": [
+            "IEC (meq/g)",
+            "Conductivity (mS/cm)"
+        ],
+        "x_min": 1.0826086956521739,
+        "x_max": 2.748913043478261,
+        "y_min": 5.696629213483146,
+        "y_max": 42.80898876404494
+    },
+    {
+        "image": "10.1039_c5cp00896d_Figure1.tiff",
+        "series": [
+            "Cr-HP(0)/TP",
+            "Cr-HP(2)/TP",
+            "Cr-HP(3)/TP",
+            "Cr-HP(6)/TP"
+        ],
+        "axes": [
+            "Temperature/°C",
+            "NO Conversion/%"
+        ],
+        "x_min": 200.0,
+        "x_max": 399.34,
+        "y_min": 16.63,
+        "y_max": 71.29
+    },
+    {
+        "image": "10.1021-acscatal.9b02128_Figure1_a.tiff",
+        "series": [
+            "Au/ZnO (O₂-523K)",
+            "Au/ZnO (H₂-523K)"
+        ],
+        "axes": [
+            "Temperature (K)",
+            "CO conversion, %"
+        ],
+        "x_min": 184.0625,
+        "x_max": 342.91666666666663,
+        "y_min": 25.260416666666668,
+        "y_max": 100.0
+    },
+    {
+        "image": "10.1039_c6nj02695h_Figure4_d.tiff",
+        "series": [
+            "0.002",
+            "0.003",
+            "0.004",
+            "0.005"
+        ],
+        "axes": [
+            "Time (min)",
+            "Hydrogen evolution(mL)"
+        ],
+        "x_min": 0.0,
+        "x_max": 2.15,
+        "y_min": 0.42,
+        "y_max": 72.5
+    },
+    {
+        "image": "10.1021-ja403671u_Figure6.tiff",
+        "series": [
+            "C6Dx",
+            "C10Dx",
+            "C16Dx",
+            "BTMAX"
+        ],
+        "axes": [
+            "Gravimetric IECw (meq./g)",
+            "Volumetric IECv (meq./cm³)"
+        ],
+        "x_min": 1.07803738317757,
+        "x_max": 2.7350467289719624,
+        "y_min": 1.0593023255813954,
+        "y_max": 2.0953488372093023
+    },
+    {
+        "image": "10.1021-ef050085v_Figure2.tiff",
+        "series": [
+            "3.5 MPa",
+            "7.0 MPa"
+        ],
+        "axes": [
+            "Temperature, °C",
+            "C23+ conversion, %"
+        ],
+        "x_min": 349.9613601236476,
+        "x_max": 369.89953632148377,
+        "y_min": 26.330532212885153,
+        "y_max": 84.31372549019608
+    },
+    {
+        "image": "10.1021-cs500733j_Figure5_a.tiff",
+        "series": [
+            "0.2% Pt/SiO₂",
+            "0.2% Pt/SBA-15",
+            "0.9% Pt/SiO₂",
+            "0.9% Pt/SBA-15"
+        ],
+        "axes": [
+            "Temperature (K)",
+            "Turnover Frequency (s⁻¹)"
+        ],
+        "x_min": 371.7073170731707,
+        "x_max": 473.8211382113821,
+        "y_min": 0.004868154158215011,
+        "y_max": 0.7578093306288033
+    },
+    {
+        "image": "10.1021-acscatal.8b02162_Figure5_d.tiff",
+        "series": [
+            "x=0",
+            "x=0.25",
+            "x=0.5",
+            "x=0.75",
+            "x=1"
+        ],
+        "axes": [
+            "Scan rate (mV s⁻¹)",
+            "j0.15 V (mA cm⁻²)"
+        ],
+        "x_min": 9.79643765903308,
+        "x_max": 50.25445292620865,
+        "y_min": 0.07166666666666667,
+        "y_max": 0.4766666666666667
+    },
+    {
+        "image": "10.1021-jacs.7b11981_Figure10_a.tiff",
+        "series": [
+            "n-butane",
+            "1-butene",
+            "cis-2-butene",
+            "trans-2-butene"
+        ],
+        "axes": [
+            "Hydrogenation Temperature (°C)",
+            "Conversion/Selectivity (%)"
+        ],
+        "x_min": 99.49468085106383,
+        "x_max": 150.13297872340425,
+        "y_min": 5.4391891891891895,
+        "y_max": 65.74324324324324
+    },
+    {
+        "image": "10.1021-acscatal.9b04449_Figure4_b.tiff",
+        "series": [
+            "Sn",
+            "Sb"
+        ],
+        "axes": [
+            "Time / min",
+            "Dissolved / Loaded"
+        ],
+        "x_min": 0.0,
+        "x_max": 1336.858006042296,
+        "y_min": -0.00011764705882352942,
+        "y_max": 0.02735294117647059
+    },
+    {
+        "image": "10.1016_j.molcata.2013.04.011_Figure7.tiff",
+        "series": [
+            "10 wt% xylose",
+            "20 wt% xylose",
+            "40 wt% xylose"
+        ],
+        "axes": [
+            "Hydrogenation time, min.",
+            "Ln(Ci/Cf)"
+        ],
+        "x_min": 0.04,
+        "x_max": 79.94,
+        "y_min": -0.02,
+        "y_max": 3.43
+    },
+    {
+        "image": "10.1002-cctc.201402524_Figure7.tiff",
+        "series": [
+            "1a",
+            "1b",
+            "1c",
+            "1d",
+            "1e",
+            "Conversion"
+        ],
+        "axes": [
+            "Time (h)",
+            "%"
+        ],
+        "x_min": -3.47,
+        "x_max": 542.08,
+        "y_min": -1.17,
+        "y_max": 100.29
+    },
+    {
+        "image": "10.1021-jp407928m_Figure10_a.tiff",
+        "series": [
+            "Pt/CNT",
+            "SiO₂/Pt/CNT(TEOS)",
+            "SiO₂/Pt/CNT(MTEOS)"
+        ],
+        "axes": [
+            "Cycle number",
+            "ECSA / m² g-Pt⁻¹"
+        ],
+        "x_min": 0.0,
+        "x_max": 20174.67248908297,
+        "y_min": 36.01990049751244,
+        "y_max": 76.21890547263682
+    },
+    {
+        "image": "10.1039_c6nj02695h_Figure5_a.tiff",
+        "series": [
+            "27.8 mg",
+            "34.2 mg",
+            "50.0 mg",
+            "66.7 mg"
+        ],
+        "axes": [
+            "Time(min)",
+            "Hydrogen evolution(mL)"
+        ],
+        "x_min": -0.01,
+        "x_max": 2.33,
+        "y_min": -2.58,
+        "y_max": 140.92
+    },
+    {
+        "image": "10.1021-acs.iecr.8b02807_Figure7.tiff",
+        "series": [
+            "BET specific surface area (m²/g)"
+        ],
+        "axes": [
+            "RDO (%)",
+            "BET specific surface area (m²/g)"
+        ],
+        "x_min": 0.05714,
+        "x_max": 27.37143,
+        "y_min": 63.16667,
+        "y_max": 79.11111
+    },
+    {
+        "image": "10.1021-acs.est.7b00136_Figure1_a.tiff",
+        "series": [
+            "Mn₃O₄",
+            "FeMnOₓ",
+            "FeOₓ"
+        ],
+        "axes": [
+            "Temperature (°C)",
+            "MEK conversion (%)"
+        ],
+        "x_min": 101.44927536231884,
+        "x_max": 290.0483091787439,
+        "y_min": 3.264094955489614,
+        "y_max": 100.29673590504451
+    },
+    {
+        "image": "10.1021-acs.langmuir.9b03760_Figure6_a.tiff",
+        "series": [
+            "MoS₂/5 wt% SiC",
+            "MoS₂/10 wt% SiC",
+            "MoS₂/20 wt% SiC",
+            "1T/2H-MoS₂",
+            "SiC"
+        ],
+        "axes": [
+            "Time (min)",
+            "C/C₀"
+        ],
+        "x_min": -0.2932551319648094,
+        "x_max": 50.0,
+        "y_min": 0.12301587301587301,
+        "y_max": 1.0158730158730158
+    },
+    {
+        "image": "10.1021-acscatal.6b02833_Figure8_b.tiff",
+        "series": [
+            "$\\mathdefault{MNO_2}$ nanosheet (dry air)",
+            "$\\mathdefault{MNO_2}$ nanosheet (humid air)",
+            "$\\mathdefault{MNO_2}$ nanowire (dry air)",
+            "$\\mathdefault{MNO_2}$ nanowire (humid air)",
+            "3D-$\\mathdefault{MNO_2}$ (dry air)",
+            "3D-$\\mathdefault{MNO_2}$ (humid air)"
+        ],
+        "axes": [
+            "1000/T (K⁻¹)",
+            "Ln (ν)"
+        ],
+        "x_min": 2.608522727272727,
+        "x_max": 3.1028409090909093,
+        "y_min": -10.74293059125964,
+        "y_max": -7.143958868894602
+    },
+    {
+        "image": "10.1021-jp710409g_Figure8.tiff",
+        "series": [
+            "a",
+            "b",
+            "c"
+        ],
+        "axes": [
+            "t/h",
+            "Conversion of CPE/%"
+        ],
+        "x_min": 0.0,
+        "x_max": 24.059734513274336,
+        "y_min": 0.0,
+        "y_max": 99.4550408719346
+    },
+    {
+        "image": "10.1038_s41467-022-34797-2_Figure1.tiff",
+        "series": [
+            "CeO₂",
+            "Pt/CeO₂-350",
+            "Pt/CeO₂-550",
+            "Pt/CeO₂-700",
+            "Pt/CeO₂-800"
+        ],
+        "axes": [
+            "Temperature (°C)",
+            "CO conversion (%)"
+        ],
+        "x_min": 60.55,
+        "x_max": 481.25,
+        "y_min": -0.58,
+        "y_max": 100.29
+    },
+    {
+        "image": "10.1021-acssuschemeng.7b01576_Figure8_f.tiff",
+        "series": [
+            "-Phase(deg.) Potential (V vs RHE)"
+        ],
+        "axes": [
+            "log (1/Rct)(1/Ω)",
+            "-Phase(deg.) Potential (V vs RHE)"
+        ],
+        "x_min": -2.26429,
+        "x_max": -1.61607,
+        "y_min": -0.135,
+        "y_max": -0.05974
+    },
+    {
+        "image": "10.1016_j.molcata.2013.04.011_Figure10_a.tiff",
+        "series": [
+            "140°C",
+            "140°C",
+            "100°C"
+        ],
+        "axes": [
+            "Hydrogenation time, min.",
+            "Xylose conversion,%"
+        ],
+        "x_min": 0.0,
+        "x_max": 180.38,
+        "y_min": -1.39,
+        "y_max": 99.44
+    },
+    {
+        "image": "10.1021-acs.est.2c06514_Figure4_f.tiff",
+        "series": [
+            "AC",
+            "EA",
+            "AC-M(A+E)",
+            "EA-M(A+E)"
+        ],
+        "axes": [
+            "Temperature (°C)",
+            "Acetone/Ethyl acetate conversion (%)"
+        ],
+        "x_min": 74.46,
+        "x_max": 188.59,
+        "y_min": -0.71,
+        "y_max": 101.07
+    },
+    {
+        "image": "10.1021-acssuschemeng.8b05226_Figure8.tiff",
+        "series": [
+            "Conversion",
+            "Selectivity"
+        ],
+        "axes": [
+            "Pressure (MPa)",
+            "%"
+        ],
+        "x_min": 0.8011152416356877,
+        "x_max": 2.7973977695167287,
+        "y_min": 73.65217391304348,
+        "y_max": 100.02898550724638
+    },
+    {
+        "image": "10.1002-tcr.201800117_Figure32_c2.tiff",
+        "series": [
+            "5 wt%",
+            "1 wt%",
+            "0.25 wt%",
+            "CeO₂"
+        ],
+        "axes": [
+            "Time on stream / h",
+            "XMeOH / %"
+        ],
+        "x_min": 1.23,
+        "x_max": 145.9,
+        "y_min": 54.6,
+        "y_max": 92.74
+    },
+    {
+        "image": "10.1002-chem.200900499_Figure1.tiff",
+        "series": [
+            "ligand (S)-1b",
+            "ligand (S)-1a"
+        ],
+        "axes": [
+            "1/T × 10⁻³",
+            "10 × ln(S/R)"
+        ],
+        "x_min": 2.74,
+        "x_max": 4.49,
+        "y_min": 6.0,
+        "y_max": 23.82
+    },
+    {
+        "image": "10.1021-acs.est.9b07069_Figure5_b.tiff",
+        "series": [
+            "ID/IG",
+            "IV/IG"
+        ],
+        "axes": [
+            "Temperature (°C)",
+            "Ratio"
+        ],
+        "x_min": 602.1834061135371,
+        "x_max": 1051.9650655021833,
+        "y_min": 0.8714975845410629,
+        "y_max": 2.896618357487923
+    },
+    {
+        "image": "10.1021-acs.est.7b00136_Figure1_b.tiff",
+        "series": [
+            "Mn₃O₄",
+            "FeMnOₓ",
+            "FeOₓ"
+        ],
+        "axes": [
+            "10³/T (K⁻¹)",
+            "ln(K) (mLg⁻¹s⁻¹)"
+        ],
+        "x_min": 2.06796875,
+        "x_max": 2.4828125,
+        "y_min": -15.854545454545455,
+        "y_max": -14.484848484848484
+    },
+    {
+        "image": "10.1021-ja403671u_Figure8.tiff",
+        "series": [
+            "C6Dx",
+            "C10Dx",
+            "C16Dx",
+            "BTMAx"
+        ],
+        "axes": [
+            "Water volume fraction",
+            "σ'(S/cm)"
+        ],
+        "x_min": 0.06858638743455497,
+        "x_max": 0.5895287958115183,
+        "y_min": 0.03665738161559889,
+        "y_max": 0.237883008356546
+    },
+    {
+        "image": "10.1021-ie070295q_Figure6.tiff",
+        "series": [
+            "Methyl ester Yield (%)"
+        ],
+        "axes": [
+            "Methanol to oil molar ratio",
+            "Methyl ester Yield (%)"
+        ],
+        "x_min": 3.0,
+        "x_max": 6.99237,
+        "y_min": 82.13043,
+        "y_max": 99.21739
+    },
+    {
+        "image": "10.1002-smll.202102089_Figure7_f.tiff",
+        "series": [
+            "CN",
+            "70-ZGOE/CN-SS"
+        ],
+        "axes": [
+            "Potential E (V vs Ag/AgCl)",
+            "1/C₂ (F2)"
+        ],
+        "x_min": -0.98,
+        "x_max": 0.98,
+        "y_min": 0.2,
+        "y_max": 3.11
+    },
+    {
+        "image": "10.1002-cctc.201402524_Figure6.tiff",
+        "series": [
+            "1a",
+            "2a",
+            "3a",
+            "Conversion"
+        ],
+        "axes": [
+            "Time (min)",
+            "%"
+        ],
+        "x_min": 2.17,
+        "x_max": 300,
+        "y_min": 0,
+        "y_max": 100.0
+    },
+    {
+        "image": "10.1021-acscatal.0c04360_Figure3_b.tiff",
+        "series": [
+            "Enzymatic Kit",
+            "260 nm"
+        ],
+        "axes": [
+            "Time (min)",
+            "CNAD+ (mM)"
+        ],
+        "x_min": 1.6875,
+        "x_max": 179.4375,
+        "y_min": 1.4442567567567568,
+        "y_max": 1.4949324324324325
+    },
+    {
+        "image": "10.1039-c6nj02695h_Figure6.tiff",
+        "series": [
+            "Run1",
+            "Run2",
+            "Run3",
+            "Run4",
+            "Run5",
+            "Run6",
+            "Run7"
+        ],
+        "axes": [
+            "Time (min)",
+            "Hydrogen evolution (mL)"
+        ],
+        "x_min": -0.010245901639344262,
+        "x_max": 2.505122950819672,
+        "y_min": -0.23094688221708992,
+        "y_max": 72.51732101616628
+    },
+    {
+        "image": "10.1021-acs.energyfuels.0c02012_Figure10.tiff",
+        "series": [
+            "250 ppm",
+            "300 ppm",
+            "350 ppm",
+            "400 ppm"
+        ],
+        "axes": [
+            "Time (min)",
+            "Ln(Cᵣ/Cᵢ)"
+        ],
+        "x_min": 0.08,
+        "x_max": 35.97,
+        "y_min": -0.01,
+        "y_max": 1.6
+    },
+    {
+        "image": "10.1002-cssc.201400050_Figure8_b.tiff",
+        "series": [
+            "10 000",
+            "20 000",
+            "40 000"
+        ],
+        "axes": [
+            "Temperature / °C",
+            "% Toluene conversion"
+        ],
+        "x_min": 100.0,
+        "x_max": 290.29,
+        "y_min": -0.98,
+        "y_max": 100
+    },
+    {
+        "image": "10.1007_s12598-020-01581-4_Figure6.tiff",
+        "series": [
+            "0.6 V",
+            "0.5 V",
+            "0.4 V",
+            "0.3 V",
+            "0.2 V"
+        ],
+        "axes": [
+            "w⁻¹/2 /(rad⋅s⁻¹)⁻¹/2",
+            "j⁻¹/(mA⁻¹⋅cm²)"
+        ],
+        "x_min": 0.06098,
+        "x_max": 0.15545,
+        "y_min": 0.19352,
+        "y_max": 0.41667
+    },
+    {
+        "image": "10.1002-cssc.200900179_Figure4_b.tiff",
+        "series": [
+            "oCNT",
+            "oCNT-900",
+            "oCNT-1700"
+        ],
+        "axes": [
+            "X(C₃H₈)",
+            "S(C₃H₆)"
+        ],
+        "x_min": 0.2,
+        "x_max": 12,
+        "y_min": 9.61,
+        "y_max": 54.03
+    },
+    {
+        "image": "10.1002-anie.202108059_Figure4.tiff",
+        "series": [
+            "Pt/H-beta",
+            "Pt@H-beta"
+        ],
+        "axes": [
+            "Reaction time (min)",
+            "Conversion (%)"
+        ],
+        "x_min": 3.89,
+        "x_max": 210.12,
+        "y_min": 6.02,
+        "y_max": 84.58
+    },
+    {
+        "image": "10.1021-acs.est.8b01448_Figure6_b.tiff",
+        "series": [
+            "Control",
+            "Benzoquinone",
+            "Tert-butyl alcohol"
+        ],
+        "axes": [
+            "Reaction time (min)",
+            "OFX (C/C₀)"
+        ],
+        "x_min": -0.5417607223476298,
+        "x_max": 119.72911963882619,
+        "y_min": 0.06506024096385542,
+        "y_max": 0.9951807228915662
+    },
+    {
+        "image": "10.1002-aic.14764_Figure9_c.tiff",
+        "series": [
+            "With H₂ extraction",
+            "Without H₂ extraction"
+        ],
+        "axes": [
+            "MCH feed flow rate [10-6 mol/s]",
+            "MCH conversion [-]"
+        ],
+        "x_min": 1.07,
+        "x_max": 20.0,
+        "y_min": 0.37,
+        "y_max": 0.99
+    },
+    {
+        "image": "10.1021-jp3071585_Figure14_c.tiff",
+        "series": [
+            "BP",
+            "DPA",
+            "DPDA"
+        ],
+        "axes": [
+            "Time (min)",
+            "Reaction Products (mmol)"
+        ],
+        "x_min": 1.6666666666666667,
+        "x_max": 191.66666666666666,
+        "y_min": 0.0005154639175257732,
+        "y_max": 0.1134020618556701
+    },
+    {
+        "image": "10.1021-acscatal.2c02137_Figure5_c.tiff",
+        "series": [
+            "1T-Mo",
+            "2H-Mo",
+            "MoOₓ"
+        ],
+        "axes": [
+            "Annealing temperature (°C)",
+            "Content (%)"
+        ],
+        "x_min": 97.82608695652173,
+        "x_max": 250.43478260869566,
+        "y_min": 14.769975786924938,
+        "y_max": 63.002421307506054
+    },
+    {
+        "image": "10.1021-ja403671u_Figure7_b.tiff",
+        "series": [
+            "C6Dx",
+            "C10Dx",
+            "C16Dx",
+            "BTMAx"
+        ],
+        "axes": [
+            "Water uptake (λ)",
+            "Conductivity (mS/cm)"
+        ],
+        "x_min": 2.7222222222222223,
+        "x_max": 29.38888888888889,
+        "y_min": 6.202247191011236,
+        "y_max": 43.1123595505618
+    },
+    {
+        "image": "10.1039_c5cp00896d_Figure2_b.tiff",
+        "series": [
+            "Cr-HP(3)/TP",
+            "Cr-HP(0)/TP"
+        ],
+        "axes": [
+            "Time/h",
+            "NO Conversion/%"
+        ],
+        "x_min": 0.01,
+        "x_max": 9.02,
+        "y_min": 10.61,
+        "y_max": 69.39
+    },
+    {
+        "image": "10.1021-acscatal.2c02137_Figure9_c.tiff",
+        "series": [
+            "M100",
+            "M150",
+            "M200",
+            "M250"
+        ],
+        "axes": [
+            "Charge (C)",
+            "HDF Concentration (mM)"
+        ],
+        "x_min": 0.0,
+        "x_max": 200.92378752886836,
+        "y_min": -0.012658227848101266,
+        "y_max": 2.1582278481012658
+    },
+    {
+        "image": "10.1021-acs.est.9b07069_Figure6_b.tiff",
+        "series": [
+            "-C-C and C=C",
+            "-C-O(H)",
+            ">C=O",
+            "Satellite"
+        ],
+        "axes": [
+            "Temperature (°C)",
+            "C components (%)"
+        ],
+        "x_min": 449.52830188679246,
+        "x_max": 1053.7735849056603,
+        "y_min": 0.40106951871657753,
+        "y_max": 48.2620320855615
+    },
+    {
+        "image": "10.1021-ie070295q_Figure5.tiff",
+        "series": [
+            "Methyl ester Yield (%)"
+        ],
+        "axes": [
+            "KOH Concentration (wt%)",
+            "Methyl ester Yield (%)"
+        ],
+        "x_min": 0.4,
+        "x_max": 1.2062,
+        "y_min": 85.96364,
+        "y_max": 99.56364
+    },
+    {
+        "image": "10.1021-acs.iecr.7b00053_Figure1.tiff",
+        "series": [
+            "Slab",
+            "Eggshell",
+            "Hollow cylinder"
+        ],
+        "axes": [
+            "ϕ",
+            "SCH₄ (%)"
+        ],
+        "x_min": 0.48021108179419525,
+        "x_max": 1.0949868073878628,
+        "y_min": 5.296296296296297,
+        "y_max": 9.666666666666666
+    },
+    {
+        "image": "10.1021-ie070295q_Figure4.tiff",
+        "series": [
+            "Methyl ester Yield (%)"
+        ],
+        "axes": [
+            "Temperature (°C)",
+            "Methyl ester Yield (%)"
+        ],
+        "x_min": 29.92308,
+        "x_max": 69.92308,
+        "y_min": 96.16379,
+        "y_max": 99.4569
+    },
+    {
+        "image": "10.1002-anie.202202200_Figure3.tiff",
+        "series": [
+            "Sb1/NG(O)",
+            "Sb1/NG",
+            "Pt/C",
+            "NG(O)"
+        ],
+        "axes": [
+            "Log Jk(mA cm⁻²)",
+            "Potential (V versus RHE)"
+        ],
+        "x_min": -0.99468,
+        "x_max": 0.98404,
+        "y_min": 0.77677,
+        "y_max": 0.97913
+    },
+    {
+        "image": "10.1021-ef050085v_Figure7.tiff",
+        "series": [
+            "360°C (26% C23+ Conv)",
+            "365°C (37% C23+ Conv)",
+            "370°C (66% C23+ Conv)"
+        ],
+        "axes": [
+            "Carbon number",
+            "ln(CC23no in / CC23no out)*LHSV, h⁻¹"
+        ],
+        "x_min": 39.83154670750383,
+        "x_max": 80.260336906585,
+        "y_min": 0.26536312849162014,
+        "y_max": 2.171787709497207
+    },
+    {
+        "image": "10.1021-jp3071585_Figure14_b.tiff",
+        "series": [
+            "BP",
+            "DPA",
+            "DPDA"
+        ],
+        "axes": [
+            "Time (min)",
+            "Reaction Products (mmol)"
+        ],
+        "x_min": -1.680672268907563,
+        "x_max": 179.83193277310923,
+        "y_min": -0.0011965811965811968,
+        "y_max": 0.03863247863247864
+    },
+    {
+        "image": "10.1021-ie100510m_Figure5.tiff",
+        "series": [
+            "CH₄",
+            "CO₂",
+            "H₂",
+            "N₂",
+            "CO"
+        ],
+        "axes": [
+            "Bed height [mm]",
+            "Molar fractions in dry gas [mol-% dry]"
+        ],
+        "x_min": -8.602941176470589,
+        "x_max": 120.25,
+        "y_min": 0.7464454976303317,
+        "y_max": 41.58767772511848
+    },
+    {
+        "image": "10.1002-cssc.201600394_Figure5.tiff",
+        "series": [
+            "CO",
+            "HCOO⁻"
+        ],
+        "axes": [
+            "tcatdur / hours",
+            "jmin / mA cm⁻²"
+        ],
+        "x_min": 977.68,
+        "x_max": 6000.0,
+        "y_min": 37.09,
+        "y_max": 780.91
+    },
+    {
+        "image": "10.1002-celc.201300047_Figure4.tiff",
+        "series": [
+            "experimental",
+            "theoretical n=2",
+            "theoretical n=4"
+        ],
+        "axes": [
+            "w⁻¹/2 / rad⁻¹/2 s1/2",
+            "j⁻¹ / mA⁻¹ cm²"
+        ],
+        "x_min": 0.05,
+        "x_max": 0.31,
+        "y_min": 0.12,
+        "y_max": 1.51
+    },
+    {
+        "image": "10.1021-ie070295q_Figure7.tiff",
+        "series": [
+            "Methyl ester Yield (%)"
+        ],
+        "axes": [
+            "Residence Time (min)",
+            "Methyl ester Yield (%)"
+        ],
+        "x_min": 3.67961,
+        "x_max": 19.52427,
+        "y_min": 90.4557,
+        "y_max": 99.44304
+    },
+    {
+        "image": "10.1021-acssuschemeng.7b00103_Figure5.tiff",
+        "series": [
+            "PANF-NHC-Ag",
+            "PANF-NHC-Ag-Cycle 1",
+            "PANF-NHC-Ag-Cycle 10",
+            "NHC-Ag"
+        ],
+        "axes": [
+            "t (min)",
+            "Conversion (%)"
+        ],
+        "x_min": 0.47244094488188976,
+        "x_max": 90.07874015748031,
+        "y_min": 7.772020725388601,
+        "y_max": 97.15025906735751
+    },
+    {
+        "image": "10.1007_s00449-017-1869-9_Figure8_a.tiff",
+        "series": [
+            "Au25P",
+            "Au50P",
+            "Au100P",
+            "Au200P"
+        ],
+        "axes": [
+            "Time (min)",
+            "At / A0"
+        ],
+        "x_min": -0.08,
+        "x_max": 12.03,
+        "y_min": 0.02,
+        "y_max": 1.01
+    },
+    {
+        "image": "10.1002-tcr.201800117_Figure32_a2.tiff",
+        "series": [
+            "CeO₂",
+            "5 wt%",
+            "1 wt%",
+            "0.25 wt%"
+        ],
+        "axes": [
+            "Time on stream / h",
+            "XMeOH / %"
+        ],
+        "x_min": 2.3,
+        "x_max": 120,
+        "y_min": 54,
+        "y_max": 92.26
+    },
+    {
+        "image": "10.1021-acs.energyfuels.0c02012_Figure8_c.tiff",
+        "series": [
+            "0 ppm H₂O₂",
+            "100 ppm H₂O₂",
+            "150 ppm H₂O₂",
+            "200 ppm H₂O₂",
+            "250 ppm H₂O₂"
+        ],
+        "axes": [
+            "Time (min)",
+            "Cᵣ/Cᵢ"
+        ],
+        "x_min": 0.0,
+        "x_max": 60.213903743315505,
+        "y_min": 0.030864197530864196,
+        "y_max": 1.0030864197530864
+    },
+    {
+        "image": "10.1021-ja808855v_Figure7.tiff",
+        "series": [
+            "ln(kMe-Me(T)/T)"
+        ],
+        "axes": [
+            "T⁻¹*103 /K",
+            "ln(kMe-Me(T)/T)"
+        ],
+        "x_min": 2.83313,
+        "x_max": 3.05812,
+        "y_min": -12.46667,
+        "y_max": -10.92821
+    },
+    {
+        "image": "10.1021-acs.iecr.7b01406_Figure11_d.tiff",
+        "series": [
+            "Epichlorohydrin conv. (%)",
+            "Cyclic carbonate select. (%)"
+        ],
+        "axes": [
+            "Time (h)",
+            "Conversion and selectivity (%)"
+        ],
+        "x_min": 1.008849557522124,
+        "x_max": 5.008849557522124,
+        "y_min": 30.515463917525775,
+        "y_max": 97.11340206185567
+    },
+    {
+        "image": "10.1021-acscatal.5b00998_Figure7_a.tiff",
+        "series": [
+            "Co@Pd/NC",
+            "Pd/MIL-101",
+            "Pd/C",
+            "Pd/ZIF-67",
+            "Pd-Co/MIL-101",
+            "Pd/NC"
+        ],
+        "axes": [
+            "Reaction Time (min)",
+            "Nitrobenzene conversion (%)"
+        ],
+        "x_min": 14.653739612188366,
+        "x_max": 90.22160664819944,
+        "y_min": 0.27397260273972535,
+        "y_max": 100.0
+    },
+    {
+        "image": "10.1039-c3ta12512b_Figure4_a.tiff",
+        "series": [
+            "(Pd/MWCNT)M: 0.5 mol%",
+            "(Pd/MWCNT)M: 0.05 mol%",
+            "(Pd/MWCNT)M: 0.008 mol%",
+            "(Pd/SWCNT)T: 0.5 mol%",
+            "10% Pd/C: 0.5 mol%",
+            "(Pd/MWCNT)T: 0,5 mol%",
+            "(Pd/SWCNT)M: 0,5 mol%"
+        ],
+        "axes": [
+            "Time (Min)",
+            "Conversion%"
+        ],
+        "x_min": 3.314917127071823,
+        "x_max": 300.5524861878453,
+        "y_min": 4.301075268817204,
+        "y_max": 99.73118279569893
+    },
+    {
+        "image": "10.1039_c6nj02695h_Figure5_c.tiff",
+        "series": [
+            "25 °C",
+            "30 °C",
+            "35 °C",
+            "40 °C"
+        ],
+        "axes": [
+            "Time(min)",
+            "Hydrogen evolution(mL)"
+        ],
+        "x_min": -0.01,
+        "x_max": 1.34,
+        "y_min": 0.32,
+        "y_max": 71.74
+    },
+    {
+        "image": "10.1021-jp3071585_Figure14_a.tiff",
+        "series": [
+            "BP",
+            "DPA",
+            "DPDA"
+        ],
+        "axes": [
+            "Time (min)",
+            "Reaction Products (mmol)"
+        ],
+        "x_min": -1.6736401673640167,
+        "x_max": 151.46443514644352,
+        "y_min": 0.00033472803347280337,
+        "y_max": 0.03330543933054393
+    },
+    {
+        "image": "10.1021-acs.est.8b01448_Figure5_b.tiff",
+        "series": [
+            "CuFe-110",
+            "CuFe-012"
+        ],
+        "axes": [
+            "1/T (1/K)",
+            "ln(rate)"
+        ],
+        "x_min": 0.003138392857142857,
+        "x_max": 0.0034732142857142856,
+        "y_min": -4.8337028824833705,
+        "y_max": -2.6793791574279378
+    },
+    {
+        "image": "10.1002-tcr.201800117_Figure34_b.tiff",
+        "series": [
+            "REM promoted CeO₂",
+            "pristine CeO₂"
+        ],
+        "axes": [
+            "Basicity / µmol CO₂ g⁻¹",
+            "Rate of deactivation / % XMeOH h⁻¹"
+        ],
+        "x_min": 374.28,
+        "x_max": 521.43,
+        "y_min": 0.06,
+        "y_max": 0.25
+    },
+    {
+        "image": "10.1021-acscatal.1c05984_Figure7_a.tiff",
+        "series": [
+            "CH₃OH",
+            "C₂H5OH"
+        ],
+        "axes": [
+            "Irradiation Time (h)",
+            "Yield (µmol·g⁻¹)"
+        ],
+        "x_min": 0.02564102564102564,
+        "x_max": 9.974358974358974,
+        "y_min": 0.0,
+        "y_max": 408.95522388059703
+    },
+    {
+        "image": "10.1002-advs.202100498_Figure3.tiff",
+        "series": [
+            "Gly-NCP",
+            "EG-NCP",
+            "NCP"
+        ],
+        "axes": [
+            "Scan rate (mVs⁻¹)",
+            "ΔJ=(Ja-Jc)/2(mA.cm⁻²)"
+        ],
+        "x_min": 0.49045,
+        "x_max": 5.03822,
+        "y_min": 0.00178,
+        "y_max": 0.01736
+    },
+    {
+        "image": "10.1021-acscatal.6b00005_Figure5_a.tiff",
+        "series": [
+            "1Co/γ-Al2O3",
+            "0.2Pt₁Co/γ-Al2O3",
+            "1Co/BaZrO3",
+            "0.2Pt₁Co/BaZrO3"
+        ],
+        "axes": [
+            "Temperature (°C)",
+            "CH₄ formation rate (µmol·s⁻¹·g⁻¹)"
+        ],
+        "x_min": 199.3348115299335,
+        "x_max": 350.3325942350333,
+        "y_min": 0.006830601092896175,
+        "y_max": 2.4453551912568305
+    },
+    {
+        "image": "10.1039_c3cy20809e_Figure8.tiff",
+        "series": [
+            "200°C",
+            "220°C",
+            "180°C"
+        ],
+        "axes": [
+            "Reaction time (min)",
+            "Yields of galactitol (%)"
+        ],
+        "x_min": -0.66,
+        "x_max": 299.34,
+        "y_min": -0.09,
+        "y_max": 6.49
+    },
+    {
+        "image": "10.1021-acs.iecr.7b01406_Figure11_e.tiff",
+        "series": [
+            "Rate (10-5 M/min)"
+        ],
+        "axes": [
+            "Epichlorohydrin (10⁻³ M)",
+            "Rate (10-5 M/min)"
+        ],
+        "x_min": 51.53061,
+        "x_max": 203.57143,
+        "y_min": 13.425,
+        "y_max": 19.0
+    },
+    {
+        "image": "10.1021-acs.energyfuels.8b01114_Figure8.tiff",
+        "series": [
+            "Conversion",
+            "C18OH",
+            "Alkanes",
+            "Ester"
+        ],
+        "axes": [
+            "Reaction Time/h",
+            "Conversion or Yields/%"
+        ],
+        "x_min": -0.06564551422319474,
+        "x_max": 10.043763676148796,
+        "y_min": 0.0,
+        "y_max": 95.39295392953929
+    },
+    {
+        "image": "10.1016_j.molcata.2013.04.011_Figure8_a.tiff",
+        "series": [
+            "55 bar",
+            "40 bar",
+            "20 bar"
+        ],
+        "axes": [
+            "Hydrogenation time, min.",
+            "Xylose conversion, %"
+        ],
+        "x_min": -0.38,
+        "x_max": 180.76,
+        "y_min": -0.73,
+        "y_max": 99.2
+    },
+    {
+        "image": "10.1021-acs.energyfuels.0c02012_Figure7_e.tiff",
+        "series": [
+            "0.1 g/l",
+            "0.15 g/l",
+            "0.2 g/l",
+            "0.25 g/l"
+        ],
+        "axes": [
+            "Time (min)",
+            "Cᵣ/Cᵢ"
+        ],
+        "x_min": 0.0,
+        "x_max": 60.30716723549488,
+        "y_min": 0.17297297297297298,
+        "y_max": 1.008108108108108
+    },
+    {
+        "image": "10.1038_s41467-022-28843-2_Figure5_e.tiff",
+        "series": [
+            "Pt black",
+            "Pt/WO₃",
+            "La2Sr2PtO7₊δ"
+        ],
+        "axes": [
+            "E vs. RHE (V)",
+            "log(R2) (log ohm)"
+        ],
+        "x_min": -0.04,
+        "x_max": 0.0,
+        "y_min": 1.81,
+        "y_max": 3.64
+    },
+    {
+        "image": "10.1021-acs.iecr.7b01406_Figure11_b.tiff",
+        "series": [
+            "Epichlorohydrin conv. (%)",
+            "Cyclic carbonate select. (%)"
+        ],
+        "axes": [
+            "Catalyst amount (mg)",
+            "Conversion and selectivity (%)"
+        ],
+        "x_min": 9.791666666666666,
+        "x_max": 60.208333333333336,
+        "y_min": 14.256198347107437,
+        "y_max": 97.31404958677686
+    },
+    {
+        "image": "10.1021-acs.est.8b01448_Figure1.tiff",
+        "series": [
+            "H₂O₂",
+            "Absorption",
+            "CuFe₂O₄ nanoplate"
+        ],
+        "axes": [
+            "Reaction time (min)",
+            "OFX (C/C₀)"
+        ],
+        "x_min": 0.0,
+        "x_max": 120.0,
+        "y_min": 0.11379310344827587,
+        "y_max": 0.993103448275862
+    },
+    {
+        "image": "10.1021-acs.iecr.8b02807_Figure3.tiff",
+        "series": [
+            "300 C",
+            "350 C",
+            "400 C"
+        ],
+        "axes": [
+            "Temperature (°C)",
+            "Weight %"
+        ],
+        "x_min": 24.63855421686747,
+        "x_max": 346.68674698795184,
+        "y_min": 0.0,
+        "y_max": 99.644128113879
+    },
+    {
+        "image": "10.1021-jp072243k_Figure8.tiff",
+        "series": [
+            "Ce0.8Cu0.2O₂",
+            "Ce0.9Cu0.1O₂",
+            "1CuO/CeO₂",
+            "5CuO/CeO₂"
+        ],
+        "axes": [
+            "Ar+ etching time (min)",
+            "Cu/Ce ratio"
+        ],
+        "x_min": -0.017543859649122806,
+        "x_max": 10.052631578947368,
+        "y_min": 0.06,
+        "y_max": 0.23043478260869565
+    },
+    {
+        "image": "10.1016-j.fuel.2016.01.038_Figure1_b.tiff",
+        "series": [
+            "B-0",
+            "B-10",
+            "B-20",
+            "B-100"
+        ],
+        "axes": [
+            "Engine Load (N)",
+            "Brake Thermal Efficiency (%)"
+        ],
+        "x_min": 1.94,
+        "x_max": 8.09,
+        "y_min": 7.86,
+        "y_max": 20.21
+    },
+    {
+        "image": "10.1021-acs.est.2c05174_Figure3_b.tiff",
+        "series": [
+            "α-$\\mathdefault{MNO_2}$/S0",
+            "α-$\\mathdefault{MNO_2}$/S1",
+            "α-$\\mathdefault{MNO_2}$/S₂",
+            "α-$\\mathdefault{MNO_2}$/S3",
+            "α-$\\mathdefault{MNO_2}$/S4",
+            "Mn-USY-2"
+        ],
+        "axes": [
+            "Time (h)",
+            "COₓ Selectivity (%)"
+        ],
+        "x_min": 0.48548812664907653,
+        "x_max": 8.021108179419524,
+        "y_min": 37.014925373134325,
+        "y_max": 94.92537313432835
+    },
+    {
+        "image": "10.1021-acs.est.7b00136_Figure7_a.tiff",
+        "series": [
+            "Mn₃O₄",
+            "FeMnOₓ",
+            "FeOₓ"
+        ],
+        "axes": [
+            "Temperature (°C)",
+            "MEK conversion (%)"
+        ],
+        "x_min": 99.67585089141005,
+        "x_max": 289.9513776337115,
+        "y_min": 3.930131004366812,
+        "y_max": 100.43668122270742
+    },
+    {
+        "image": "10.1039_d2nj00067a_Figure7_a.tiff",
+        "series": [
+            "Blank",
+            "WO₃-x",
+            "ZnF",
+            "10WZF",
+            "15WZF",
+            "20WZF"
+        ],
+        "axes": [
+            "Time (min)",
+            "C/C₀"
+        ],
+        "x_min": -15.27,
+        "x_max": 30.21,
+        "y_min": 0.01,
+        "y_max": 1.01
+    },
+    {
+        "image": "10.1007_s10562-005-5853-7_Figure6_b.tiff",
+        "series": [
+            "CZA01",
+            "CZA02",
+            "CZA03"
+        ],
+        "axes": [
+            "Temperature (°C)",
+            "RH₂ (mol.g(cat.)⁻¹·h⁻¹)"
+        ],
+        "x_min": 179.84,
+        "x_max": 250.05,
+        "y_min": 0.15,
+        "y_max": 0.33
+    },
+    {
+        "image": "10.1016_j.molcata.2013.04.011_Figure5_a.tiff",
+        "series": [
+            "1200 rpm",
+            "1000 rpm",
+            "800 rpm",
+            "400 rpm"
+        ],
+        "axes": [
+            "Hydrogenation time, min.",
+            "Xylose conversion, %"
+        ],
+        "x_min": 0.15,
+        "x_max": 180.0,
+        "y_min": -0.6,
+        "y_max": 99.73
+    },
+    {
+        "image": "10.1021-jp072243k_Figure13.tiff",
+        "series": [
+            "0.5CuO/CeO₂",
+            "1CuO/CeO₂",
+            "5CuO/CeO₂",
+            "Ce0.95Cu0.05O₂",
+            "Ce0.9Cu0.1O₂",
+            "Ce0.8Cu0.2O₂"
+        ],
+        "axes": [
+            "O₂ conversion (%)",
+            "conv. H₂/conv. CO"
+        ],
+        "x_min": 4.358974358974359,
+        "x_max": 75.0,
+        "y_min": 5.509641873278237e-05,
+        "y_max": 0.022258953168044077
+    },
+    {
+        "image": "10.1039_d0ta04388e_Figure4.tiff",
+        "series": [
+            "NF",
+            "Pt/C/NF",
+            "NiMoO4/NF",
+            "Ni-MoO₂/NF",
+            "Ni@C-MoO₂/NF"
+        ],
+        "axes": [
+            "log(|j/mA cm⁻²)|)",
+            "E/V vs. RHE"
+        ],
+        "x_min": 0.50794,
+        "x_max": 2.55238,
+        "y_min": 0.006,
+        "y_max": 0.372
+    },
+    {
+        "image": "10.1021-acs.est.2c06514_Figure1.tiff",
+        "series": [
+            "Toluene in Mixture",
+            "Toluene Alone"
+        ],
+        "axes": [
+            "Temperature (°C)",
+            "Toluene conversion (%)"
+        ],
+        "x_min": 76.73469387755102,
+        "x_max": 238.5487528344671,
+        "y_min": 0.0,
+        "y_max": 101.73611111111111
+    },
+    {
+        "image": "10.1002-ceat.200800413_Figure8.tiff",
+        "series": [
+            "CH₂",
+            "H₂",
+            "CO₂",
+            "CO"
+        ],
+        "axes": [
+            "dry axial gas concentration [vol.-%]",
+            "fluidized bed height [mm]"
+        ],
+        "x_min": -0.85,
+        "x_max": 74.87,
+        "y_min": -0.36,
+        "y_max": 30.0
+    },
+    {
+        "image": "10.1021-acs.iecr.7b02095_Figure7.tiff",
+        "series": [
+            "Mo",
+            "Ga",
+            "GaPt",
+            "Pt"
+        ],
+        "axes": [
+            "Time-on-stream (minute)",
+            "Ethylene selectivity (wt%)"
+        ],
+        "x_min": -0.48231511254019294,
+        "x_max": 285.53054662379424,
+        "y_min": 57.125748502994014,
+        "y_max": 100.95808383233533
+    },
+    {
+        "image": "10.1021-acs.est.7b00136_Figure7_d.tiff",
+        "series": [
+            "Mn₃O₄",
+            "FeMnOₓ",
+            "FeOₓ"
+        ],
+        "axes": [
+            "Temperature (°C)",
+            "CO yield (%)"
+        ],
+        "x_min": 99.67637540453075,
+        "x_max": 290.6148867313916,
+        "y_min": 0.012958963282937365,
+        "y_max": 2.7926565874730023
+    },
+    {
+        "image": "10.1021-acs.est.2c06514_Figure2_b.tiff",
+        "series": [
+            "EA",
+            "EA-M"
+        ],
+        "axes": [
+            "Temperature (°C)",
+            "Ethyl acetate conversion (%)"
+        ],
+        "x_min": 76.9028871391076,
+        "x_max": 294.750656167979,
+        "y_min": 0.0,
+        "y_max": 101.36054421768708
+    },
+    {
+        "image": "10.1021-jacs.7b04141_Figure5_d.tiff",
+        "series": [
+            "3D-Por-COF",
+            "3D-CuPor-COF"
+        ],
+        "axes": [
+            "Time (min)",
+            "Content of DMA (%)"
+        ],
+        "x_min": 0.0,
+        "x_max": 718.8461538461538,
+        "y_min": 0.0,
+        "y_max": 99.55357142857143
+    },
+    {
+        "image": "10.1016_j.molcata.2013.04.011_Figure8_b.tiff",
+        "series": [
+            "55 bar",
+            "40 bar",
+            "20 bar"
+        ],
+        "axes": [
+            "Xylose conversion, %",
+            "Xylitol selectivity, %"
+        ],
+        "x_min": 27.32,
+        "x_max": 100.0,
+        "y_min": 81.98,
+        "y_max": 97.75
+    },
+    {
+        "image": "10.1021-acscatal.9b02128_Figure3.tiff",
+        "series": [
+            "Au/ZnO (H₂-523K)",
+            "Au/ZnO (H₂-573K)",
+            "Au/ZnO (O₂-523K)",
+            "Au/ZnO (O₂-573K)"
+        ],
+        "axes": [
+            "1000 / T (K⁻¹)",
+            "Ln (r / molCO · min⁻¹ · gcat⁻¹)"
+        ],
+        "x_min": 2.3363636363636364,
+        "x_max": 5.790909090909091,
+        "y_min": -12.471882640586797,
+        "y_max": -5.628361858190709
+    },
+    {
+        "image": "10.1038_s41467-022-33038-w_Figure9_a.tiff",
+        "series": [
+            "0.9%PtCu@CuZrOₓ",
+            "Cu-CuZrOₓ",
+            "0.9%Pt₁+Ptn/Cu@CuZrOₓ",
+            "0.9%Ptn/Cu@CuZrOₓ",
+            "0.5%Pt₁/Cu-CuZrOₓ"
+        ],
+        "axes": [
+            "Time (h)",
+            "Glycerol Conversion (%)"
+        ],
+        "x_min": -0.02,
+        "x_max": 9,
+        "y_min": -0.76,
+        "y_max": 90
+    },
+    {
+        "image": "10.1002-ceat.200800413_Figure7.tiff",
+        "series": [
+            "CH₄",
+            "H₂",
+            "CO₂",
+            "CO"
+        ],
+        "axes": [
+            "dry axial gas concentration [vol.-%]",
+            "fluidized bed height [mm]"
+        ],
+        "x_min": -0.37,
+        "x_max": 72.48,
+        "y_min": -0.49,
+        "y_max": 30.1
+    },
+    {
+        "image": "10.1021-acscatal.2c02137_Figure9_a.tiff",
+        "series": [
+            "M100",
+            "M150",
+            "M200",
+            "M250"
+        ],
+        "axes": [
+            "Charge (C)",
+            "FFL Concentration (mM)"
+        ],
+        "x_min": 0.23121387283237027,
+        "x_max": 201.38728323699422,
+        "y_min": -0.18072289156626464,
+        "y_max": 20.12048192771084
+    },
+    {
+        "image": "10.1002-aic.14764_Figure10_c.tiff",
+        "series": [
+            "With H₂ extraction",
+            "Without H₂ extraction"
+        ],
+        "axes": [
+            "Feed pressure [MPa]",
+            "MCH conversion [-]:"
+        ],
+        "x_min": 0.1,
+        "x_max": 0.23,
+        "y_min": 0.22,
+        "y_max": 0.87
+    },
+    {
+        "image": "10.1002-ceat.200800413_Figure6.tiff",
+        "series": [
+            "CH₄",
+            "H₂",
+            "CO₂",
+            "CO"
+        ],
+        "axes": [
+            "dry axial gas concentration [vol.%]",
+            "fluidized bed height [mm]"
+        ],
+        "x_min": -0.55,
+        "x_max": 76.51,
+        "y_min": -0.2,
+        "y_max": 30.1
+    },
+    {
+        "image": "10.1002-tcr.201800117_Figure32_b2.tiff",
+        "series": [
+            "CeO₂",
+            "5 wt%",
+            "1 wt%",
+            "0.25 wt%"
+        ],
+        "axes": [
+            "Time on stream / h",
+            "XMeOH / %"
+        ],
+        "x_min": 0.83,
+        "x_max": 98.9,
+        "y_min": 63.22,
+        "y_max": 92.88
+    },
+    {
+        "image": "10.1021-ja400238r_Figure4.tiff",
+        "series": [
+            "H₂",
+            "O₂"
+        ],
+        "axes": [
+            "Time / h",
+            "Amounts of products / mmol"
+        ],
+        "x_min": 0.035398230088495575,
+        "x_max": 17.168141592920353,
+        "y_min": -0.005970149253731343,
+        "y_max": 1.6955223880597015
+    },
+    {
+        "image": "10.1021-acs.iecr.7b01406_Figure11_c.tiff",
+        "series": [
+            "Epichlorohydrin conv. (%)",
+            "Cyclic carbonate select. (%)"
+        ],
+        "axes": [
+            "Temperature (K)",
+            "Conversion and selectivity (%)"
+        ],
+        "x_min": 352.88659793814435,
+        "x_max": 402.9896907216495,
+        "y_min": 11.270491803278688,
+        "y_max": 97.3360655737705
+    },
+    {
+        "image": "10.1021-acssuschemeng.8b00129_Figure8.tiff",
+        "series": [
+            "Phenol",
+            "Furfural",
+            "HMF",
+            "LGO",
+            "2-acetyl-furan",
+            "Methyl-phenol"
+        ],
+        "axes": [
+            "Loading ratio of AC3 to cellulose",
+            "Selectivity (%)"
+        ],
+        "x_min": 0.0,
+        "x_max": 1.0034305317324186,
+        "y_min": -0.6564551422319475,
+        "y_max": 98.6870897155361
+    },
+    {
+        "image": "10.1021-jacs.2c08655_Figure5_b.tiff",
+        "series": [
+            "HCOOH",
+            "CO",
+            "CO₂"
+        ],
+        "axes": [
+            "Reaction time (h)",
+            "Carbon yield (%)"
+        ],
+        "x_min": 0.0,
+        "x_max": 12.136674259681094,
+        "y_min": 0.1607717041800643,
+        "y_max": 43.89067524115756
+    },
+    {
+        "image": "10.1002-adsc.200700132_Figure8_a.tiff",
+        "series": [
+            "octenes",
+            "aldehydes",
+            "branched amine",
+            "linear amine",
+            "enamine",
+            "aldol product",
+            "N-formylpiperidine"
+        ],
+        "axes": [
+            "t [min]",
+            "amount [%]"
+        ],
+        "x_min": 0.51,
+        "x_max": 240.89,
+        "y_min": -0.27,
+        "y_max": 100.0
+    },
+    {
+        "image": "10.1021-acs.energyfuels.0c02012_Figure8_b.tiff",
+        "series": [
+            "40 W/m²",
+            "60 W/m²",
+            "80 W/m²",
+            "100 W/m²"
+        ],
+        "axes": [
+            "Time (min)",
+            "Cᵣ/Cᵢ"
+        ],
+        "x_min": 0.0,
+        "x_max": 59.89528795811518,
+        "y_min": 0.17886178861788618,
+        "y_max": 1.002710027100271
+    },
+    {
+        "image": "10.1021-cs300198u_Figure17_c.tiff",
+        "series": [
+            "C₃H₈ Conversion (%)"
+        ],
+        "axes": [
+            "Hard/Total Cr(VI) area",
+            "C₃H₈ Conversion (%)"
+        ],
+        "x_min": 0.69609,
+        "x_max": 0.91172,
+        "y_min": 20.81081,
+        "y_max": 44.32432
+    },
+    {
+        "image": "10.1021-acscatal.0c04360_Figure2_a.tiff",
+        "series": [
+            "NAD+(Conversion)",
+            "1,4-NADH",
+            "1,6-NADH",
+            "Unknown"
+        ],
+        "axes": [
+            "Time (min)",
+            "Selectivity/Conversion (%)"
+        ],
+        "x_min": 0.3858520900321543,
+        "x_max": 120.7717041800643,
+        "y_min": 0.0,
+        "y_max": 80.0
+    },
+    {
+        "image": "10.1021-acs.est.9b07069_Figure6_c.tiff",
+        "series": [
+            "Quaternary N",
+            "Pyridine-N-oxide"
+        ],
+        "axes": [
+            "Temperature (°C)",
+            "N components (%)"
+        ],
+        "x_min": 448.723897911833,
+        "x_max": 1048.0278422273782,
+        "y_min": 0.1164021164021164,
+        "y_max": 3.068783068783069
+    },
+    {
+        "image": "10.1002-anie.201609077_Figure1.tiff",
+        "series": [
+            "Methanol",
+            "Ethyl formate",
+            "Formic acid"
+        ],
+        "axes": [
+            "t / h",
+            "Eq. to [Co]"
+        ],
+        "x_min": 0.0,
+        "x_max": 96.41,
+        "y_min": -0.23,
+        "y_max": 77.96
+    },
+    {
+        "image": "10.1021-acs.est.2c06514_Figure4_e.tiff",
+        "series": [
+            "Tol",
+            "EA",
+            "EA-M(E+T)",
+            "Tol-M(E+T)"
+        ],
+        "axes": [
+            "Temperature (°C)",
+            "Ethyl acetate/Toluene conversion (%)"
+        ],
+        "x_min": 76.59574468085106,
+        "x_max": 256.9148936170213,
+        "y_min": 0.0,
+        "y_max": 101.52091254752851
+    },
+    {
+        "image": "10.1007_s10562-010-0506-x_Figure1_pt2a.tiff",
+        "series": [
+            "0 h",
+            "20 h",
+            "60 h"
+        ],
+        "axes": [
+            "Temperature/°C",
+            "Conversion/%"
+        ],
+        "x_min": 300.0,
+        "x_max": 400.0,
+        "y_min": 6.99,
+        "y_max": 96.5
+    },
+    {
+        "image": "10.1021-acs.iecr.7b02095_Figure8.tiff",
+        "series": [
+            "Mo",
+            "Ga",
+            "GaPt",
+            "Pt"
+        ],
+        "axes": [
+            "Time-on-stream (minute)",
+            "H₂ Concentration (volume %)"
+        ],
+        "x_min": 0.0,
+        "x_max": 287.6190476190476,
+        "y_min": 0.5756578947368421,
+        "y_max": 22.94407894736842
+    },
+    {
+        "image": "10.1021-cs500733j_Figure5_b.tiff",
+        "series": [
+            "Ea=32.8 kJ/mol",
+            "Ea=40.0 kJ/mol",
+            "Ea=46.6 kJ/mol",
+            "Ea=52.0 kJ/mol"
+        ],
+        "axes": [
+            "1/T (K⁻¹)",
+            "Ln(TOF)"
+        ],
+        "x_min": 0.0021105058365758753,
+        "x_max": 0.002691828793774319,
+        "y_min": -4.993865030674847,
+        "y_max": -0.23312883435582865
+    },
+    {
+        "image": "10.1021-cs500733j_Figure17_a.tiff",
+        "series": [
+            "Ln (Aapp)"
+        ],
+        "axes": [
+            "Eapp (kJ/mol)",
+            "Ln (Aapp)"
+        ],
+        "x_min": 32.72152,
+        "x_max": 51.83544,
+        "y_min": 8.01136,
+        "y_max": 12.27273
+    },
+    {
+        "image": "10.1021-ef050085v_Figure6.tiff",
+        "series": [
+            "Fe slurry RW",
+            "Fe slurry RW + condensates"
+        ],
+        "axes": [
+            "C23+ Conversion, %",
+            "Diesel (C10-C22) Yield, wt%"
+        ],
+        "x_min": 23.932411674347158,
+        "x_max": 97.05069124423963,
+        "y_min": 24.39252336448598,
+        "y_max": 66.9158878504673
+    },
+    {
+        "image": "10.1021-ie070295q_Figure1.tiff",
+        "series": [
+            "T=30°C",
+            "T=0°C"
+        ],
+        "axes": [
+            "Reaction Time (min)",
+            "Methyl ester Yield(%)"
+        ],
+        "x_min": 9.814126394052044,
+        "x_max": 60.09293680297398,
+        "y_min": 78.5,
+        "y_max": 81.09647058823529
+    },
+    {
+        "image": "10.1021-acs.energyfuels.0c02012_Figure7_d.tiff",
+        "series": [
+            "0 wt% g",
+            "8 wt% g",
+            "10 wt% g",
+            "12 wt% g"
+        ],
+        "axes": [
+            "Time (min)",
+            "Cᵣ/Cᵢ"
+        ],
+        "x_min": 0.0,
+        "x_max": 59.80769230769231,
+        "y_min": 0.17613636363636365,
+        "y_max": 1.0142045454545454
+    },
+    {
+        "image": "10.3390-app2030641_Figure6.tiff",
+        "series": [
+            "Yield of biodiesel (%)"
+        ],
+        "axes": [
+            "Methanol/oil molar ratio",
+            "Yield of biodiesel (%)"
+        ],
+        "x_min": 10.01961,
+        "x_max": 20.09804,
+        "y_min": 41.52381,
+        "y_max": 90.85714
+    },
+    {
+        "image": "10.1007_s10562-005-5853-7_Figure6_a.tiff",
+        "series": [
+            "CZA01",
+            "CZA02",
+            "CZA03"
+        ],
+        "axes": [
+            "Temperature (°C)",
+            "CH₃OH conversion (mol.%)"
+        ],
+        "x_min": 180,
+        "x_max": 250,
+        "y_min": 44.89,
+        "y_max": 99.45
+    },
+    {
+        "image": "10.1021-cs300198u_Figure10_c.tiff",
+        "series": [
+            "700 °C",
+            "600 °C",
+            "500 °C",
+            "400 °C"
+        ],
+        "axes": [
+            "Time (min)",
+            "Propylene Yield (%)"
+        ],
+        "x_min": 10.340909090909092,
+        "x_max": 123.29545454545455,
+        "y_min": -0.6936416184971098,
+        "y_max": 51.50289017341041
+    },
+    {
+        "image": "10.1021-acscatal.6b00005_Figure6_a.tiff",
+        "series": [
+            "1Co0.2Pt/BaZr$\\mathdefault{O_3}$",
+            "1Co0.2Pt/Ba$\\mathdefault{Zr_0.95}$$\\mathdefault{Y_0.05}$$\\mathdefault{O_3-δ}",
+            "1Co0.2Pt/Ba$\\mathdefault{Zr_0.8}$$\\mathdefault{Y_0.2}$$\\mathdefault{O_3-δ}$"
+        ],
+        "axes": [
+            "Temperature (°C)",
+            "CH₄ formation rate (µmol.s⁻¹.g⁻¹)"
+        ],
+        "x_min": 249.38181818181818,
+        "x_max": 350.1818181818182,
+        "y_min": 0.0,
+        "y_max": 2.4274406332453826
+    },
+    {
+        "image": "10.1021-acscatal.9b02128_Figure1_b.tiff",
+        "series": [
+            "Au/ZnO (H₂-xK)",
+            "Au/ZnO (O₂-xK)"
+        ],
+        "axes": [
+            "Au particle size (nm)",
+            "CO conversion at 223K, %"
+        ],
+        "x_min": 1.4713541666666667,
+        "x_max": 4.192708333333333,
+        "y_min": 1.3020833333333333,
+        "y_max": 90.88541666666667
+    },
+    {
+        "image": "10.1021-ja808855v_Figure6.tiff",
+        "series": [
+            "no D₂O",
+            "60 equiv. D₂O"
+        ],
+        "axes": [
+            "time/s",
+            "ln([1-DMSO]t/[1-DMSO)t=0)"
+        ],
+        "x_min": 0.9434,
+        "x_max": 217.45283,
+        "y_min": -0.14652,
+        "y_max": -0.00652
+    },
+    {
+        "image": "10.1021-acs.iecr.7b02951_Figure11.tiff",
+        "series": [
+            "glycerol",
+            "1,3-PDO",
+            "1,2-PDO",
+            "1-PO",
+            "2-PO"
+        ],
+        "axes": [
+            "Pressure (MPa)",
+            "Con,Sel (%)"
+        ],
+        "x_min": 1.9793388429752066,
+        "x_max": 7.010330578512397,
+        "y_min": 2.0881670533642693,
+        "y_max": 56.24129930394432
+    },
+    {
+        "image": "10.1016-j.fuel.2016.01.038_Figure1_a.tiff",
+        "series": [
+            "B-20",
+            "B-10",
+            "B-100",
+            "B-0"
+        ],
+        "axes": [
+            "Engine Load (N)",
+            "NOₓ Emission (ppm)"
+        ],
+        "x_min": 1.9482758620689655,
+        "x_max": 8.10344827586207,
+        "y_min": 84.75247524752476,
+        "y_max": 224.15841584158414
+    },
+    {
+        "image": "10.1021-jacs.8b05108_Figure9.tiff",
+        "series": [
+            "1b",
+            "4b",
+            "control",
+            "3b"
+        ],
+        "axes": [
+            "Time / min",
+            "H₂/mL"
+        ],
+        "x_min": 0.40431266846361186,
+        "x_max": 180.7277628032345,
+        "y_min": -0.011538461538461539,
+        "y_max": 3.2192307692307693
+    },
+    {
+        "image": "10.1021-acs.energyfuels.0c02012_Figure8_e.tiff",
+        "series": [
+            "298 K",
+            "318 K",
+            "328 K",
+            "338 K"
+        ],
+        "axes": [
+            "Time (min)",
+            "Cᵣ/Cᵢ"
+        ],
+        "x_min": 0.0,
+        "x_max": 60.0,
+        "y_min": 0.19879518072289157,
+        "y_max": 0.9909638554216867
+    },
+    {
+        "image": "10.1007_s10562-005-5853-7_Figure7_a.tiff",
+        "series": [
+            "CH₃OH conversion",
+            "H₂ selectivity"
+        ],
+        "axes": [
+            "WHSV (h⁻¹)",
+            "Conversion or selectivity (%)"
+        ],
+        "x_min": 4.08,
+        "x_max": 15.55,
+        "y_min": 71.08,
+        "y_max": 100.0
+    },
+    {
+        "image": "10.1021-acs.est.2c06514_Figure4_d.tiff",
+        "series": [
+            "Tol",
+            "AC",
+            "Tol-M(A+T)",
+            "AC-M(A+T)"
+        ],
+        "axes": [
+            "Temperature (°C)",
+            "Acetone/ Toluene conversion (%)"
+        ],
+        "x_min": 75.09,
+        "x_max": 255.96,
+        "y_min": -0.36,
+        "y_max": 100.73
+    },
+    {
+        "image": "10.1021-acs.est.8b01448_Figure5_a.tiff",
+        "series": [
+            "CuFe-110",
+            "CuFe-012"
+        ],
+        "axes": [
+            "Reaction time (min)",
+            "H₂O₂ (C/C₀)"
+        ],
+        "x_min": 0.0,
+        "x_max": 120.56603773584905,
+        "y_min": 0.007352941176470588,
+        "y_max": 1.0049019607843137
+    },
+    {
+        "image": "10.1021-acs.iecr.7b01406_Figure12_a.tiff",
+        "series": [
+            "ln(k)"
+        ],
+        "axes": [
+            "1/T × 10⁻³ K⁻¹",
+            "ln(k)"
+        ],
+        "x_min": 2.54038,
+        "x_max": 2.82404,
+        "y_min": -14.61579,
+        "y_max": -12.46842
+    },
+    {
+        "image": "10.1039_d0ta04388e_Figure6.tiff",
+        "series": [
+            "Ni@C-MoO₂/NF",
+            "Ni-MoO₂/NF",
+            "NiMoO4/NF",
+            "IrO₂/C/NF",
+            "NF"
+        ],
+        "axes": [
+            "log (|j/mA cm⁻²)|)",
+            "E/V vs. RHE"
+        ],
+        "x_min": 1.30769,
+        "x_max": 3.21231,
+        "y_min": 1.41262,
+        "y_max": 1.8068
+    },
+    {
+        "image": "10.1021-acs.est.2c06514_Figure4_c.tiff",
+        "series": [
+            "Tol",
+            "Tol-M(A+E+T)"
+        ],
+        "axes": [
+            "Temperature (°C)",
+            "Toluene conversion (%)"
+        ],
+        "x_min": 75.08650519031141,
+        "x_max": 237.0242214532872,
+        "y_min": 0.0,
+        "y_max": 101.4336917562724
+    },
+    {
+        "image": "10.1021-acs.accounts.8b00403_Figure8_h.tiff",
+        "series": [
+            "k1 (×10⁻¹⁵ cm³ molecule⁻¹s⁻¹)"
+        ],
+        "axes": [
+            "T (K)",
+            "k1 (×10⁻¹⁵ cm³ molecule⁻¹s⁻¹)"
+        ],
+        "x_min": 300.0,
+        "x_max": 610.95,
+        "y_min": 1.76,
+        "y_max": 7.85
+    },
+    {
+        "image": "10.1021-acs.energyfuels.0c02012_Figure7_b.tiff",
+        "series": [
+            "ZnO",
+            "ZnO+Light",
+            "ZnO+US",
+            "ZnO+US+Light",
+            "CuO",
+            "CuO+Light",
+            "CuO+US",
+            "CuO+US+Light"
+        ],
+        "axes": [
+            "Time (min)",
+            "Cᵣ/Cᵢ"
+        ],
+        "x_min": -0.14286,
+        "x_max": 57.35714,
+        "y_min": 0.71339,
+        "y_max": 1.00893
+    },
+    {
+        "image": "10.1021-acs.est.9b07069_Figure5_a.tiff",
+        "series": [
+            "(002) FHWM",
+            "(101) FHWM"
+        ],
+        "axes": [
+            "Temperature (°C)",
+            "FWHM (° 2θ)"
+        ],
+        "x_min": 447.6953907815631,
+        "x_max": 1053.7074148296592,
+        "y_min": 4.8501362397820165,
+        "y_max": 11.389645776566757
+    },
+    {
+        "image": "10.1021-acs.energyfuels.0c02012_Figure7_a.tiff",
+        "series": [
+            "Us",
+            "Light",
+            "Light+US"
+        ],
+        "axes": [
+            "Time (min)",
+            "Cᵣ/Cᵢ"
+        ],
+        "x_min": -0.15789,
+        "x_max": 59.47368,
+        "y_min": 0.90459,
+        "y_max": 1.00153
+    },
+    {
+        "image": "10.1002-cctc.201500119_Figure7.tiff",
+        "series": [
+            "HMF yield",
+            "DFF yield",
+            "FDCA yield"
+        ],
+        "axes": [
+            "Time (h)",
+            "Product yield (%)"
+        ],
+        "x_min": 0.94,
+        "x_max": 12.03,
+        "y_min": 0.64,
+        "y_max": 41.95
+    },
+    {
+        "image": "10.1021-acs.iecr.6b04337_Figure6_c.tiff",
+        "series": [
+            "473 K",
+            "453 K"
+        ],
+        "axes": [
+            "Surface Cu° atoms (mmol gcat⁻¹)",
+            "CO conversion (%)"
+        ],
+        "x_min": 0.5553571428571429,
+        "x_max": 1.1017857142857144,
+        "y_min": 32.055749128919864,
+        "y_max": 93.03135888501743
+    },
+    {
+        "image": "10.1021-acsomega.8b00746_Figure9.tiff",
+        "series": [
+            "conversion of Gly",
+            "yield of GC"
+        ],
+        "axes": [
+            "Time (h)",
+            "(%)"
+        ],
+        "x_min": 0.0,
+        "x_max": 27.066176470588236,
+        "y_min": 0.8450704225352113,
+        "y_max": 96.61971830985915
+    },
+    {
+        "image": "10.1021-ie070295q_Figure2_a.tiff",
+        "series": [
+            "Methanol/Oil=6:1",
+            "Methanol/Oil=5:1",
+            "Methanol/Oil=4:1",
+            "Methanol/Oil=3:1"
+        ],
+        "axes": [
+            "Residence Time (min)",
+            "Methyl ester Yield (%)"
+        ],
+        "x_min": 1.0896226415094339,
+        "x_max": 10.827044025157234,
+        "y_min": 54.21166306695464,
+        "y_max": 96.76025917926566
+    },
+    {
+        "image": "10.1021-ja403671u_Figure9_b.tiff",
+        "series": [
+            "C6D₂0",
+            "C6D40",
+            "C10D40",
+            "C16D40",
+            "BTMA20"
+        ],
+        "axes": [
+            "Temperature (°C)",
+            "Conductivity (mS/cm)"
+        ],
+        "x_min": 19.334811529933482,
+        "x_max": 80.1330376940133,
+        "y_min": 1.915014164305949,
+        "y_max": 17.23512747875354
+    },
+    {
+        "image": "10.1021-acs.chemmater.5b02177_Figure5_b.tiff",
+        "series": [
+            "II",
+            "III",
+            "IV"
+        ],
+        "axes": [
+            "log j (mA cm⁻²)",
+            "Potential (V vs. RHE)"
+        ],
+        "x_min": -0.8526946107784432,
+        "x_max": 0.9628742514970061,
+        "y_min": 1.5603986710963456,
+        "y_max": 1.6764119601328904
+    },
+    {
+        "image": "10.1021-acsaem.0c00157_Figure7_b.tiff",
+        "series": [
+            "Flat Cu-Sn",
+            "Cu-Sn rod",
+            "3D-h Cu-Sn"
+        ],
+        "axes": [
+            "Potential (VRHE)",
+            "CO faradaic efficiency (%)"
+        ],
+        "x_min": -1.0035555555555555,
+        "x_max": -0.14666666666666667,
+        "y_min": -0.970873786407767,
+        "y_max": 100.48543689320388
+    },
+    {
+        "image": "10.1021-cs300198u_Figure10_a.tiff",
+        "series": [
+            "700 °C",
+            "600 °C",
+            "500 °C",
+            "400 °C"
+        ],
+        "axes": [
+            "Time (min)",
+            "Propane Conversion (%)"
+        ],
+        "x_min": 10.8,
+        "x_max": 124.4,
+        "y_min": -0.5263157894736842,
+        "y_max": 83.94736842105263
+    },
+    {
+        "image": "10.1021-ja403671u_Figure11_b.tiff",
+        "series": [
+            "C6D40",
+            "C10D40",
+            "C16D40",
+            "BTMA20"
+        ],
+        "axes": [
+            "Time (h)",
+            "Conductivity (mS/cm)"
+        ],
+        "x_min": -13.422818791946309,
+        "x_max": 2008.9485458612976,
+        "y_min": 1.35,
+        "y_max": 6.166666666666667
+    },
+    {
+        "image": "10.1002-chem.201102936_Figure1.tiff",
+        "series": [
+            "reference",
+            "addition of metallic mercury",
+            "addition of poly(4-vinylpyridine)",
+            "poly(4-vinylpyridine)",
+            "metallic mercury"
+        ],
+        "axes": [
+            "reaction time [h]",
+            "conversion [%]"
+        ],
+        "x_min": -0.11,
+        "x_max": 20.04,
+        "y_min": -0.71,
+        "y_max": 99.29
+    },
+    {
+        "image": "10.1021-ie070295q_Figure2_c.tiff",
+        "series": [
+            "Methanol/Oil=6:1",
+            "Methanol/Oil=5:1",
+            "Methanol/Oil=4:1",
+            "Methanol/Oil=3:1"
+        ],
+        "axes": [
+            "Residence Time (min)",
+            "Methyl ester Yield (%)"
+        ],
+        "x_min": 2.022116903633491,
+        "x_max": 15.570300157977883,
+        "y_min": 45.2060737527115,
+        "y_max": 83.38394793926247
+    },
+    {
+        "image": "10.1021-acs.est.9b07069_Figure6_a.tiff",
+        "series": [
+            "H/C",
+            "O/C",
+            "(N+O)/C"
+        ],
+        "axes": [
+            "Temperature (°C)",
+            "Ratio"
+        ],
+        "x_min": 445.9016393442623,
+        "x_max": 1050.8196721311474,
+        "y_min": 0.013017751479289942,
+        "y_max": 0.36923076923076925
+    },
+    {
+        "image": "10.1021-acs.est.2c05174_Figure3_a.tiff",
+        "series": [
+            "α-$\\mathdefault{MNO_2}$/Z-S0",
+            "α-$\\mathdefault{MNO_2}$/Z-S1",
+            "α-$\\mathdefault{MNO_2}$/Z-S₂",
+            "α-$\\mathdefault{MNO_2}$/Z-S3",
+            "α-$\\mathdefault{MNO_2}$/Z-S4",
+            "Mn-USY-2"
+        ],
+        "axes": [
+            "Time (h)",
+            "Toluene Conversion (%)"
+        ],
+        "x_min": 0.48677248677248675,
+        "x_max": 8.042328042328043,
+        "y_min": 37.95180722891566,
+        "y_max": 100.60240963855422
+    },
+    {
+        "image": "10.1002-smll.201803500_Figure4.tiff",
+        "series": [
+            "0.65 V",
+            "0.60V",
+            "0.55 V",
+            "0.5 V",
+            "0.45 V",
+            "0.4 V"
+        ],
+        "axes": [
+            "ω⁻¹/2(rad⁻¹/2 s⁻¹/2)",
+            "J⁻¹(mA⁻¹ cm²)"
+        ],
+        "x_min": 0.0221,
+        "x_max": 0.05042,
+        "y_min": -0.40809,
+        "y_max": -0.20184
+    },
+    {
+        "image": "10.1021-acs.est.7b00136_Figure7_b.tiff",
+        "series": [
+            "Mn₃O₄",
+            "FeMnOₓ",
+            "FeOₓ"
+        ],
+        "axes": [
+            "103/T (K⁻¹)",
+            "ln(K) (mLg⁻¹s⁻¹)"
+        ],
+        "x_min": 2.0683168316831684,
+        "x_max": 2.482178217821782,
+        "y_min": -15.827433628318584,
+        "y_max": -14.495575221238939
+    },
+    {
+        "image": "10.1021-jp911861q_Figure1.tiff",
+        "series": [
+            "CeO₂",
+            "MnOₓ",
+            "NbOₓ",
+            "NbCe",
+            "MnCe",
+            "MnNbCe"
+        ],
+        "axes": [
+            "Temperature / °C",
+            "DeNOₓ / %"
+        ],
+        "x_min": 146.15384615384616,
+        "x_max": 453.84615384615387,
+        "y_min": -84.24507658643326,
+        "y_max": 96.49890590809628
+    },
+    {
+        "image": "10.1021-jp911861q_Figure14.tiff",
+        "series": [
+            "MnNbCe 4 days, 650°C",
+            "1:2-MnNbCe 4 days, 650°C",
+            "1:2 MnNb 4 days, 650°C"
+        ],
+        "axes": [
+            "Temperature / °C",
+            "DeNOₓ / %"
+        ],
+        "x_min": 150.0,
+        "x_max": 351.2,
+        "y_min": 15.964523281596453,
+        "y_max": 96.23059866962306
+    },
+    {
+        "image": "10.1007_s00449-017-1869-9_Figure8_b.tiff",
+        "series": [
+            "Au25P",
+            "Au50P",
+            "Au100P",
+            "Au200P"
+        ],
+        "axes": [
+            "Time (min)",
+            "ln(At/A0)"
+        ],
+        "x_min": 0.0,
+        "x_max": 12.07,
+        "y_min": -3.92,
+        "y_max": 0.01
+    },
+    {
+        "image": "10.1021-acs.energyfuels.0c02012_Figure8_a.tiff",
+        "series": [
+            "50 W",
+            "100 W",
+            "150 W",
+            "200 W"
+        ],
+        "axes": [
+            "Time (min)",
+            "Cᵣ/Cᵢ"
+        ],
+        "x_min": 2.58,
+        "x_max": 60.11,
+        "y_min": 0.15,
+        "y_max": 1.0
+    },
+    {
+        "image": "10.1039_c0jm02744h_Figure5_b.tiff",
+        "series": [
+            "without PyPBI-wrapping",
+            "With PyPBI-wrapping"
+        ],
+        "axes": [
+            "Current Density (mA cm⁻²)",
+            "Power Density (mW cm⁻²)"
+        ],
+        "x_min": 0.86,
+        "x_max": 697.85,
+        "y_min": 0.23,
+        "y_max": 110.4
+    },
+    {
+        "image": "10.1021-ja808855v_Figure5.tiff",
+        "series": [
+            "[C₂H₄]",
+            "[C₄H₈]",
+            "[C₃H6]",
+            "[1-DMSO]",
+            "[2-DMSO]"
+        ],
+        "axes": [
+            "time/min",
+            "[X]t normalized to [1-DMSO]t=0 = 1"
+        ],
+        "x_min": 0.05060728744939271,
+        "x_max": 24.493927125506072,
+        "y_min": 0.03333333333333333,
+        "y_max": 2.8666666666666667
+    },
+    {
+        "image": "10.1021-acssuschemeng.7b02935_Figure8_c.tiff",
+        "series": [
+            "Pt₁Ag₁/NG",
+            "Pt₁Ag₁",
+            "Pt/C",
+            "Pt₂Ag₁/NG",
+            "Pt₁Ag2/NG"
+        ],
+        "axes": [
+            "Cycles",
+            "Normalized current / %"
+        ],
+        "x_min": -2.86,
+        "x_max": 505.71,
+        "y_min": 8.47,
+        "y_max": 101.36
+    },
+    {
+        "image": "10.1021-acs.iecr.8b02807_Figure4.tiff",
+        "series": [
+            "HDO of guaiacol",
+            "HDO of ESP oil",
+            "HDO of APPJCP0"
+        ],
+        "axes": [
+            "Coke yield (wt.%)",
+            "BET specific surface area (m²/g)"
+        ],
+        "x_min": 0,
+        "x_max": 47.77131782945737,
+        "y_min": 38.883495145631066,
+        "y_max": 78.88349514563106
+    },
+    {
+        "image": "10.1021-acscatal.9b02840_Figure6.tiff",
+        "series": [
+            "Pt₀.9nm",
+            "Pt₁.5nm",
+            "Pt₂.1nm"
+        ],
+        "axes": [
+            "C₂H₂ Conversion (%)",
+            "C₂H₄ Selectivity (%)"
+        ],
+        "x_min": 4.848484848484849,
+        "x_max": 80.3030303030303,
+        "y_min": 39.63636363636363,
+        "y_max": 83.63636363636364
+    },
+    {
+        "image": "10.1021-acssuschemeng.8b00129_Figure9.tiff",
+        "series": [
+            "Phenols",
+            "Furfural",
+            "HMF",
+            "LGO",
+            "2-acetyl-furan"
+        ],
+        "axes": [
+            "Catalyst reusing time",
+            "Selectivity (%)"
+        ],
+        "x_min": 0.9888888888888889,
+        "x_max": 4.0055555555555555,
+        "y_min": 0.2364066193853428,
+        "y_max": 95.27186761229315
+    },
+    {
+        "image": "10.1021-ie070295q_Figure3.tiff",
+        "series": [
+            "Methanol/Oil=6:1,KOH=1.00%",
+            "Methanol/Oil=6:1,KOH=0.75%",
+            "Methanol/Oil=5:1,KOH=1.00%"
+        ],
+        "axes": [
+            "Residence Time (min)",
+            "Methyl ester Yield (%)"
+        ],
+        "x_min": 1.4358108108108107,
+        "x_max": 10.050675675675675,
+        "y_min": 77.73760330578513,
+        "y_max": 98.81198347107438
+    },
+    {
+        "image": "10.1021-acs.est.2c06514_Figure2_c.tiff",
+        "series": [
+            "Tol",
+            "Tol-M"
+        ],
+        "axes": [
+            "Temperature (°C)",
+            "Toluene conversion (%)"
+        ],
+        "x_min": 73.74670184696569,
+        "x_max": 294.0633245382586,
+        "y_min": 0.0,
+        "y_max": 100.68027210884354
+    },
+    {
+        "image": "10.1021-nl3027636_Figure5_c.tiff",
+        "series": [
+            "4-octyne",
+            "cis-4-octene",
+            "trans-4-octene"
+        ],
+        "axes": [
+            "[amine] (mol L⁻¹)",
+            "Rel. Amount of Alkene (%)"
+        ],
+        "x_min": -0.0453235294117647,
+        "x_max": 1.0815294117647059,
+        "y_min": 54.04255319148936,
+        "y_max": 96.93617021276596
+    },
+    {
+        "image": "10.1039_c5cc07482g_Figure3.tiff",
+        "series": [
+            "Pt-C",
+            "PtNP/R-3DNG",
+            "PtNP/F-3DNG",
+            "PtNP/F-3DG"
+        ],
+        "axes": [
+            "Cycle number (n)",
+            "Current retention (%)"
+        ],
+        "x_min": 0.0,
+        "x_max": 1011.49,
+        "y_min": 21.08,
+        "y_max": 101.47
+    },
+    {
+        "image": "10.1021-ie070295q_Figure8.tiff",
+        "series": [
+            "Methyl ester Yield (%)"
+        ],
+        "axes": [
+            "Residence Time (min)",
+            "Methyl ester Yield (%)"
+        ],
+        "x_min": 1.67442,
+        "x_max": 13.55814,
+        "y_min": 54.69512,
+        "y_max": 78.29268
+    },
+    {
+        "image": "10.1021-jp3071585_Figure8_a.tiff",
+        "series": [
+            "DPA",
+            "BP",
+            "DPDA"
+        ],
+        "axes": [
+            "[PA]0 (mmol/ml)",
+            "r0 (mmol/min)"
+        ],
+        "x_min": 0.006896551724137931,
+        "x_max": 3.524137931034483,
+        "y_min": 0.0,
+        "y_max": 0.033028720626631855
+    },
+    {
+        "image": "10.1021-acscatal.2c02137_Figure9_b.tiff",
+        "series": [
+            "M100",
+            "M150",
+            "M200",
+            "M250"
+        ],
+        "axes": [
+            "Charge (C)",
+            "FFA Concentration (mM)"
+        ],
+        "x_min": -1.8518518518518519,
+        "x_max": 199.53703703703704,
+        "y_min": -0.1094224924012158,
+        "y_max": 12.145896656534955
+    },
+    {
+        "image": "10.1021-jacs.1c06238_Figure5_f.tiff",
+        "series": [
+            "CoPc-PDQ-COF",
+            "Co-PMOF",
+            "CuPcF8-CoPc-COF",
+            "NIPc-TFPN COF",
+            "CoPc-Cu-O",
+            "CoPc-PI-COF-1",
+            "TTF-Por(Co)-COF",
+            "CoPc-TTFCOF",
+            "Fe-PB"
+        ],
+        "axes": [
+            "Potential (V, RHE)",
+            "jCO (mA cm⁻²)"
+        ],
+        "x_min": -0.9037656903765691,
+        "x_max": -0.6297071129707112,
+        "y_min": -21.770833333333332,
+        "y_max": 0.0
+    },
+    {
+        "image": "10.1039_c0jm02744h_Figure5_a.tiff",
+        "series": [
+            "with PyPBI-wrapping",
+            "without PyPBI-wrapping"
+        ],
+        "axes": [
+            "Current Density (mA cm⁻²)",
+            "Cell Voltage (V)"
+        ],
+        "x_min": 0,
+        "x_max": 698.72,
+        "y_min": 0.12,
+        "y_max": 1.01
+    },
+    {
+        "image": "10.1021-acs.iecr.6b04337_Figure6_a.tiff",
+        "series": [
+            "10%Cu/Zn₃Al",
+            "20%Cu/Zn₃Al",
+            "30%Cu/Zn₃Al",
+            "40%Cu/Zn₃Al"
+        ],
+        "axes": [
+            "Temperature (K)",
+            "CO conversion (%)"
+        ],
+        "x_min": 452.5890410958904,
+        "x_max": 624.6438356164383,
+        "y_min": 32.055749128919864,
+        "y_max": 96.51567944250871
+    },
+    {
+        "image": "10.1021-jo061127v_Figure19_b.tiff",
+        "series": [
+            "[Cr]/cis-(R),(R)-1"
+        ],
+        "axes": [
+            "-Δδ / ppm",
+            "[Cr]/cis-(R),(R)-1"
+        ],
+        "x_min": 0.00016,
+        "x_max": 0.00995,
+        "y_min": 0.00781,
+        "y_max": 0.1901
+    },
+    {
+        "image": "10.1021-ja403671u_Figure11_a.tiff",
+        "series": [
+            "C6D40",
+            "C10D40",
+            "C16D40",
+            "BTMA20"
+        ],
+        "axes": [
+            "Time (h)",
+            "IEC (meq/g)"
+        ],
+        "x_min": 0.0,
+        "x_max": 1995.305164319249,
+        "y_min": 0.6229007633587786,
+        "y_max": 2.1
+    },
+    {
+        "image": "10.1021-acs.nanolett.9b02116_Figure6_b.tiff",
+        "series": [
+            "Pt/C",
+            "d-PtNi/C",
+            "oh-PtNi(Mo)/C"
+        ],
+        "axes": [
+            "Current Density (mA cm⁻²geo)",
+            "Potential (V)"
+        ],
+        "x_min": 36.8421052631579,
+        "x_max": 1994.7368421052631,
+        "y_min": 0.36390243902439023,
+        "y_max": 0.886829268292683
+    },
+    {
+        "image": "10.1021-jp407928m_Figure10_b.tiff",
+        "series": [
+            "Pt/CNT",
+            "SiO₂/Pt/CNT (TEOS)",
+            "SiO₂/Pt/CNT (MTEOS)"
+        ],
+        "axes": [
+            "Cycle number",
+            "Mass activity at 0.9 V / mA mg-Pt⁻¹"
+        ],
+        "x_min": 0.0,
+        "x_max": 20263.736263736264,
+        "y_min": 81.34796238244513,
+        "y_max": 225.5485893416928
+    },
+    {
+        "image": "10.1021-acs.iecr.7b02951_Figure12.tiff",
+        "series": [
+            "glycerol",
+            "1,3-PDO",
+            "1,2-PDO",
+            "1-PO",
+            "2-PO"
+        ],
+        "axes": [
+            "Pressure (MPa)",
+            "Con,Sel (%)"
+        ],
+        "x_min": 2.0,
+        "x_max": 7.0,
+        "y_min": 2.083333333333333,
+        "y_max": 55.97222222222222
+    },
+    {
+        "image": "10.1002-chem.201804419_Figure5_d.tiff",
+        "series": [
+            "γ-CD@C-dots+TMB+H₂O₂",
+            "TMB+H₂O₂",
+            "γ-CD@C-dots+TMB"
+        ],
+        "axes": [
+            "Time / min",
+            "Abs652nm"
+        ],
+        "x_min": 0.0,
+        "x_max": 40.27681660899654,
+        "y_min": 0.0034965034965034965,
+        "y_max": 0.4125874125874126
+    },
+    {
+        "image": "10.1021-acsaem.8b00665_Figure4_c.tiff",
+        "series": [
+            "NF",
+            "MoS₂/NF",
+            "Ni₃S₂/NF",
+            "MoS₂/Ni₃S₂/NF",
+            "p-MoS₂/Ni₃S₂/NF"
+        ],
+        "axes": [
+            "scan rate (mV s⁻¹)",
+            "ΔJ (mA cm⁻²)"
+        ],
+        "x_min": 10.268456375838927,
+        "x_max": 90.46979865771812,
+        "y_min": -0.02857142857142857,
+        "y_max": 5.3428571428571425
+    },
+    {
+        "image": "10.1039_c3ta13176a_Figure5.tiff",
+        "series": [
+            "pure KB",
+            "20 wt.% catalyst",
+            "45 wt.% catalyst"
+        ],
+        "axes": [
+            "Cycle number",
+            "Specific capacity/mAh g⁻¹"
+        ],
+        "x_min": 0.97,
+        "x_max": 5.02,
+        "y_min": 174.86,
+        "y_max": 6513.66
+    },
+    {
+        "image": "10.1016_j.molcata.2013.04.011_Figure5_b.tiff",
+        "series": [
+            "1200 rpm",
+            "1000 rpm",
+            "800 rpm",
+            "400 rpm"
+        ],
+        "axes": [
+            "Xylose conversion,%",
+            "Xylitol selectivity,%"
+        ],
+        "x_min": 21.37,
+        "x_max": 100.62,
+        "y_min": 82.12,
+        "y_max": 98.2
+    },
+    {
+        "image": "10.1021-nl504872s_Figure5_c.tiff",
+        "series": [
+            "IV",
+            "III",
+            "II"
+        ],
+        "axes": [
+            "Scan rate (mV s⁻¹)",
+            "j (mA cm⁻²)"
+        ],
+        "x_min": 38.80478087649402,
+        "x_max": 141.59362549800795,
+        "y_min": -0.004975124378109453,
+        "y_max": 0.9104477611940298
+    },
+    {
+        "image": "10.1021-ie100510m_Figure6.tiff",
+        "series": [
+            "Temperature at tip sampling tube [°C]"
+        ],
+        "axes": [
+            "bed height [mm]",
+            "Temperature at tip sampling tube [°C]"
+        ],
+        "x_min": 0.0,
+        "x_max": 121.94444,
+        "y_min": 368.37209,
+        "y_max": 392.55814
+    },
+    {
+        "image": "10.1021-acscatal.1c01868_Figure11.tiff",
+        "series": [
+            "Pt/CB",
+            "Pt/TiOₓ",
+            "Pt/WOₓ",
+            "Pt/NbO",
+            "Pt/TaOₓ",
+            "Pt/YOₓ",
+            "Pt/ZrOₓ"
+        ],
+        "axes": [
+            "d-band center / eV",
+            "Current density at 0.9 V / mA cm⁻²"
+        ],
+        "x_min": -3.828025477707006,
+        "x_max": -3.3987261146496817,
+        "y_min": 0.5899543378995434,
+        "y_max": 2.0730593607305936
+    },
+    {
+        "image": "10.1021-jp072243k_Figure7_a.tiff",
+        "series": [
+            "Cu",
+            "Ce"
+        ],
+        "axes": [
+            "distance along the line (nm)",
+            "atomic %"
+        ],
+        "x_min": 6.125461254612546,
+        "x_max": 37.93357933579336,
+        "y_min": 7.12694877505568,
+        "y_max": 94.87750556792874
+    },
+    {
+        "image": "10.1002-cssc.201601503_Figure2.tiff",
+        "series": [
+            "Pt/WOₓ-N₂",
+            "Pt/WOₓ-H₂",
+            "0.025AuPt/WOₓ-N₂",
+            "0.025AuPt/WOₓ-H₂"
+        ],
+        "axes": [
+            "Time (h)",
+            "Conversion (%)"
+        ],
+        "x_min": 0.47,
+        "x_max": 10.57,
+        "y_min": 9.25,
+        "y_max": 84.72
+    },
+    {
+        "image": "10.1038_s41467-022-33038-w_Figure9_d.tiff",
+        "series": [
+            "0.9%Pt₁+Ptn/Cu-CuZrOₓ",
+            "0.9%Ptn/Cu-CuZrOₓ"
+        ],
+        "axes": [
+            "Time (h)",
+            "GLAD Conversion (%)"
+        ],
+        "x_min": -0.01,
+        "x_max": 5.0,
+        "y_min": -0.38,
+        "y_max": 99.24
+    },
+    {
+        "image": "10.1002-adsc.200700132_Figure4_c.tiff",
+        "series": [
+            "octenes",
+            "aldehydes",
+            "branched amine",
+            "linear amine",
+            "enamine",
+            "aldol product"
+        ],
+        "axes": [
+            "t[min]",
+            "amount[%]"
+        ],
+        "x_min": 0.0,
+        "x_max": 240.6,
+        "y_min": 0.0,
+        "y_max": 99.74
+    },
+    {
+        "image": "10.1002-tcr.201800117_Figure34_a.tiff",
+        "series": [
+            "REM promoted CeO₂",
+            "pristine CeO₂"
+        ],
+        "axes": [
+            "Acidity / µmol NH₃ gcat",
+            "Rate of deactivation / % XMeOH h⁻¹"
+        ],
+        "x_min": 212.98,
+        "x_max": 396.18,
+        "y_min": 0.06,
+        "y_max": 0.25
+    },
+    {
+        "image": "10.1021-acs.energyfuels.0c02012_Figure8_d.tiff",
+        "series": [
+            "250 ppm",
+            "300 ppm",
+            "350 ppm",
+            "400 ppm"
+        ],
+        "axes": [
+            "Time (min)",
+            "Cᵣ/Cᵢ"
+        ],
+        "x_min": 0.10344827586206896,
+        "x_max": 60.51724137931034,
+        "y_min": 0.01529051987767584,
+        "y_max": 1.0091743119266054
+    },
+    {
+        "image": "10.1021-acs.est.2c06514_Figure4_a.tiff",
+        "series": [
+            "AC",
+            "AC-M(A+E+T)"
+        ],
+        "axes": [
+            "Temperature (°C)",
+            "Acetone conversion (%)"
+        ],
+        "x_min": 76.20689655172414,
+        "x_max": 180.17241379310343,
+        "y_min": 0.3597122302158273,
+        "y_max": 100.71942446043165
+    },
+    {
+        "image": "10.1021-ja505791r_Figure5_b.tiff",
+        "series": [
+            "CO₂RR",
+            "Methane/methanol"
+        ],
+        "axes": [
+            "CO Binding Strength [eV]",
+            "Onset potential [V] vs RHE"
+        ],
+        "x_min": -1.79002624671916,
+        "x_max": 0.13648293963254599,
+        "y_min": -1.2219780219780219,
+        "y_max": -0.2512820512820513
+    },
+    {
+        "image": "10.1021-jp710409g_Figure9.tiff",
+        "series": [
+            "WO₃/SBA-15(OA)",
+            "filtration"
+        ],
+        "axes": [
+            "t/h",
+            "Conversion of CPE/%"
+        ],
+        "x_min": 1.048951048951049,
+        "x_max": 23.834498834498834,
+        "y_min": 48.84393063583815,
+        "y_max": 100.0
+    },
+    {
+        "image": "10.1021-es801867y_Figure1.tiff",
+        "series": [
+            "CC-M-0",
+            "CC-Li-0.07",
+            "CC-Na-0.02",
+            "CC-K-0.02",
+            "CC-Rb-0.02",
+            "CC-Cs-0.02"
+        ],
+        "axes": [
+            "Temperature / °C",
+            "Conversion of N₂O / %"
+        ],
+        "x_min": 145.65217391304347,
+        "x_max": 407.60869565217394,
+        "y_min": 0.22271714922049,
+        "y_max": 100.22271714922049
+    },
+    {
+        "image": "10.1002-cssc.201400050_Figure8_a.tiff",
+        "series": [
+            "20000",
+            "40000",
+            "80000"
+        ],
+        "axes": [
+            "Temperature / °C",
+            "% CO conversion"
+        ],
+        "x_min": -85.44,
+        "x_max": 141.76,
+        "y_min": 1.05,
+        "y_max": 99.74
+    },
+    {
+        "image": "10.1021-acs.langmuir.9b03760_Figure6_b.tiff",
+        "series": [
+            "MoS₂/5 wt% SiC",
+            "MoS₂/10 wt% SiC",
+            "MoS₂/20 wt% SiC",
+            "1T/2H-MoS₂",
+            "SiC"
+        ],
+        "axes": [
+            "Time (min)",
+            "C/C₀"
+        ],
+        "x_min": 0.0,
+        "x_max": 50.15384615384615,
+        "y_min": 0.008064516129032258,
+        "y_max": 1.0120967741935485
+    },
+    {
+        "image": "10.1002-cssc.201400050_Figure4.tiff",
+        "series": [
+            "e",
+            "a",
+            "b",
+            "c",
+            "d"
+        ],
+        "axes": [
+            "Pore diameter / nm",
+            "dV/d(logD)"
+        ],
+        "x_min": -0.89,
+        "x_max": 91.72,
+        "y_min": 0.01,
+        "y_max": 2.12
+    },
+    {
+        "image": "10.1021-jp407928m_Figure6.tiff",
+        "series": [
+            "Pt/CNT",
+            "SiO₂/Pt/CNT(TEOS)",
+            "SiO₂/Pt/CNT(MTEOS)"
+        ],
+        "axes": [
+            "Relative pressure of water, p/p₀",
+            "Amount of H₂O adsorbed / molecules nm-2"
+        ],
+        "x_min": 0.008333333333333333,
+        "x_max": 0.9416666666666668,
+        "y_min": 0.329896907216495,
+        "y_max": 15.175257731958762
+    },
+    {
+        "image": "10.1021-acs.iecr.7b02951_Figure13.tiff",
+        "series": [
+            "glycerol",
+            "1,3-PDO",
+            "1,2-PDO",
+            "1-PO",
+            "2-PO"
+        ],
+        "axes": [
+            "time (h)",
+            "Con, Sel(%)"
+        ],
+        "x_min": 1.98039,
+        "x_max": 19.92157,
+        "y_min": 6.09091,
+        "y_max": 63.81818
+    },
+    {
+        "image": "10.1038_s41467-022-34797-2_Figure7.tiff",
+        "series": [
+            "CeO₂",
+            "Pt/CeO₂-550",
+            "Pt/CeO₂-800"
+        ],
+        "axes": [
+            "Temperature (°C)",
+            "NH₃ conversion (%)"
+        ],
+        "x_min": 100.0,
+        "x_max": 351.3,
+        "y_min": 0.53,
+        "y_max": 100.0
+    },
+    {
+        "image": "10.1002-aic.14764_Figure12.tiff",
+        "series": [
+            "Ar",
+            "With pre-reactor",
+            "Without pre-reactor"
+        ],
+        "axes": [
+            "Z/L [-]",
+            "Temperature [°C]"
+        ],
+        "x_min": -0.01,
+        "x_max": 0.98,
+        "y_min": 241.42,
+        "y_max": 252.54
+    },
+    {
+        "image": "10.1002-cssc.201900481_Figure3.tiff",
+        "series": [
+            "Mn,theo 1000:1",
+            "Mn,theo 500:1"
+        ],
+        "axes": [
+            "Mn /g mol⁻¹",
+            "p /-"
+        ],
+        "x_min": 22055.67,
+        "x_max": 85653.1,
+        "y_min": 0.18,
+        "y_max": 0.6
+    },
+    {
+        "image": "10.1002-chem.201601544_Figure9.tiff",
+        "series": [
+            "Pd₁Ag₃-HNs",
+            "Pd₁Ag₁-HNs",
+            "Pd₃Ag₁-HNs",
+            "Pd",
+            "Pd/C"
+        ],
+        "axes": [
+            "Z'/ohm",
+            "-Z''/ohm"
+        ],
+        "x_min": 2.61,
+        "x_max": 920.26,
+        "y_min": -1.62,
+        "y_max": 390.28
+    },
+    {
+        "image": "10.1021-acs.iecr.7b01406_Figure11_a.tiff",
+        "series": [
+            "Epichlorohydrin conv. (%)",
+            "Cyclic carbonate select. (%)"
+        ],
+        "axes": [
+            "CO₂ pressure (Bar)",
+            "Conversion and selectivity (%)"
+        ],
+        "x_min": 1.9701492537313432,
+        "x_max": 10.029850746268657,
+        "y_min": 29.93762993762994,
+        "y_max": 97.0893970893971
+    },
+    {
+        "image": "10.1021-acscatal.0c04360_Figure2_c.tiff",
+        "series": [
+            "NAD+ (Conversion)",
+            "1,4-NADH",
+            "1,6-NADH",
+            "Unknown"
+        ],
+        "axes": [
+            "Time (min)",
+            "Selectivity/Conversion (%)"
+        ],
+        "x_min": -0.38461538461538464,
+        "x_max": 120.76923076923077,
+        "y_min": 0.3389830508474576,
+        "y_max": 77.28813559322033
+    },
+    {
+        "image": "10.1021-acs.est.2c06514_Figure4_b.tiff",
+        "series": [
+            "EA",
+            "EA-M(A+E+T)"
+        ],
+        "axes": [
+            "Temperature (°C)",
+            "Ethyl acetate conversion (%)"
+        ],
+        "x_min": 75.17241379310344,
+        "x_max": 206.55172413793105,
+        "y_min": 0.0,
+        "y_max": 100.36101083032491
+    },
+    {
+        "image": "10.1016-j.molcata.2013.04.011_Figure9.tiff",
+        "series": [
+            "Ln k2"
+        ],
+        "axes": [
+            "Ln p(H₂)",
+            "Ln k2"
+        ],
+        "x_min": 3.0,
+        "x_max": 4.01,
+        "y_min": -5.12,
+        "y_max": -3.98
+    },
+    {
+        "image": "10.1021-acs.iecr.7b01406_Figure12_b.tiff",
+        "series": [
+            "ln (k)"
+        ],
+        "axes": [
+            "1/T × 10⁻³ K⁻¹",
+            "ln (k)"
+        ],
+        "x_min": 2.35923,
+        "x_max": 2.53462,
+        "y_min": -14.81944,
+        "y_max": -13.54514
+    },
+    {
+        "image": "10.1002-chem.200900733_Figure17.tiff",
+        "series": [
+            "acac (0.2 mM) + 10 equiv ZnL⁴ in DMSO/H₂O 1:2 (λmax at 294 nm)",
+            "acac (0.2 mM) + 200 equiv proline in DMSO ($\\mathdefault{λ_max} at 308 nm)"
+        ],
+        "axes": [
+            "t [h]",
+            "absorbance"
+        ],
+        "x_min": 0.04,
+        "x_max": 4.01,
+        "y_min": 0.04,
+        "y_max": 1.65
+    },
+    {
+        "image": "10.1002-cssc.201400050_Figure11_a.tiff",
+        "series": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g"
+        ],
+        "axes": [
+            "ln k",
+            "1000/T / K⁻¹"
+        ],
+        "x_min": -7,
+        "x_max": 0.7,
+        "y_min": 2.31,
+        "y_max": 5.32
+    },
+    {
+        "image": "10.1002-cctc.201500119_Figure9.tiff",
+        "series": [
+            "FDCA yield",
+            "DFF yield",
+            "HMF yield"
+        ],
+        "axes": [
+            "Time (h)",
+            "Percentage (%)"
+        ],
+        "x_min": 0.0,
+        "x_max": 14.06,
+        "y_min": 0.0,
+        "y_max": 92.5
+    },
+    {
+        "image": "10.1021-acs.langmuir.9b03760_Figure3_b.tiff",
+        "series": [
+            "1T/2H-MoS₂ light irradiation",
+            "2H-MoS₂ light irradiation",
+            "1T/2H-MoS₂ dark",
+            "2H-MoS₂ dark"
+        ],
+        "axes": [
+            "Time (min)",
+            "C/C₀"
+        ],
+        "x_min": -0.11940298507462686,
+        "x_max": 40.23880597014925,
+        "y_min": 0.15748031496062992,
+        "y_max": 1.0
+    },
+    {
+        "image": "10.1021-acsaem.0c00157_Figure6.tiff",
+        "series": [
+            "Flat Cu-Sn",
+            "3D-h Cu-Sn"
+        ],
+        "axes": [
+            "Sn coating time (s)",
+            "CO faradaic efficiency (%)"
+        ],
+        "x_min": 0.0,
+        "x_max": 60.52401746724891,
+        "y_min": 4.225352112676056,
+        "y_max": 90.4225352112676
+    },
+    {
+        "image": "10.1021-cs5020496_Figure7.tiff",
+        "series": [
+            "Au/γ-Fe₂O₃, SV = 32 300 L gAu⁻¹ h⁻¹",
+            "Au/γ-Fe₂O₃-C, SV = 32 300 L gAu⁻¹ h⁻¹",
+            "Au/α-Fe₂O₃, SV = 9 800 L gAu⁻¹ h⁻¹",
+            "Au/α-Fe₂O₃-C, SV = 2 500 L gAu⁻¹ h⁻¹"
+        ],
+        "axes": [
+            "Time (h)",
+            "CO conversion (%)"
+        ],
+        "x_min": 0,
+        "x_max": 99.42528735632185,
+        "y_min": 11.80327868852459,
+        "y_max": 93.44262295081967
+    },
+    {
+        "image": "10.1021-acs.energyfuels.8b01114_Figure10.tiff",
+        "series": [
+            "Total Alcohols",
+            "C18OH",
+            "C16OH",
+            "Alkanes",
+            "Fatty acids",
+            "Esters"
+        ],
+        "axes": [
+            "Reaction Time/h",
+            "Yield/wt%"
+        ],
+        "x_min": -0.4583333333333333,
+        "x_max": 18.0,
+        "y_min": 0.0,
+        "y_max": 83.0945558739255
+    },
+    {
+        "image": "10.1021-ja403671u_Figure9_a.tiff",
+        "series": [
+            "C6Dx",
+            "C10Dx",
+            "C16Dx",
+            "BTMAx"
+        ],
+        "axes": [
+            "IEC (meq./g)",
+            "Conductivity (mS/cm)"
+        ],
+        "x_min": 1.07458432304038,
+        "x_max": 2.7505938242280283,
+        "y_min": 1.9216710182767625,
+        "y_max": 10.25065274151436
+    },
+    {
+        "image": "10.1021-ef050085v_Figure4.tiff",
+        "series": [
+            "3.5 MPa",
+            "7.0 MPa"
+        ],
+        "axes": [
+            "C23+ conversion, %",
+            "Diesel (C₁₀-C₂₂)/naphtha (C₅-C₉) ratio"
+        ],
+        "x_min": 25.675675675675677,
+        "x_max": 84.27027027027027,
+        "y_min": 4.815533980582524,
+        "y_max": 10.381877022653722
+    },
+    {
+        "image": "10.1038_s41467-022-28843-2_Figure5_c.tiff",
+        "series": [
+            "$\\mathdefault{La₂Sr₂PtO_7+δ}$",
+            "Pt/WO₃",
+            "Pt Black"
+        ],
+        "axes": [
+            "Scan rate (mVs⁻¹)",
+            "Hydrogen desorption peak position (V vs RHE)"
+        ],
+        "x_min": 47.82609,
+        "x_max": 857.97101,
+        "y_min": 0.23454,
+        "y_max": 0.27796
+    },
+    {
+        "image": "10.3390-app2030641_Figure4.tiff",
+        "series": [
+            "Yield of biodiesel (%)"
+        ],
+        "axes": [
+            "Residence time (h)",
+            "Yield of biodiesel (%)"
+        ],
+        "x_min": 0.0051,
+        "x_max": 2.98469,
+        "y_min": -0.25316,
+        "y_max": 88.35443
+    },
+    {
+        "image": "10.1021-acscatal.0c04360_Figure3_a.tiff",
+        "series": [
+            "N₂, no catalyst",
+            "H₂, no catalyst",
+            "H₂, with catalyst"
+        ],
+        "axes": [
+            "Time (min)",
+            "C14-NADH (mM)"
+        ],
+        "x_min": 0.5438066465256798,
+        "x_max": 181.08761329305136,
+        "y_min": 0.18166089965397925,
+        "y_max": 0.5259515570934256
+    },
+    {
+        "image": "10.1021-acs.iecr.7b02951_Figure10.tiff",
+        "series": [
+            "glycerol",
+            "1,3-PDO",
+            "1,2-PDO",
+            "2-PO",
+            "1-PO"
+        ],
+        "axes": [
+            "Pt loading (%)",
+            "Con,Sel. (%)"
+        ],
+        "x_min": 0.5071138211382114,
+        "x_max": 4.007113821138212,
+        "y_min": 6.151832460732985,
+        "y_max": 56.544502617801044
+    },
+    {
+        "image": "10.1021-acscatal.0c04360_Figure2_b.tiff",
+        "series": [
+            "NAD+(Conversion)",
+            "1,4-NADH",
+            "1,6-NADH",
+            "Unknown"
+        ],
+        "axes": [
+            "Time (min)",
+            "Selectivity/Conversion (%)"
+        ],
+        "x_min": 0.0,
+        "x_max": 121.14285714285714,
+        "y_min": 0.0,
+        "y_max": 83.61774744027304
+    },
+    {
+        "image": "10.1039_c5cp00896d_Figure2_a.tiff",
+        "series": [
+            "Cr-HP(3)/TP",
+            "Cr-HP(0)/TP"
+        ],
+        "axes": [
+            "Time/h",
+            "NO Conversion/%"
+        ],
+        "x_min": 0.05,
+        "x_max": 13.93,
+        "y_min": 15.45,
+        "y_max": 76.85
+    },
+    {
+        "image": "10.1021-cs502000j_Figure6.tiff",
+        "series": [
+            "Relative Conversion"
+        ],
+        "axes": [
+            "Reduction Temperature (°C)",
+            "Relative Conversion"
+        ],
+        "x_min": 148.93617,
+        "x_max": 450.0,
+        "y_min": 42.37805,
+        "y_max": 100.60976
+    }
+]
