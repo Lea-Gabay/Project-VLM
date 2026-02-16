@@ -8,8 +8,8 @@ import matplotlib.pyplot as plt
 from PIL import Image
 import tempfile
 
-import objects_utils as o
-import verification_utils as v
+import utils.objects_utils as o
+import utils.verification_utils as v
 
 SEED = 5  # escolhe um número fixo
 np.random.seed(SEED)
@@ -105,6 +105,7 @@ def load_as_png(img_path):
     tmp = tempfile.NamedTemporaryFile(suffix=".png", delete=False)
     img.save(tmp.name)
     return tmp.name
+
 
 
 
