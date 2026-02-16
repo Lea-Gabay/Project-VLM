@@ -244,3 +244,15 @@ Output files:
 - Labels can also be sourced from `Resources/merged_catalysis.json`, where typical catalysis terms, expression terms, symbols, greek symbols, units, molecular names, reaction mechanisms, reaction types, and descriptors were aggregated from multiple LLMs
 - All numerical ranges are inclusive
 
+## Examples
+
+The `Examples/` directory contains 3 dataset examples demonstrating different plot characteristics and generation parameters.
+
+### Example Datasets Overview
+
+| Example | Description | Trend Type | Series | Points | Markers | Equation |
+|---------|-------------|-----------|--------|--------|---------|----------|
+| Example 1 | [Description] | [Type] | [n] | [range] | [types] | [Formula] |
+| Example 2 | [Description] | [Type] | [n] | [range] | [types] | [Formula] |
+| Example 3 | [Description] | [Type] | [n] | [range] | [types] | [Formula] |
+
