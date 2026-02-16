@@ -6,7 +6,7 @@ import random
 from PIL import Image
 
 
-import utils.configurations as c
+import configurations as c
 import utils.labelsandtext_utils as lt
 import utils.math_utils as m
 import utils.objects_utils as o
@@ -311,6 +311,7 @@ def generate_scatter_images(configs):
 
     p.save_json_outputs(configs['output_dir'], points_data, params_data)
     return points_data, params_data
+
 
 
 
