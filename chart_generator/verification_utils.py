@@ -166,4 +166,5 @@ def verify_text_overlap(fig, ax, point_margin=20):
                 print(f"Text '{t.get_text()}' overlaps a scatter point.")
                 return False
 
+
     return True
