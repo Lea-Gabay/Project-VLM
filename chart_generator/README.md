@@ -248,9 +248,9 @@ Output files:
 ## Examples
 
 Three dataset examples are provided, demonstrating different configurations and generation strategies.
-# Example 1: Simple with Width Range
+## Example 1: Simple with Width Range
 
-## Configuration
+### Configuration
 
 | Parameter | Value |
 |------------|--------|
@@ -288,7 +288,7 @@ Three dataset examples are provided, demonstrating different configurations and 
 
 ---
 
-## Data Generation Process
+### Data Generation Process
 
 The synthetic data is generated as follows:
 
@@ -321,9 +321,9 @@ y_{rescaled} = \text{rescale}(y, y_{min}, y_{max})
 ```
 ---
 
-# Example 2: Simple Standard
+## Example 2: Simple Standard
 
-## Configuration
+### Configuration
 
 | Parameter | Value |
 |------------|--------|
@@ -361,7 +361,7 @@ y_{rescaled} = \text{rescale}(y, y_{min}, y_{max})
 
 ---
 
-## Data Generation Process
+### Data Generation Process
 
 ```math
 x \sim U(x_{min}, x_{max})
@@ -383,9 +383,9 @@ y_{outlier} = y + U(-3\sigma, 3\sigma) \quad \text{with probability } 0.1
 
 ---
 
-# Example 3: Catalysis + LoRA Test
+## Example 3: Literature-Based Example
 
-## Configuration
+### Configuration
 
 | Parameter | Value |
 |------------|--------|
@@ -423,7 +423,7 @@ y_{outlier} = y + U(-3\sigma, 3\sigma) \quad \text{with probability } 0.1
 
 ---
 
-## Advanced Distribution Parameters
+### Advanced Distribution Parameters
 
 ```math
 \textbf{Points: } \text{LogN}(s = 0.649,\; loc = 2.09,\; scale = 4.2) \text{ truncated to } [3, 35]
@@ -435,9 +435,9 @@ y_{outlier} = y + U(-3\sigma, 3\sigma) \quad \text{with probability } 0.1
 
 ---
 
-## Data Generation Process
+### Data Generation Process
 
-### Linear
+#### Linear
 ```math
 y = a_1 x + a_0
 ```
@@ -453,7 +453,7 @@ y = a_2 x^2 + a_1 x + a_0
 a_2 \sim U(-0.02, -0.001), \quad a_1 \sim U(0.1, 2.0), \quad a_0 \sim U(0, 10)
 ```
 
-### Cubic
+#### Cubic
 ```math
 y = a_3 x^3 + a_2 x^2 + a_1 x + a_0
 ```
@@ -461,7 +461,7 @@ y = a_3 x^3 + a_2 x^2 + a_1 x + a_0
 a_3 \sim U(-0.01, 0.01), \quad a_2 \sim U(-0.1, 0.1), \quad a_1 \sim U(0.1, 1.0), \quad a_0 \sim U(0, 5)
 ```
 
-### Logarithmic
+#### Logarithmic
 ```math
 y = a \ln(x) + b
 ```
@@ -469,7 +469,7 @@ y = a \ln(x) + b
 a \sim U(0.5, 5.0), \quad b \sim U(0, 10)
 ```
 
-### Spline
+#### Spline
 ```math
 y = \text{CubicSpline}(x_{knots}, y_{knots})
 ```
@@ -483,7 +483,7 @@ Noise:
 y_{noise} \sim \mathcal{N}(0, \sigma^2), \quad \sigma \sim U(0.5, 1.0)
 ```
 
-# Literature-Based Example
+# Literature-Based Example (Parameters selection)
 
 This example was developed based on a statistical analysis of the real dataset. The analysis was conducted using the data provided in data.json together with the associated Python script. These resources were used to estimate the statistical distributions of key dataset features and to generate a synthetic dataset with similar structural properties.
 
@@ -516,11 +516,6 @@ Figure 2. Fitted probability distributions for dataset attributes.
 
 Figure 3. Goodness-of-fit evaluation and error analysis.
 
-<br> <img src="https://github.com/user-attachments/assets/2269ee5f-1e02-47b3-94bc-d1124b9e1e7d" width="90%" />
-
-Figure 4. Summary visualization of fitted statistical models.
-
-</div>
 
 ## 3. Comparison Between Original and Synthetic Datasets
 
