@@ -4,7 +4,7 @@ import matplotlib.colors as mcolors
 import matplotlib.pyplot as plt
 import numpy as np
 
-import math_utils as m
+import utils.math_utils as m
 
 SEED = 5  # escolhe um número fixo
 np.random.seed(SEED)
@@ -112,3 +112,4 @@ def color (color_value):
             # fallback se não for reconhecido
             color_value = str(color_value)
     return color_value
+
