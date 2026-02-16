@@ -246,13 +246,162 @@ Output files:
 
 ## Examples
 
-The `Examples/` directory contains 3 dataset examples demonstrating different plot characteristics and generation parameters.
+Three dataset examples are provided, demonstrating different configurations and generation strategies.
 
-### Example Datasets Overview
+### Example 1: Simple with Width Range
 
-| Example | Description | Trend Type | Series | Points | Markers | Equation |
-|---------|-------------|-----------|--------|--------|---------|----------|
-| **Example 1** | [Description] | [Type] | [n] | [range] | [types] | [Formula] |
-| Example 2 | [Description] | [Type] | [n] | [range] | [types] | [Formula] |
-| Example 3 | [Description] | [Type] | [n] | [range] | [types] | [Formula] |
+| Parâmetro | Valor |
+|-----------|-------|
+| **Nome da Função** | `generate_trend_points_rescaled` |
+| **Output Directory** | `synthetic_figures_simple_w_range` |
+| **Número de Imagens** | 1820 |
+| **Largura (polegadas)** | 10–15 |
+| **Proporção Altura** | 0.6–1.7 |
+| **Número de Séries** | 2–10 |
+| **Pontos por Série** | 5–30 |
+| **Tamanhos de Marcador** | 80, 100, 120, 140, 160, 180, 200, 220, 240, 260 |
+| **Tamanhos de Fonte** | 14, 16, 18, 20, 22, 24 |
+| **Marcadores Disponíveis** | o, s, ,, x, D, ^, v, *, h |
+| **Estilos de Linha** | -, --, -., : |
+| **Max Sobreposição Permitida** | 40% |
+| **Sobreposição (all_aligned)** | Uniforme: True/False (50%–50%) |
+| **Linhas Extra (extra_trend_line)** | Bernoulli: p=0 (nunca) |
+| **Preenchimento de Marcador (fill_marker)** | Uniforme: True/False (50%–50%) |
+| **Caixa Completa (full_box_area_plot)** | Uniforme: True/False (50%–50%) |
+| **Barras de Erro (if_error_bars)** | Uniforme: True/False (50%–50%) |
+| **Grade (if_grid)** | Bernoulli: p=0.05 (5%) |
+| **Linhas Verticais (if_line)** | Bernoulli: p=0 (nunca) |
+| **Notas (if_notes)** | Bernoulli: p=0.1 (10%) |
+| **Retângulo (if_rectangle)** | Bernoulli: p=0 (nunca) |
+| **Letras de Trama (plot_letters)** | Uniforme: True/False (50%–50%) |
+| **Mesmos Marcadores (same_markers)** | Uniforme: True/False (50%–50%) |
+| **Mesmo Nº Pontos (same_n_pts)** | Uniforme: True/False (50%–50%) |
+| **Mesma Linha de Tendência (same_trend_line)** | Uniforme: True/False (50%–50%) |
+| **Mostrar Legenda (show_box_legend)** | Bernoulli: p=1 (sempre) |
+| **Tipo de Tendência** | linear, quadratic, cubic, log, spline (uniforme) |
+| **Distribuição de Séries** | Uniforme contínua: [2, 10] |
+| **Distribuição de Pontos** | Uniforme contínua: [5, 30] |
+| **Tipos de Distribuição** | Uniforme (sem distribuições teóricas) |
+| **Fonte de Rótulos** | `Resources/processed_real_labels.json` |
+
+**Equação de Geração de Dados:**
+```
+x_norm ~ U(0, 1)
+y_poly = poly(x_norm) onde poly(x) = Σ c_i * x^i, c_i ~ U(-1, 1)
+y_noise ~ N(0, σ²) onde σ = 5
+y_outlier = y + U(-3σ, 3σ) com prob = 0.1
+x_rescaled = rescale(x_norm, x_min, x_max)
+y_rescaled = rescale(y, y_min, y_max)
+```
+
+---
+
+### Example 2: Simple Standard
+
+| Parâmetro | Valor |
+|-----------|-------|
+| **Nome da Função** | `generate_trend_points` |
+| **Output Directory** | `synthetic_figures_simple` |
+| **Número de Imagens** | 1820 |
+| **Largura (polegadas)** | 10–15 |
+| **Proporção Altura** | 0.6–1.7 |
+| **Número de Séries** | 2–10 |
+| **Pontos por Série** | 5–55 |
+| **Tamanhos de Marcador** | 80, 100, 120, 140, 160, 180, 200, 220, 240, 260 |
+| **Tamanhos de Fonte** | 14, 16, 18, 20, 22, 24 |
+| **Marcadores Disponíveis** | o, s, ,, x, D, ^, v, *, h |
+| **Estilos de Linha** | -, --, -., : |
+| **Max Sobreposição Permitida** | 60% |
+| **Sobreposição (all_aligned)** | Uniforme: True/False (50%–50%) |
+| **Linhas Extra (extra_trend_line)** | Bernoulli: p=0 (nunca) |
+| **Preenchimento de Marcador (fill_marker)** | Uniforme: True/False (50%–50%) |
+| **Caixa Completa (full_box_area_plot)** | Uniforme: True/False (50%–50%) |
+| **Barras de Erro (if_error_bars)** | Uniforme: True/False (50%–50%) |
+| **Grade (if_grid)** | Bernoulli: p=0.05 (5%) |
+| **Linhas Verticais (if_line)** | Bernoulli: p=0 (nunca) |
+| **Notas (if_notes)** | Bernoulli: p=0.1 (10%) |
+| **Retângulo (if_rectangle)** | Bernoulli: p=0 (nunca) |
+| **Letras de Trama (plot_letters)** | Uniforme: True/False (50%–50%) |
+| **Mesmos Marcadores (same_markers)** | Uniforme: True/False (50%–50%) |
+| **Mesmo Nº Pontos (same_n_pts)** | Uniforme: True/False (50%–50%) |
+| **Mesma Linha de Tendência (same_trend_line)** | Uniforme: True/False (50%–50%) |
+| **Mostrar Legenda (show_box_legend)** | Bernoulli: p=1 (sempre) |
+| **Tipo de Tendência** | linear, quadratic, cubic, log, spline (uniforme) |
+| **Distribuição de Séries** | Uniforme contínua: [2, 10] |
+| **Distribuição de Pontos** | Uniforme contínua: [5, 55] |
+| **Tipos de Distribuição** | Uniforme (sem distribuições teóricas) |
+| **Fonte de Rótulos** | `Resources/processed_real_labels.json` |
+
+**Equação de Geração de Dados:**
+```
+x ~ U(x_min, x_max)
+y_poly = poly(x) onde poly(x) = Σ c_i * x^i, c_i ~ U(-1, 1)
+y_noise ~ N(0, σ²) onde σ = 5
+y_outlier = y + U(-3σ, 3σ) com prob = 0.1
+```
+
+---
+
+### Example 3: Catalysis + LoRA Test
+
+| Parâmetro | Valor |
+|-----------|-------|
+| **Nome da Função** | `generate_trend_points3` |
+| **Output Directory** | `synthetic_figures_lora_test_1` |
+| **Número de Imagens** | 1820 |
+| **Largura (polegadas)** | 10–15 |
+| **Proporção Altura** | 0.699–3.2 |
+| **Número de Séries** | 1–9 |
+| **Pontos por Série** | 3–35 |
+| **Tamanhos de Marcador** | 80, 100, 120, 140, 160, 180, 200, 220, 240, 260 |
+| **Tamanhos de Fonte** | 12, 14, 16, 18, 20, 22, 24 |
+| **Marcadores Disponíveis** | o, s, ,, x, D, ^, v, *, h |
+| **Estilos de Linha** | -, --, -., : |
+| **Max Sobreposição Permitida** | 40% |
+| **Sobreposição (all_aligned)** | Uniforme: True/False (50%–50%) |
+| **Linhas Extra (extra_trend_line)** | Bernoulli: p=0 (nunca) |
+| **Preenchimento de Marcador (fill_marker)** | Uniforme: True/False (50%–50%) |
+| **Caixa Completa (full_box_area_plot)** | Uniforme: True/False (50%–50%) |
+| **Barras de Erro (if_error_bars)** | Uniforme: True/False (50%–50%) |
+| **Grade (if_grid)** | Uniforme: True/False (50%–50%) |
+| **Linhas Verticais (if_line)** | Uniforme: True/False (50%–50%) |
+| **Notas (if_notes)** | Uniforme: True/False (50%–50%) |
+| **Retângulo (if_rectangle)** | Uniforme: True/False (50%–50%) |
+| **Letras de Trama (plot_letters)** | Uniforme: True/False (50%–50%) |
+| **Mesmos Marcadores (same_markers)** | Uniforme: True/False (50%–50%) |
+| **Mesmo Nº Pontos (same_n_pts)** | Uniforme: True/False (50%–50%) |
+| **Mesma Linha de Tendência (same_trend_line)** | Uniforme: True/False (50%–50%) |
+| **Mostrar Legenda (show_box_legend)** | Uniforme: True/False (50%–50%) |
+| **Tipo de Tendência** | linear, quadratic, cubic, log, spline (uniforme) |
+| **Distribuição de Séries** | Normal truncada: N(μ=3.29, σ=1.52), [1, 9] |
+| **Distribuição de Pontos** | Log-Normal truncada: LogN(s=0.649, loc=2.09, scale=4.2), [3, 35] |
+| **Tipos de Distribuição** | Log-Normal (pontos) + Normal (séries) |
+| **Fonte de Rótulos** | `Resources/merged_catalysis.json` |
+
+**Parâmetros de Distribuição Avançados:**
+```
+Pontos: LogN(s=0.649, loc=2.09, scale=4.2) truncada em [3, 35]
+Séries: N(μ=3.29, σ=1.52) truncada em [1, 9]
+```
+
+**Equação de Geração de Dados:**
+```
+Tipo: linear
+  y_poly = a₁*x + a₀, a₁ ~ U(0.1, 2.0), a₀ ~ U(0, 10)
+
+Tipo: quadratic
+  y_poly = a₂*x² + a₁*x + a₀, a₂ ~ U(-0.02, -0.001), a₁ ~ U(0.1, 2.0), a₀ ~ U(0, 10)
+
+Tipo: cubic
+  y_poly = a₃*x³ + a₂*x² + a₁*x + a₀, a₃ ~ U(-0.01, 0.01), a₂ ~ U(-0.1, 0.1), a₁ ~ U(0.1, 1.0), a₀ ~ U(0, 5)
+
+Tipo: log
+  y_poly = a*ln(x) + b, a ~ U(0.5, 5.0), b ~ U(0, 10)
+
+Tipo: spline
+  y_poly = CubicSpline(x_knots, y_knots), y_knots ~ U(0, 100)
+
+y_noise ~ N(0, σ²) onde σ ~ U(0.5, 1.0)
+y_outlier = y + U(-3σ, 3σ) com prob ~ U(0.01, 0.08)
+```
 
