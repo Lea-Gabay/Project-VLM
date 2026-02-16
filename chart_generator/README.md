@@ -110,6 +110,7 @@ Handles axis label generation and text positioning. Loads labels from JSON and a
 Mathematical utilities for data generation and transformations.
 
 **Note:** for the points generation, different functions were considered, and the plotting function can handle all these functions with minimal adjustments. Namely, using the function "points_generator_lit_based", this functiom generate points based on the typical trends found in catalysis according to previous studies "Extracting kinetic information in catalysis: an automated tool for the exploration of small data", P. S. F. Mendes, J. React. Chem. Eng, 2022, 7, 142-155. 
+
 Some of the functions receive a range of x and y, and generate points only on this range for realistic output, e.g., the y being a percentage and having points between -1000 and -200.
 
 ### `style_utils.py`
