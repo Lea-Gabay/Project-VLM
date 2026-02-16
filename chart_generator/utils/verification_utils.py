@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 from PIL import Image
 
-import path_utils as p
+import utils.path_utils as p
 
 
 
@@ -168,3 +168,4 @@ def verify_text_overlap(fig, ax, point_margin=20):
 
 
     return True
+
