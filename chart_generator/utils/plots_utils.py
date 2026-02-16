@@ -6,13 +6,13 @@ import random
 from PIL import Image
 
 
-import configs_utils as c
-import labelsandtext_utils as lt
-import math_utils as m
-import objects_utils as o
-import path_utils as p
-import style_utils as s
-import verification_utils as v
+import utils.configurations as c
+import utils.labelsandtext_utils as lt
+import utils.math_utils as m
+import utils.objects_utils as o
+import utils.path_utils as p
+import utils.style_utils as s
+import utils.verification_utils as v
 
 SEED = 5  
 np.random.seed(SEED)
@@ -311,6 +311,7 @@ def generate_scatter_images(configs):
 
     p.save_json_outputs(configs['output_dir'], points_data, params_data)
     return points_data, params_data
+
 
 
 
