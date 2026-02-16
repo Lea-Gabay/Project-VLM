@@ -102,7 +102,7 @@ pip install numpy scipy scikit-learn matplotlib pillow
 
 ## Module Reference
 
-### configs_utils.py
+##### configs_utils.py
 Configuration management and series data generation.
 
 **Key functions:**
