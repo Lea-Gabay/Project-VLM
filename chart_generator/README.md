@@ -488,18 +488,21 @@ This example was developed based on a statistical analysis of the real dataset. 
 
 The generated dataset was then quantitatively compared with the original dataset using distribution fitting (based on SSE) and visually inspected through comparative plots.
 
-1. Distribution Fitting Results
-Feature	Best-Fit Distribution	Parameters	SSE
-Number of Series	Normal	μ = 3.37, σ = 1.53	0.745635209
-Max Points per Series	Log-Normal	s = 0.562, loc = -0.196, scale = 7.81	0.009085211
-Total Points	Log-Normal	s = 0.788, loc = 0.178, scale = 20.7	7.37893E-05
-Percentage of Overlap	Gamma	a = 0.447, scale = 15.9	0.008769583
-Original Width	Normal	μ = 600, σ = 146	5.40246E-06
-Original Height	Log-Normal	s ≈ 0	6.15642E-06
-Resolution	Normal	μ = 2.54e+05, σ = 8.57e+04	7.58721E-12
-Ratio	Log-Normal	s = 0.168, scale = 1.53	1.994798862
-Minimum Dimension	Normal	μ = 455, σ = 84.8	4.81756E-06
-2. Statistical Characterization of the Original Dataset
+## 1. Distribution Fitting Results
+
+| Feature                     | Best-Fit Distribution | Parameters                              | SSE            |
+|-----------------------------|----------------------|------------------------------------------|----------------|
+| Number of Series            | Normal               | μ = 3.37, σ = 1.53                      | 0.745635209    |
+| Max Points per Series       | Log-Normal           | s = 0.562, loc = -0.196, scale = 7.81   | 0.009085211    |
+| Total Points                | Log-Normal           | s = 0.788, loc = 0.178, scale = 20.7    | 7.37893E-05    |
+| Percentage of Overlap       | Gamma                | a = 0.447, scale = 15.9                 | 0.008769583    |
+| Original Width              | Normal               | μ = 600, σ = 146                        | 5.40246E-06    |
+| Original Height             | Log-Normal           | s ≈ 0                                   | 6.15642E-06    |
+| Resolution                  | Normal               | μ = 2.54e+05, σ = 8.57e+04              | 7.58721E-12    |
+| Ratio                       | Log-Normal           | s = 0.168, scale = 1.53                 | 1.994798862    |
+| Minimum Dimension           | Normal               | μ = 455, σ = 84.8                       | 4.81756E-06    |
+
+## 2. Statistical Characterization of the Original Dataset
 <div align="center"> <img src="https://github.com/user-attachments/assets/d7901cb4-e644-4fdc-ae79-c4ad57303f70" width="45%" /> <img src="https://github.com/user-attachments/assets/0201025f-a1c0-4626-9f96-e427a4efc8d8" width="45%" />
 
 Figure 1. Distribution analysis of key structural features of the original dataset.
@@ -517,7 +520,8 @@ Figure 3. Goodness-of-fit evaluation and error analysis.
 Figure 4. Summary visualization of fitted statistical models.
 
 </div>
-3. Comparison Between Original and Synthetic Datasets
+
+## 3. Comparison Between Original and Synthetic Datasets
 
 To validate the synthetic data generation process, the distributions of both datasets were compared visually.
 
