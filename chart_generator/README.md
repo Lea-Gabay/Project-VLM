@@ -48,6 +48,7 @@ All generation parameters are defined in `configurations.py`. Key settings inclu
 | `max_perc_overlap` | Maximum allowed overlap between elements (%) | `40` |
 | `labels_json` | Path to labels/metadata JSON file | `Resources/processed_real_labels.json` |
 | `output_dir` | Directory for generated figures | `synthetic_figures_simple_w_range` |
+| `objects` | Directory to sub-figures (figures from the real dataset) | `Respurces/Objects` |
 
 ### Randomization
 
