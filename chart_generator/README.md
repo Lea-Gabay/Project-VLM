@@ -252,7 +252,7 @@ The `Examples/` directory contains 3 dataset examples demonstrating different pl
 
 | Example | Description | Trend Type | Series | Points | Markers | Equation |
 |---------|-------------|-----------|--------|--------|---------|----------|
-| 'Example 1' | [Description] | [Type] | [n] | [range] | [types] | [Formula] |
+| Example 1 | [Description] | [Type] | [n] | [range] | [types] | [Formula] |
 | Example 2 | [Description] | [Type] | [n] | [range] | [types] | [Formula] |
 | Example 3 | [Description] | [Type] | [n] | [range] | [types] | [Formula] |
 
