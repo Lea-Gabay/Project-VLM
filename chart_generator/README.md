@@ -118,7 +118,7 @@ Configuration management and series data generation.
 
 ---
 
-##### math_utils.py
+### math_utils.py
 Mathematical utilities for data generation and transformations.
 
 **Key functions:**
@@ -138,7 +138,7 @@ Mathematical utilities for data generation and transformations.
 
 ---
 
-##### objects_utils.py
+### objects_utils.py
 Utilities for managing plot objects, including trend lines, annotations, and visual elements.
 
 **Key functions:**
@@ -154,7 +154,7 @@ Utilities for managing plot objects, including trend lines, annotations, and vis
 
 ---
 
-##### style_utils.py
+### style_utils.py
 Visual styling utilities for colors, markers, fonts, and plot appearance.
 
 **Key functions:**
@@ -170,7 +170,7 @@ Visual styling utilities for colors, markers, fonts, and plot appearance.
 
 ---
 
-##### path_utils.py
+### path_utils.py
 File system and JSON handling utilities for data I/O operations.
 
 **Key functions:**
@@ -184,7 +184,7 @@ File system and JSON handling utilities for data I/O operations.
 
 ---
 
-##### plots_utils.py
+### plots_utils.py
 Core plotting functions for creating and customizing scatter plots with trends and annotations.
 
 **Key functions:**
@@ -193,7 +193,7 @@ Core plotting functions for creating and customizing scatter plots with trends a
 
 ---
 
-##### verification_utils.py
+### verification_utils.py
 Data validation and visual verification utilities for quality assurance.
 
 **Key functions:**
@@ -202,7 +202,7 @@ Data validation and visual verification utilities for quality assurance.
 
 ---
 
-##### others_utils.py
+### others_utils.py
 Miscellaneous utility functions for data processing and transformation.
 
 **Key functions:**
@@ -211,7 +211,7 @@ Miscellaneous utility functions for data processing and transformation.
 
 ---
 
-##### labelsandtext_utils.py (referenced but not provided)
+### labelsandtext_utils.py (referenced but not provided)
 Handles axis label generation and text positioning. Loads labels from JSON metadata and assigns them to plots.
 
 **Key functions (inferred from usage):**
