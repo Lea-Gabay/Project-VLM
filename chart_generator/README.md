@@ -102,42 +102,124 @@ pip install numpy scipy scikit-learn matplotlib pillow
 
 ## Module Reference
 
-### `labelsandtext_utils.py`
-Handles axis label generation and text positioning. Loads labels from JSON and assigns them to plots.
+### `configs_utils.py`
+Configuration management and series data generation.
 
 **Key functions:**
-- `labels()` - Extract and assign labels for axes
+- `generate_series_data(configs)` - Generate randomized plot characteristics and return a configuration dictionary with all parameters for a single figure, including number of series, points, markers, font sizes, trend line settings, legend configuration, and axis ranges loaded from JSON labels.
+
+**Key parameters managed:**
+- Trend line type selection (linear, quadratic, cubic, logarithmic, spline)
+- Error bar configuration
+- Grid display settings
+- Legend and annotation options
+- Font and marker size selection
+- Plot letter annotations
+
+---
 
 ### `math_utils.py`
 Mathematical utilities for data generation and transformations.
 
-**Note:** for the points generation, different functions were considered, and the plotting function can handle all these functions with minimal adjustments. Namely, using the function "points_generator_lit_based", this functiom generate points based on the typical trends found in catalysis according to previous studies "Extracting kinetic information in catalysis: an automated tool for the exploration of small data", P. S. F. Mendes, J. React. Chem. Eng, 2022, 7, 142-155. 
-
-Some of the functions receive a range of x and y, and generate points only on this range for realistic output, e.g., the y being a percentage and having points between -1000 and -200.
-
-### `style_utils.py`
-Visual styling utilities, including font size selection and color management.
-
 **Key functions:**
-- `choose_font_size()` - Select a random font size from available options
+- `generate_trend_points(n_points, order, x_range, noise_level, outlier_prob)` - Generate synthetic data with polynomial trends, Gaussian noise, and random outliers
+- `generate_trend_points_rescaled(n_points, order, x_range, y_range, noise_level, outlier_prob)` - Generate trend data and rescale both x and y to specified ranges while maintaining trend characteristics
+- `generate_trend_points2(n_points, x2, x_min, trend_type, y_min, y_max, max_attempts)` - Generate data for multiple trend types (linear, quadratic, cubic, logarithmic, spline) with automatic rescaling to respect y-axis bounds
+- `generate_trend_points3(n_points, x2, trend_type, n_knots, x_values)` - Generate synthetic trend data with optional predefined x-values and spline interpolation
+- `rescale(arr, new_min, new_max)` - Linearly rescale an array to a new range
+- `order()` - Randomly select polynomial order (1, 2, or 3)
+- `generate_error_bars_percent(y)` - Generate symmetric error bars as a percentage of y-values
+- `overlap_calc(ax, eps_overlap)` - Calculate percentage of overlapping points in scatter plots using normalized coordinates and nearest neighbor analysis
+- `auto_scale(x_vals, y_vals, lim_ratio)` - Determine optimal axis scaling (linear or logarithmic) based on data range ratios
+- `inside_norm(mean, sd, low, high)` - Generate random numbers from a truncated normal distribution
+- `inside_log_norm(s, loc, scale, low, high)` - Generate random numbers from a truncated logarithmic normal distribution
 
-### `path_utils.py`
-File system and JSON handling utilities.
+**Note:** Multiple data generation functions are available to support different use cases. The `points_generator_lit_based` function generates points based on typical trends found in catalysis literature (reference: "Extracting kinetic information in catalysis: an automated tool for the exploration of small data", P. S. F. Mendes, J. React. Chem. Eng, 2022, 7, 142-155). Some functions accept x and y ranges to ensure realistic output within specified bounds.
 
-**Key functions:**
-- `json_load()` - Load JSON configuration files
-
-### `plots_utils.py`
-Core plotting functions for creating and customizing matplotlib figures.
+---
 
 ### `objects_utils.py`
-Utilities for managing plot objects (markers, lines, annotations).
+Utilities for managing plot objects, including trend lines, annotations, and visual elements.
+
+**Key functions:**
+- `add_trend_line(ax, x, coeffs, color, linestyle)` - Draw a polynomial trend line using precomputed coefficients
+- `add_trend_line2(ax, x, params, trend_type, color, linestyle)` - Draw smooth trend lines for linear, polynomial, logarithmic, or spline trends using stored parameters
+- `add_trend_line_extra(ax, x, y, order, color, linestyle, labels_json, l_size, m_size)` - Add an additional trend line with a legend label loaded from JSON metadata
+- `add_center_rectangle(ax, width_fraction, color, alpha)` - Add a centered rectangle overlay to the plot in normalized axis coordinates
+- `add_vertical_lines(ax, x_positions, color, linestyle, linewidth)` - Draw vertical lines spanning the full height of the plot
+- `object_choice(pasta, extensions)` - Randomly select an image file from a directory (supports .png, .jpg, .tiff)
+- `if_plot_letters(plot_letters, l_size, ax)` - Optionally add a plot letter (A, B, C, etc.) to the figure
+- `if_rectangle(if_rectangle, ax)` - Optionally add a centered rectangle with random styling
+- `if_line(if_line, ax)` - Optionally add a vertical line to the plot
+
+---
+
+### `style_utils.py`
+Visual styling utilities for colors, markers, fonts, and plot appearance.
+
+**Key functions:**
+- `random_color(mode)` - Generate random colors in specified modes: "color" (random RGB), "bw" (black), or "gray" (random grayscale)
+- `choose_marker(all_markers, used_markers, color_mode, same_markers, marker_style)` - Select a marker style with optional constraints (e.g., avoid duplicates, restrict by color mode)
+- `adaptive_marker_scale(marker_size)` - Automatically adjust legend marker scale based on scatter marker size
+- `choose_linestyle(all_styles)` - Choose a random line style from available options (solid, dashed, dash-dot, dotted)
+- `choose_font_size(letter_sizes)` - Select a random font size from a predefined list
+- `fig_size(configs)` - Generate a figure with random dimensions within configured ranges, including optional spine visibility
+- `grid(if_grid, ax)` - Toggle grid display with optional major/minor selection
+- `fullboxareaplot(full_box_area_plot, ax)` - Control plot spine visibility for full or minimal box appearance
+- `color(color_value)` - Convert color values (RGB tuples, arrays) to hex color strings
+
+---
+
+### `path_utils.py`
+File system and JSON handling utilities for data I/O operations.
+
+**Key functions:**
+- `json_load(path)` - Load JSON configuration and data files with UTF-8 encoding
+- `ensure_dir(path)` - Create a directory if it doesn't already exist
+- `save_json(data, path)` - Save data to a JSON file with proper directory creation and UTF-8 encoding
+- `safe_json_value(o)` - Convert non-serializable objects (NumPy types, arrays, etc.) to native Python types for JSON compatibility
+- `save_json_outputs(output_dir, points_data, params_data)` - Save point coordinates and generation parameters to separate JSON files (all_points.json and all_parameters.json)
+- `finalize_and_save_figure(fig, ax, output_path, configs, objects_dir, if_grid)` - Verify text overlap, optionally add background images, and save the final figure in TIFF format
+- `load_as_png(img_path)` - Load and convert an image to PNG format in a temporary file
+
+---
+
+### `plots_utils.py`
+Core plotting functions for creating and customizing scatter plots with trends and annotations.
+
+**Key functions:**
+- `plot_single_series(ax, serie_name, n_points_bg, configs, n_series, s_idx, same_markers, series_names_list, m_size, if_trend_line, same_trend_line, linestyle_marker_color, if_notes, color_mode, if_error_bars, used_markers, l_size, trend_type, fill_marker, same_n_pts, x_min, x_max, y_min, y_max)` - Create a scatter plot for a single data series with customizable markers, colors, error bars, and optional trend lines. Returns series metadata including point coordinates, marker style, and color.
+- `generate_scatter_images(configs)` - Main orchestration function that generates multiple synthetic scatter plots by iteratively: creating random figure sizes, loading axis labels from JSON, generating multiple data series with configurable trends, checking for visual overlaps and text collisions, optionally adding background images, and saving both the PNG/TIFF figure and metadata (points and parameters) to JSON files. Returns dictionaries containing all generated data and parameters.
+
+---
 
 ### `verification_utils.py`
-Data validation and consistency checking functions.
+Data validation and visual verification utilities for quality assurance.
+
+**Key functions:**
+- `find_largest_white_rect_and_paste(fig, ax, img_path, white_threshold, debug, output_path)` - Detect the largest fully white rectangle on the canvas, paste an image there (avoiding top and right edges), and save the result. Uses connected component analysis and histogram of oriented gradients to find optimal placement.
+- `verify_text_overlap(fig, ax, point_margin)` - Detect overlaps between text elements (legends, labels, annotations) and between text and scatter points. Returns True if no overlaps are detected, False otherwise. Uses bounding box collision detection in pixel coordinates.
+
+---
 
 ### `others_utils.py`
-Additional utility functions for general-purpose tasks.
+Miscellaneous utility functions for data processing and transformation.
+
+**Key functions:**
+- `process_labels(json_data)` - Parse and reorganize JSON label data from real annotated images into a standardized format. Extracts series names, axis names, and data ranges (x_min, x_max, y_min, y_max) for each image.
+- `main()` - Example script demonstrating how to load raw label data, process it, and save the results for use in synthetic figure generation.
+
+---
+
+### `labelsandtext_utils.py` (referenced but not provided)
+Handles axis label generation and text positioning. Loads labels from JSON metadata and assigns them to plots.
+
+**Key functions (inferred from usage):**
+- `labels(catalysis_json, n_series)` - Extract and assign realistic axis labels and series names from JSON metadata, along with appropriate axis ranges
+- `generate_plot_labels(catalysis_json, n_series, n_axes)` - Generate human-readable labels for data series and axes
+- `format_equation(params)` - Format trend equation for display as annotations
+- `random_plot_letter()` - Generate a random plot letter (A, B, C, etc.) for subplot identification
+- `handle_legend_or_labels(ax, fig, l_size, m_size, show_box_legend)` - Configure legend display and positioning
 
 ## Output
 
@@ -149,33 +231,16 @@ Each generated image includes:
 - Varied visual styles for dataset diversity
 - Metadata embedded in filenames or separate JSON logs
 
-## Customization Examples
-
-### Generate fewer images
-Edit `configurations.py`:
-```python
-configs['num_images'] = 500  # Instead of 1820
-```
-
-### Change output directory
-```python
-configs['output_dir'] = "my_synthetic_figures"
-```
-
-### Modify marker styles
-```python
-configs['all_markers'] = ["o", "s", "D"]  # Only circles, squares, diamonds
-```
-
-### Adjust overlap tolerance
-```python
-configs['max_perc_overlap'] = 20  # More strict overlap prevention
-```
+Output files:
+- **Images**: Saved in TIFF format with filename pattern `scatter_N.png`/`scatter_N.tiff`
+- **Points Data**: `all_points.json` - Contains x,y coordinates for all data series in each generated figure
+- **Parameters Data**: `all_parameters.json` - Contains complete metadata about plot generation parameters for each figure
 
 ## Notes
 
 - Figures are generated with randomized characteristics within the defined ranges
 - The fixed seed ensures reproducible results for testing and validation
-- Labels are sourced from `Resources/processed_real_labels.json` for realistic axis names and axes limits, which came from the annotated images.
-- Labels can also be sourced from `Resources/merged_catalysis.json`, where typical catalysis terms, expression terms, symbols, greek symbols, units, molecular names, reaction mechanisms, reaction types, and descriptors were asked to different LLMs and aggregated into a single JSON file.
+- Labels are sourced from `Resources/processed_real_labels.json` for realistic axis names and axes limits, which came from the annotated images
+- Labels can also be sourced from `Resources/merged_catalysis.json`, where typical catalysis terms, expression terms, symbols, greek symbols, units, molecular names, reaction mechanisms, reaction types, and descriptors were aggregated from multiple LLMs
 - All numerical ranges are inclusive
+
