@@ -1,7 +1,7 @@
 import json
 import os
 
-import path_utils as p
+import utils.path_utils as p
         
 
 def process_labels(json_data):
@@ -74,3 +74,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
