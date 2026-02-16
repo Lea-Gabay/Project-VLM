@@ -247,53 +247,77 @@ Output files:
 ## Examples
 
 Three dataset examples are provided, demonstrating different configurations and generation strategies.
+# Example 1: Simple with Width Range
 
-### Example 1: Simple with Width Range
+## Configuration
 
-| Parâmetro | Valor |
-|-----------|-------|
-| **Nome da Função** | `generate_trend_points_rescaled` |
+| Parameter | Value |
+|------------|--------|
+| **Function Name** | `generate_trend_points_rescaled` |
 | **Output Directory** | `synthetic_figures_simple_w_range` |
-| **Número de Imagens** | 1820 |
-| **Largura (polegadas)** | 10–15 |
-| **Proporção Altura** | 0.6–1.7 |
-| **Número de Séries** | 2–10 |
-| **Pontos por Série** | 5–30 |
-| **Tamanhos de Marcador** | 80, 100, 120, 140, 160, 180, 200, 220, 240, 260 |
-| **Tamanhos de Fonte** | 14, 16, 18, 20, 22, 24 |
-| **Marcadores Disponíveis** | o, s, ,, x, D, ^, v, *, h |
-| **Estilos de Linha** | -, --, -., : |
-| **Max Sobreposição Permitida** | 40% |
-| **Sobreposição (all_aligned)** | Uniforme: True/False (50%–50%) |
-| **Linhas Extra (extra_trend_line)** | Bernoulli: p=0 (nunca) |
-| **Preenchimento de Marcador (fill_marker)** | Uniforme: True/False (50%–50%) |
-| **Caixa Completa (full_box_area_plot)** | Uniforme: True/False (50%–50%) |
-| **Barras de Erro (if_error_bars)** | Uniforme: True/False (50%–50%) |
-| **Grade (if_grid)** | Bernoulli: p=0.05 (5%) |
-| **Linhas Verticais (if_line)** | Bernoulli: p=0 (nunca) |
-| **Notas (if_notes)** | Bernoulli: p=0.1 (10%) |
-| **Retângulo (if_rectangle)** | Bernoulli: p=0 (nunca) |
-| **Letras de Trama (plot_letters)** | Uniforme: True/False (50%–50%) |
-| **Mesmos Marcadores (same_markers)** | Uniforme: True/False (50%–50%) |
-| **Mesmo Nº Pontos (same_n_pts)** | Uniforme: True/False (50%–50%) |
-| **Mesma Linha de Tendência (same_trend_line)** | Uniforme: True/False (50%–50%) |
-| **Mostrar Legenda (show_box_legend)** | Bernoulli: p=1 (sempre) |
-| **Tipo de Tendência** | linear, quadratic, cubic, log, spline (uniforme) |
-| **Distribuição de Séries** | Uniforme contínua: [2, 10] |
-| **Distribuição de Pontos** | Uniforme contínua: [5, 30] |
-| **Tipos de Distribuição** | Uniforme (sem distribuições teóricas) |
-| **Fonte de Rótulos** | `Resources/processed_real_labels.json` |
+| **Number of Images** | 1820 |
+| **Width (inches)** | 10–15 |
+| **Height Ratio** | 0.6–1.7 |
+| **Number of Series** | 2–10 |
+| **Points per Series** | 5–30 |
+| **Marker Sizes** | 80, 100, 120, 140, 160, 180, 200, 220, 240, 260 |
+| **Font Sizes** | 14, 16, 18, 20, 22, 24 |
+| **Available Markers** | `o`, `s`, `x`, `D`, `^`, `v`, `*`, `h` |
+| **Line Styles** | `-`, `--`, `-.`, `:` |
+| **Maximum Allowed Overlap** | 40% |
+| **Overlap (all_aligned)** | Uniform: True/False (70%–30%) |
+| **Extra Lines (extra_trend_line)** | Bernoulli: p = 0 (never) |
+| **Marker Fill (fill_marker)** | Uniform: True/False (80%–20%) |
+| **Full Box (full_box_area_plot)** | Uniform: True/False (50%–50%) |
+| **Error Bars (if_error_bars)** | Uniform: True/False (15%–85%) |
+| **Grid (if_grid)** | Bernoulli: p = 0.05 (5%) |
+| **Vertical Lines (if_line)** | Bernoulli: p = 0 (never) |
+| **Notes (if_notes)** | Bernoulli: p = 0.1 (10%) |
+| **Rectangle (if_rectangle)** | Bernoulli: p = 0 (never) |
+| **Plot Letters (plot_letters)** | Uniform: True/False (50%–50%) |
+| **Same Markers (same_markers)** | Uniform: True/False (20%–80%) |
+| **Same Number of Points (same_n_pts)** | Uniform: True/False (70%–30%) |
+| **Same Trend Line (same_trend_line)** | Uniform: True/False (50%–50%) |
+| **Show Legend (show_box_legend)** | Bernoulli: p = 1 (always) |
+| **Trend Type** | - |
+| **Series Distribution** | Continuous Uniform: [2, 10] |
+| **Points Distribution** | Continuous Uniform: [5, 30] |
+| **Distribution Types** | Uniform (no theoretical distributions) |
+| **Label Source** | `Resources/processed_real_labels.json` |
 
-**Equação de Geração de Dados:**
-```
-x_norm ~ U(0, 1)
-y_poly = poly(x_norm) onde poly(x) = Σ c_i * x^i, c_i ~ U(-1, 1)
-y_noise ~ N(0, σ²) onde σ = 5
-y_outlier = y + U(-3σ, 3σ) com prob = 0.1
-x_rescaled = rescale(x_norm, x_min, x_max)
-y_rescaled = rescale(y, y_min, y_max)
+---
+
+## Data Generation Process
+
+The synthetic data is generated as follows:
+
+```math
+x_{norm} \sim U(0, 1)
 ```
 
+```math
+y_{poly} = \sum_i c_i x^i \quad \text{where } c_i \sim U(-1, 1)
+```
+
+```math
+y_{noise} \sim \mathcal{N}(0, \sigma^2), \quad \sigma = 5
+```
+
+With outliers:
+
+```math
+y_{outlier} = y + U(-3\sigma, 3\sigma) \quad \text{with probability } 0.1
+```
+
+Rescaling:
+
+```math
+x_{rescaled} = \text{rescale}(x_{norm}, x_{min}, x_{max})
+```
+
+```math
+y_{rescaled} = \text{rescale}(y, y_{min}, y_{max})
+```
 ---
 
 ### Example 2: Simple Standard
@@ -405,3 +429,6 @@ y_noise ~ N(0, σ²) onde σ ~ U(0.5, 1.0)
 y_outlier = y + U(-3σ, 3σ) com prob ~ U(0.01, 0.08)
 ```
 
+# Literature-based example
+
+To generate this example we base our knowledge 
