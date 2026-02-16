@@ -6,9 +6,9 @@ import numpy as np
 from scipy.interpolate import CubicSpline
 
 
-import labelsandtext_utils as lt
-import path_utils as p
-import style_utils as s
+import utils.labelsandtext_utils as lt
+import utils.path_utils as p
+import utils.style_utils as s
 
 SEED = 5  # escolhe um número fixo
 np.random.seed(SEED)
@@ -129,3 +129,4 @@ def if_line (if_line, ax):
     if if_line:
         value_normalized=np.random.uniform(0.2, 0.7)
         add_vertical_lines(ax, [value_normalized], color= s.random_color("color"), linestyle='--')
+
