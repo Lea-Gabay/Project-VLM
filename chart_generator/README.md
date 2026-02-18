@@ -204,7 +204,7 @@ Data validation and visual verification utilities for quality assurance.
 ---
 
 ### others_utils.py
-Miscellaneous utility functions for data processing and transformation.
+Utility functions for data processing and transformation.
 
 **Key functions:**
 - `process_labels(json_data)` - Parse and reorganize JSON label data from real annotated images into a standardized format. Extracts series names, axis names, and data ranges (x_min, x_max, y_min, y_max) for each image.
@@ -419,7 +419,7 @@ y_{outlier} = y + U(-3\sigma, 3\sigma) \quad \text{with probability } 0.1
 | **Series Distribution** | Truncated Normal: N(μ = 3.39, σ = 1.56), [1, 9] |
 | **Points Distribution** | Truncated Log-Normal: LogN(s = 0.562, loc = 0.196, scale = 7.81), [3, 35] |
 | **Distribution Types** | Log-Normal (points) + Normal (series) |
-| **Label Source** | `Resources/merged_catalysis.json` |
+| **Label Source** | `Resources/processed_real_labels.json` |
 | **Objects** | `Resources/Objects` |
 ---
 
