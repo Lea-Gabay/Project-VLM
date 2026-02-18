@@ -107,7 +107,7 @@ For each image, you'll calibrate both axes:
   <img
     src="https://github.com/user-attachments/assets/2896071c-fe55-472a-9ce8-80aef9b770ac"
     alt="GUI annotation interface"
-    width="200"
+    width="400"
   />
 </p>
 
