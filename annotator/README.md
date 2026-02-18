@@ -107,7 +107,7 @@ For each image, you'll calibrate both axes:
   <img
     src="https://github.com/user-attachments/assets/2896071c-fe55-472a-9ce8-80aef9b770ac"
     alt="GUI annotation interface"
-    width="400"
+    width="200"
   />
 </p>
 
@@ -127,7 +127,7 @@ Enter the names for X and Y axes (e.g., "Temperature", "Pressure")
   <img
     src="https://github.com/user-attachments/assets/db1efcd1-f006-4257-a8ae-3b40457844ec"
     alt="GUI annotation interface"
-    width="200"
+    width="400"
   />
 </p>
 
