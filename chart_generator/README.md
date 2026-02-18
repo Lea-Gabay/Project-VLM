@@ -266,19 +266,19 @@ Three dataset examples are provided, demonstrating different configurations and 
 | **Available Markers** | `o`, `s`, `x`, `D`, `^`, `v`, `*`, `h` |
 | **Line Styles** | `-`, `--`, `-.`, `:` |
 | **Maximum Allowed Overlap** | 40% |
-| **Overlap (all_aligned)** | Uniform: True/False (70%–30%) |
+| **Overlap (all_aligned)** | Bernoulli: p = 0.70 (70%) |
 | **Extra Lines (extra_trend_line)** | Bernoulli: p = 0 (never) |
-| **Marker Fill (fill_marker)** | Uniform: True/False (80%–20%) |
-| **Full Box (full_box_area_plot)** | Uniform: True/False (50%–50%) |
-| **Error Bars (if_error_bars)** | Uniform: True/False (15%–85%) |
+| **Marker Fill (fill_marker)** | Bernoulli: p = 0.80 (80%) |
+| **Full Box (full_box_area_plot)** | Uniform: True/False |
+| **Error Bars (if_error_bars)** | Bernoulli: p = 0.15 (15%) |
 | **Grid (if_grid)** | Bernoulli: p = 0.05 (5%) |
 | **Vertical Lines (if_line)** | Bernoulli: p = 0 (never) |
 | **Notes (if_notes)** | Bernoulli: p = 0.1 (10%) |
 | **Rectangle (if_rectangle)** | Bernoulli: p = 0 (never) |
-| **Plot Letters (plot_letters)** | Uniform: True/False (50%–50%) |
-| **Same Markers (same_markers)** | Uniform: True/False (20%–80%) |
-| **Same Number of Points (same_n_pts)** | Uniform: True/False (70%–30%) |
-| **Same Trend Line (same_trend_line)** | Uniform: True/False (50%–50%) |
+| **Plot Letters (plot_letters)** | Uniform: True/False |
+| **Same Markers (same_markers)** | Bernoulli: p = 0.20 (20%) |
+| **Same Number of Points (same_n_pts)** | Bernoulli: p = 0.70 (70%) |
+| **Same Trend Line (same_trend_line)** | Uniform: True/False |
 | **Show Legend (show_box_legend)** | Bernoulli: p = 1 (always) |
 | **Trend Type** | - |
 | **Series Distribution** | Continuous Uniform: [2, 10] |
@@ -339,19 +339,19 @@ y_{rescaled} = \text{rescale}(y, y_{min}, y_{max})
 | **Available Markers** | `o`, `s`, `x`, `D`, `^`, `v`, `*`, `h` |
 | **Line Styles** | `-`, `--`, `-.`, `:` |
 | **Maximum Allowed Overlap** | 60% |
-| **Overlap (all_aligned)** | Uniform: True/False (50%–50%) |
+| **Overlap (all_aligned)** | Uniform: True/False |
 | **Extra Lines (extra_trend_line)** | Bernoulli: p = 0 (never) |
-| **Marker Fill (fill_marker)** | Uniform: True/False (50%–50%) |
-| **Full Box (full_box_area_plot)** | Uniform: True/False (50%–50%) |
-| **Error Bars (if_error_bars)** | Uniform: True/False (50%–50%) |
+| **Marker Fill (fill_marker)** | Uniform: True/False |
+| **Full Box (full_box_area_plot)** | Uniform: True/False |
+| **Error Bars (if_error_bars)** | Uniform: True/False |
 | **Grid (if_grid)** | Bernoulli: p = 0.05 (5%) |
 | **Vertical Lines (if_line)** | Bernoulli: p = 0 (never) |
 | **Notes (if_notes)** | Bernoulli: p = 0.1 (10%) |
 | **Rectangle (if_rectangle)** | Bernoulli: p = 0 (never) |
-| **Plot Letters (plot_letters)** | Uniform: True/False (50%–50%) |
-| **Same Markers (same_markers)** | Uniform: True/False (50%–50%) |
-| **Same Number of Points (same_n_pts)** | Uniform: True/False (50%–50%) |
-| **Same Trend Line (same_trend_line)** | Uniform: True/False (50%–50%) |
+| **Plot Letters (plot_letters)** | Uniform: True/False |
+| **Same Markers (same_markers)** | Uniform: True/False |
+| **Same Number of Points (same_n_pts)** | Uniform: True/False |
+| **Same Trend Line (same_trend_line)** | Uniform: True/False |
 | **Show Legend (show_box_legend)** | Bernoulli: p = 1 (always) |
 | **Trend Type** | `linear`, `quadratic`, `cubic`, `log`, `spline` (uniform) |
 | **Series Distribution** | Continuous Uniform: [2, 10] |
@@ -401,36 +401,36 @@ y_{outlier} = y + U(-3\sigma, 3\sigma) \quad \text{with probability } 0.1
 | **Available Markers** | `o`, `s`, `x`, `D`, `^`, `v`, `*`, `h` |
 | **Line Styles** | `-`, `--`, `-.`, `:` |
 | **Maximum Allowed Overlap** | 40% |
-| **Overlap (all_aligned)** | Uniform: True/False (50%–50%) |
+| **Overlap (all_aligned)** | Bernoulli: p = 0.70 (70%) |
 | **Extra Lines (extra_trend_line)** | Bernoulli: p = 0 (never) |
-| **Marker Fill (fill_marker)** | Uniform: True/False (50%–50%) |
-| **Full Box (full_box_area_plot)** | Uniform: True/False (50%–50%) |
-| **Error Bars (if_error_bars)** | Uniform: True/False (50%–50%) |
-| **Grid (if_grid)** | Uniform: True/False (50%–50%) |
-| **Vertical Lines (if_line)** | Uniform: True/False (50%–50%) |
-| **Notes (if_notes)** | Uniform: True/False (50%–50%) |
-| **Rectangle (if_rectangle)** | Uniform: True/False (50%–50%) |
-| **Plot Letters (plot_letters)** | Uniform: True/False (50%–50%) |
-| **Same Markers (same_markers)** | Uniform: True/False (50%–50%) |
-| **Same Number of Points (same_n_pts)** | Uniform: True/False (50%–50%) |
-| **Same Trend Line (same_trend_line)** | Uniform: True/False (50%–50%) |
-| **Show Legend (show_box_legend)** | Uniform: True/False (50%–50%) |
+| **Marker Fill (fill_marker)** | Bernoulli: p = 0.80 (80%) |
+| **Full Box (full_box_area_plot)** | Uniform: True/False |
+| **Error Bars (if_error_bars)** | Bernoulli: p = 0.15 (15%) |
+| **Grid (if_grid)** | Bernoulli: p = 0.10 (10%) |
+| **Vertical Lines (if_line)** | Bernoulli: p = 0.20 (20%) |
+| **Notes (if_notes)** | Bernoulli: p = 0.25 (25%) |
+| **Rectangle (if_rectangle)** | Bernoulli: p = 0.20 (20%) |
+| **Plot Letters (plot_letters)** | Uniform: True/False|
+| **Same Markers (same_markers)** | Uniform: True/False |
+| **Same Number of Points (same_n_pts)** | Bernoulli: p = 0.70 (70%) |
+| **Same Trend Line (same_trend_line)** | Uniform: True/False |
+| **Show Legend (show_box_legend)** | Bernoulli: p = 0.90 (90%) |
 | **Trend Type** | `linear`, `quadratic`, `cubic`, `log`, `spline` (uniform) |
-| **Series Distribution** | Truncated Normal: N(μ = 3.29, σ = 1.52), [1, 9] |
-| **Points Distribution** | Truncated Log-Normal: LogN(s = 0.649, loc = 2.09, scale = 4.2), [3, 35] |
+| **Series Distribution** | Truncated Normal: N(μ = 3.39, σ = 1.56), [1, 9] |
+| **Points Distribution** | Truncated Log-Normal: LogN(s = 0.562, loc = 0.196, scale = 7.81), [3, 35] |
 | **Distribution Types** | Log-Normal (points) + Normal (series) |
 | **Label Source** | `Resources/merged_catalysis.json` |
-
+| **Objects** | `Resources/Objects` |
 ---
 
 ### Advanced Distribution Parameters
 
 ```math
-\textbf{Points: } \text{LogN}(s = 0.649,\; loc = 2.09,\; scale = 4.2) \text{ truncated to } [3, 35]
+\textbf{Points: } \text{LogN}(s = 0.562,\; loc = 0.196,\; scale = 7.81) \text{ truncated to } [3, 35]
 ```
 
 ```math
-\textbf{Series: } \mathcal{N}(\mu = 3.29,\; \sigma = 1.52) \text{ truncated to } [1, 9]
+\textbf{Series: } \mathcal{N}(\mu = 3.39,\; \sigma = 1.56) \text{ truncated to } [1, 9]
 ```
 
 ---
@@ -493,8 +493,8 @@ The generated dataset was then quantitatively compared with the original dataset
 
 | Feature                     | Best-Fit Distribution | Parameters                              | SSE            |
 |-----------------------------|----------------------|------------------------------------------|----------------|
-| Number of Series            | Normal               | μ = 3.37, σ = 1.53                      | 0.745635209    |
-| Max Points per Series       | Log-Normal           | s = 0.562, loc = -0.196, scale = 7.81   | 0.009085211    |
+| Number of Series            | Normal               | μ = 3.39, σ = 1.56                      | 0.745635209    |
+| Max Points per Series       | Log-Normal           | s = 0.562, loc = 0.196, scale = 7.81    | 0.009085211    |
 | Total Points                | Log-Normal           | s = 0.788, loc = 0.178, scale = 20.7    | 7.37893E-05    |
 | Percentage of Overlap       | Gamma                | a = 0.447, scale = 15.9                 | 0.008769583    |
 | Original Width              | Normal               | μ = 600, σ = 146                        | 5.40246E-06    |
