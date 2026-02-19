@@ -1,8 +1,8 @@
 # Project-VLM
 
-# Chart Data Extraction Toolkit: Supporting Resources for Chart extractiuon data with Visual Language Models
+# Chart Data Extraction Toolkit: Supporting Resources for Chart extraction data with Visual Language Models
 
-> **Note:** The code for the proposed model is available at [xlmexlab](https://github.com/Pocoyo7798/xlmexlab). This repository provides the supporting infrastructure used in our experiments, including annotation tools, synthetic chart generation, and baseline ready to run scripts.
+> **Note:** The code for the proposed model is available at [xlmexlab](https://github.com/Pocoyo7798/xlmexlab). This repository provides the supporting infrastructure used in our experiments, including annotation tools, synthetic chart generation, and baseline-ready-to-run scripts.
 
 ---
 
@@ -40,7 +40,7 @@ The **proposed model** and its training code are hosted separately at [xlmexlab]
 
 ## Dataset
 
-The annotated dataset of scatter plot images and their corresponding structured annoations is publicly available at:
+The annotated dataset of scatter plot images and their corresponding structured annotations is publicly available at:
 
 > **Dataset:** [`Data`](./Data)
 
@@ -67,9 +67,6 @@ Each baseline can be run independently. Please refer to [`/baselines/README.md`]
 The model proposed in our work is implemented within **[xlmexlab](https://github.com/Pocoyo7798/xlmexlab)**, a framework designed to build and run LLM- and VLM-based extraction pipelines. xlmexlab structures data extraction as iterative loops of prompt → model response → parsing, enabling a question-answering approach to information extraction. It supports flexible configuration of models, prompt templates, and parsing strategies, making it particularly well-suited for systematic comparison of Visual Language Models on chart data extraction tasks.
 
 We refer the reader to the xlmexlab repository for installation instructions, pipeline configuration, and inference details.
-
----
-
 
 
 <img width="1092" height="1390" alt="Screenshot 2026-02-12 114027" src="https://github.com/user-attachments/assets/170c299a-5ad1-4562-a2cf-c0c568b152dc" />
