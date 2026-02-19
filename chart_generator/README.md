@@ -1,4 +1,4 @@
-# Annotator
+# Chart generator
 
 A Python tool for generating synthetic annotated figures with configurable plot characteristics, markers, styles, and data series.
 
@@ -285,7 +285,8 @@ Three dataset examples are provided, demonstrating different configurations and 
 | **Points Distribution** | Continuous Uniform: [5, 30] |
 | **Distribution Types** | Uniform (no theoretical distributions) |
 | **Label Source** | `Resources/processed_real_labels.json` |
-
+|** Addition of a sub-image (object_addiction)**| Bernoulli: p = 0 (never) |
+| **Objects** | -- |
 ---
 
 ### Data Generation Process
@@ -358,7 +359,8 @@ y_{rescaled} = \text{rescale}(y, y_{min}, y_{max})
 | **Points Distribution** | Continuous Uniform: [5, 55] |
 | **Distribution Types** | Uniform (no theoretical distributions) |
 | **Label Source** | `Resources/processed_real_labels.json` |
-
+|** Addition of a sub-image (object_addiction)**| Bernoulli: p = 0 (never) |
+| **Objects** | --- |
 ---
 
 ### Data Generation Process
@@ -420,6 +422,7 @@ y_{outlier} = y + U(-3\sigma, 3\sigma) \quad \text{with probability } 0.1
 | **Points Distribution** | Truncated Log-Normal: LogN(s = 0.562, loc = 0.196, scale = 7.81), [3, 35] |
 | **Distribution Types** | Log-Normal (points) + Normal (series) |
 | **Label Source** | `Resources/processed_real_labels.json` |
+|** Addition of a sub-image (object_addiction)**| Bernoulli: p = 0.2 (20%) |
 | **Objects** | `Resources/Objects` |
 ---
 
