@@ -91,12 +91,12 @@ The input should be a folder containing the chart images (.png, .jpeg, or .tiff)
 
 The output is a .json file containing a nested dictionary with the structured information extracted from each figure.
 
-###### Prompt Template and Schema
+
 
 Chart extraction relies on:
-
+###### Prompt Template
 A prompt template defining how the model is instructed to interpret the chart. If no ```--prompt_template_path``` is provided, the system automatically selects a template from the internal ```TEMPLATE_REGISTRY``` based on the provided ```--vlm_model_name.```
-
+###### Prompt Schema
 A prompt schema defining the expected structured output format. To customize extraction for different types of charts, you can provide a schema file using:
 
 --prompt_schema_path path_to_schema.json
