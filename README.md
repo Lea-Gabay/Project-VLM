@@ -83,18 +83,17 @@ The training setup supports:
 - Configurable training hyperparameters.
 
 
-Argument	Description:
-
-|---|---|
-|--train_image_folder	| Folder containing training images |
-|--train_label_json	| JSON file mapping image names to structured labels |
-|--eval_image_folder	| Folder containing validation images |
-|--eval_label_json	| JSON file mapping validation image names to labels |
-|--query_file	| JSON file containing the extraction query/prompt |
-|--lora_config_path	| JSON file defining LoRA hyperparameters |
-|--train_config_path |	JSON file defining training hyperparameters |
-|--train_fraction |	Fraction or number of training samples to use (default: 1.0) |
-|--random_seed |	Random seed (default: 42) |
+| Argument | Description |
+|----------|-------------|
+| `--train_image_folder` | Folder containing training images |
+| `--train_label_json` | JSON file mapping image names to structured labels |
+| `--eval_image_folder` | Folder containing validation images |
+| `--eval_label_json` | JSON file mapping validation image names to labels |
+| `--query_file` | JSON file containing the extraction query/prompt |
+| `--lora_config_path` | JSON file defining LoRA hyperparameters |
+| `--train_config_path` | JSON file defining training hyperparameters |
+| `--train_fraction` | Fraction or number of training samples to use (default: 1.0) |
+| `--random_seed` | Random seed (default: 42) |
 
 To run this code:
 ```bash
