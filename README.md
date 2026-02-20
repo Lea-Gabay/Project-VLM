@@ -132,7 +132,7 @@ Where:
 
 - ```output_metrics.json``` is the file where evaluation results will be written.
 
-(note: ````predictions.json``` and ```ground_truth.json``` should follow the same structure as the one proposed on ```./Resources/schemas/image_extraction_schema.json``` file.)
+(note: ```predictions.json``` and ```ground_truth.json``` should follow the same structure as the one proposed on ```./Resources/schemas/image_extraction_schema.json``` file.)
 
 **Additional Options**
 ```--label-threshold'--series-threshold```
