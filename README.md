@@ -99,6 +99,16 @@ To run this code:
 ```bash
 pip install 
 cd
+python adapter.py \
+  --train_image_folder /path/to/train_images \
+  --train_label_json /path/to/train_labels.json \
+  --eval_image_folder /path/to/validation_images \
+  --eval_label_json /path/to/validation_labels.json \
+  --query_file /path/to/query.json \
+  --lora_config_path /path/to/lora_config.json \
+  --train_config_path /path/to/train_config.json \
+  --train_fraction 1.0 \
+  --random_seed 42
 ```
 
 
