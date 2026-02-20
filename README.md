@@ -16,7 +16,7 @@ The repository is organized into three independent modules, each with its own do
 |---|---|
 | [`/annotator`](./annotator/) | Manual and semi-automatic annotation tool for labeling scatter plot data |
 | [`/chart-generator`](./chart-generator/) | Synthetic scatter plot generation pipeline for dataset construction |
-| [`/baselines`](./baselines/) | Ready to run scripts for state-of-the-art VLM baselines |
+| [`/baseline_models`](./baseline_models/) | Ready to run scripts for state-of-the-art VLM baselines |
 
 The **proposed model** and its training code are hosted separately at [xlmexlab](<!-- INSERT LINK -->).
 
@@ -58,7 +58,7 @@ The `/baselines` module provides reproducible evaluation scripts for the followi
 - **Chart-RVR-3B**
 - **ChartVLM**
 
-Each baseline can be run independently. Please refer to [`/baselines/README.md`](./baselines/README.md) for environment setup, model weights, and execution instructions.
+Each baseline can be run independently. Please refer to [`/baselines/README.md`](./baseline_models/README.md) for environment setup, model weights, and execution instructions.
 
 ---
 
@@ -132,7 +132,7 @@ Where:
 
 - ```output_metrics.json``` is the file where evaluation results will be written.
 
-(note: ````predictions.json``` and ```ground_truth.json``` should follow the same structure as the one proposed on ``` ./Resources/schemas/image_extraction_schema.json``` file.)
+(note: ````predictions.json``` and ```ground_truth.json``` should follow the same structure as the one proposed on ```./Resources/schemas/image_extraction_schema.json``` file.)
 
 **Additional Options**
 ```--label-threshold'--series-threshold```
