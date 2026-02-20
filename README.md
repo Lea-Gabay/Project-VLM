@@ -97,9 +97,7 @@ Chart extraction relies on:
 ###### Prompt Template
 A prompt template defining how the model is instructed to interpret the chart. If no ```--prompt_template_path``` is provided, the system automatically selects a template from the internal ```TEMPLATE_REGISTRY``` based on the provided ```--vlm_model_name.```
 ###### Prompt Schema
-A prompt schema defining the expected structured output format. To customize extraction for different types of charts, you can provide a schema file using:
-
---prompt_schema_path path_to_schema.json
+A prompt schema defining the expected structured output format. To customize extraction for different types of charts, you can provide a schema file using ```--prompt_schema_path path_to_schema.json```
 
 
 **Additional Options**
@@ -134,11 +132,11 @@ Where:
 
 - ```output_metrics.json``` is the file where evaluation results will be written.
 
-(note: predictions.json and ground_truth.json should follow the same structure as the one proposed on file.)
+(note: ````predictions.json``` and ```ground_truth.json``` should follow the same structure as the one proposed on ``` ./Resources/schemas/image_extraction_schema.json``` file.)
 
 **Additional Options**
 ```--label-threshold'--series-threshold```
-Threshold for matching labels and series respectively, based on the Levensthen Ratio.
+Threshold for matching labels and series, respectively, based on the Levenshtein Ratio.
 
 ```--point-distance-threshold```
 Threshold for matching points based on Euclidean distance.
