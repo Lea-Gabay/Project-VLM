@@ -58,7 +58,7 @@ The `/baselines` module provides reproducible evaluation scripts for the followi
 - **Chart-RVR-3B**
 - **ChartVLM**
 
-Each baseline can be run independently. Please refer to [`/baselines/README.md`](./baseline_models/README.md) for environment setup, model weights, and execution instructions.
+Each baseline can be run independently. Please refer to [`/baseline_models/README.md`](./baseline_models/README.md) for environment setup, model weights, and execution instructions.
 
 ---
 
