@@ -84,6 +84,7 @@ The training setup supports:
 
 
 Argument	Description:
+
 |---|---|
 |--train_image_folder	| Folder containing training images |
 |--train_label_json	| JSON file mapping image names to structured labels |
