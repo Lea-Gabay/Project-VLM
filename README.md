@@ -125,7 +125,7 @@ The `/utilities` folder contains standalone helper scripts used across different
 - **`dataset_characterization.py`** — compares datasets with overlapping step histograms (numeric columns) and grouped percentage bar charts (categorical columns), auto-detecting common columns.
 - **`metric_comparison.py`** — produces histograms with KDE, boxplots with data points, and a summary Excel file (mean, std, median, count) per metric/section/dataset.
 
-Please refer to `/utilities/README.md` for usage instructions and argument details.
+Please refer to [`/Utilities/README.md`](./Utilities/README.md) for usage instructions and argument details.
 
 
 
