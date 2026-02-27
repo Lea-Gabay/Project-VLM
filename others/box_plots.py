@@ -1,6 +1,6 @@
 import os
 import json
-import numpy as np
+import argparse
 import pandas as pd
 import seaborn as sns
 import matplotlib.pyplot as plt
@@ -28,20 +28,21 @@ SECTION_RENAME = {
     "series": "Series",
     "axis": "Axis",
     "points": "Points",
-    "overall_points": "Overall Points"  # change name here if needed
+    "overall_points": "Overall Points"
 }
 
-def advanced_distribution_analysis(
-    files,
-    names,
-    colors,
-    output_folder="Results_plots_PUBLICATION_box_plots"
-):
+
+def advanced_distribution_analysis(files, names, colors, output_folder):
     os.makedirs(output_folder, exist_ok=True)
+
+    if not (len(files) == len(names) == len(colors)):
+        raise ValueError("files, names, and colors must have the same length.")
 
     palette = dict(zip(names, colors))
     sections = list(SECTION_RENAME.keys())
     all_rows = []
+
+    # Load Data
 
     for file, name in zip(files, names):
         with open(file, "r", encoding="utf-8") as jf:
@@ -59,16 +60,16 @@ def advanced_distribution_analysis(
                         })
 
     df = pd.DataFrame(all_rows)
-
     stats_results = []
 
+    # Plot + Statistical Analysis
+    
     for section in sections:
         section_label = SECTION_RENAME[section]
         df_section = df[df["Section"] == section_label]
 
         for metric in df_section["Metric"].unique():
             df_metric = df_section[df_section["Metric"] == metric]
-
 
             plt.figure(figsize=(14, 10))
 
@@ -80,8 +81,9 @@ def advanced_distribution_analysis(
                 inner=None,
                 cut=0,
                 linewidth=2,
-                orient='h'
+                orient="h"
             )
+
             for coll in ax.collections:
                 coll.set_alpha(0.4)
 
@@ -96,7 +98,7 @@ def advanced_distribution_analysis(
                 whiskerprops={"linewidth": 2},
                 medianprops={"linewidth": 2, "color": "black"},
                 showfliers=False,
-                orient='h'
+                orient="h"
             )
 
             sns.stripplot(
@@ -107,22 +109,16 @@ def advanced_distribution_analysis(
                 size=3,
                 jitter=True,
                 alpha=0.65,
-                orient='h'
+                orient="h"
             )
 
             plt.xlim(0, 1.0)
-            plt.xticks(rotation=0)
             plt.xlabel(f"{metric} ({section_label})")
             plt.tight_layout()
-            plt.savefig(
-                os.path.join(
-                    output_folder,
-                    f"violin_box_{section}_{metric.replace(' ', '_')}.png"
-                ),
-                dpi=300
-            )
-            plt.close()
 
+            filename = f"violin_box_{section}_{metric.replace(' ', '_')}.png"
+            plt.savefig(os.path.join(output_folder, filename), dpi=300)
+            plt.close()
 
             grouped = {
                 name: df_metric[df_metric["Dataset"] == name]["Value"].values
@@ -130,18 +126,16 @@ def advanced_distribution_analysis(
             }
 
             if len(grouped) >= 2:
-                # Kruskal–Wallis
                 kw_stat, kw_p = kruskal(*grouped.values())
 
                 stats_results.append({
-                    "Section": section,
+                    "Section": section_label,
                     "Metric": metric,
                     "Test": "Kruskal-Wallis",
                     "Statistic": kw_stat,
                     "p-value": kw_p
                 })
 
-                # Pairwise Wilcoxon
                 for (n1, v1), (n2, v2) in combinations(grouped.items(), 2):
                     min_len = min(len(v1), len(v2))
                     if min_len < 3:
@@ -150,68 +144,65 @@ def advanced_distribution_analysis(
                     w_stat, w_p = wilcoxon(v1[:min_len], v2[:min_len])
 
                     stats_results.append({
-                        "Section": section,
+                        "Section": section_label,
                         "Metric": metric,
                         "Test": f"Wilcoxon ({n1} vs {n2})",
                         "Statistic": w_stat,
                         "p-value": w_p
                     })
 
-    # =========================
-    # Save statistics
-    # =========================
     stats_df = pd.DataFrame(stats_results)
     stats_df.to_csv(
         os.path.join(output_folder, "statistical_tests_results.csv"),
         index=False
     )
 
-    print("Violin + box plots saved")
-    print("Statistical tests saved")
-
+    print(f"Results saved in: {os.path.abspath(output_folder)}")
     return df, stats_df
 
 
 
+def main():
+    parser = argparse.ArgumentParser(
+        description="Advanced distribution analysis with violin + box plots."
+    )
 
-files = [
-    r"C:/Users/Admin/OneDrive - Universidade de Lisboa/Tese/dataset2.0/data/results_eval/real_data_test_p_aligned_label-0.85_series-0.85_distance-0.05_per_image_metrics.json",
-    r"C:/Users/Admin/OneDrive - Universidade de Lisboa/Tese/dataset2.0/Comparasion/real_data_w_adapter_test_syn_43_label-0.85_series-0.85_distance-0.1_per_image_metrics.json",
-    r"C:/Users/Admin/OneDrive - Universidade de Lisboa/Tese/dataset2.0/Comparasion/real_data_w_adapter_test_syn_42_label-0.85_series-0.85_distance-0.1_per_image_metrics.json",
-    r"C:/Users/Admin/OneDrive - Universidade de Lisboa/Tese/dataset2.0/Comparasion/real_data_w_adapter_test_syn_41_label-0.85_series-0.85_distance-0.1_per_image_metrics.json",
-    r"C:/Users/Admin/OneDrive - Universidade de Lisboa/Tese/dataset2.0/Comparasion/real_data_w_adapter_test_syn_40_label-0.85_series-0.85_distance-0.1_per_image_metrics.json",
-    r"C:/Users/Admin/OneDrive - Universidade de Lisboa/Tese/dataset2.0/Comparasion/real_data_w_adapter_test_syn_39_label-0.85_series-0.85_distance-0.1_per_image_metrics.json",
-    r"C:/Users/Admin/OneDrive - Universidade de Lisboa/Tese/dataset2.0/Comparasion/real_data_w_adapter_test_syn_38_label-0.85_series-0.85_distance-0.1_per_image_metrics.json",
-    r"C:/Users/Admin/OneDrive - Universidade de Lisboa/Tese/dataset2.0/Comparasion/real_data_w_adapter_test_syn_9_label-0.85_series-0.85_distance-0.1_per_image_metrics.json"
-]
+    parser.add_argument(
+        "--files",
+        nargs="+",
+        required=True,
+        help="List of JSON metric files"
+    )
 
-names = [
-    "Real (Literature)",
-    "Synthetic (Range)",
-    "Synthetic (Simple)",
-    "Synthetic (Post-LoRA)",
-    "Synthetic (Pre-LoRA)",
-    "Synthetic (Randomized)",
-    "Synthetic (Fully Random)",
-    "Synthetic (Insprired on Literature))"
-]
+    parser.add_argument(
+        "--names",
+        nargs="+",
+        required=True,
+        help="Dataset names"
+    )
 
-colors = [
-    "#1b9e77",  # Real
-    "#a97eb1",  # Range
-    "#8fd49e",  # Simple
-    "#e2728e",  # Post-LoRA
-    "#dd78ac",  # Pre-LoRA
-    "#71b8c5",  # Randomized
-    "#e98f4b",  # Fully Random
-    "#b3aa70"   # Initial
-]
+    parser.add_argument(
+        "--colors",
+        nargs="+",
+        required=True,
+        help="Color for each dataset"
+    )
+
+    parser.add_argument(
+        "--output",
+        default="Results_plots",
+        help="Output folder"
+    )
+
+    args = parser.parse_args()
+
+    advanced_distribution_analysis(
+        files=args.files,
+        names=args.names,
+        colors=args.colors,
+        output_folder=args.output
+    )
 
 
-
-
-df_raw, stats = advanced_distribution_analysis(
-    files=files,
-    names=names,
-    colors=colors
-)
+if __name__ == "__main__":
+    main()
