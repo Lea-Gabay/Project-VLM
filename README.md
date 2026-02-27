@@ -32,7 +32,9 @@ The **proposed model** and its training code are hosted separately at [xlmexlab]
 │   └── README.md
 ├── baselines/          # Baseline model evaluation code
 │   └── README.md
-└── Data                # Publicly released dataset (see below)
+├── Data                # Publicly released dataset (see below)
+└── utilities/          # Data processing and analysis utilities
+    └── README.md
 
 ```
 
@@ -112,6 +114,18 @@ python adapter.py \
 ```
 
 
+## Utilities
+
+The `/utilities` folder contains standalone helper scripts used across different stages of the experimental workflow:
+
+- **`round_json.py`**: Post-processes metric JSON files by rounding numeric values with a precision-aware strategy, useful for cleaning results before publication.
+- **`split_dataset.py`**: Splits an annotated image dataset into train, test, and validation subsets, supporting both absolute size and ratio-based partitioning.
+- **`SHAP_Values.ipynb`**: Jupyter notebook for SHAP-based interpretability analysis of model predictions, helping diagnose model behaviour across different chart types.
+- **`violin_box_analysis.py`** — generates violin + box + strip plots per metric/section, and runs Kruskal-Wallis and pairwise Wilcoxon tests, saving results to a CSV.
+- **`dataset_characterization.py`** — compares datasets with overlapping step histograms (numeric columns) and grouped percentage bar charts (categorical columns), auto-detecting common columns.
+- **`metric_comparison.py`** — produces histograms with KDE, boxplots with data points, and a summary Excel file (mean, std, median, count) per metric/section/dataset.
+
+Please refer to `/utilities/README.md` for usage instructions and argument details.
 
 
 
