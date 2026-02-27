@@ -1,4 +1,4 @@
-# /utilities — Data Processing & Analysis Utilities
+# Data Processing & Analysis Utilities
 
 This folder contains auxiliary scripts and notebooks used for data preprocessing, dataset management, statistical analysis, and model interpretability. These tools are independent of the main pipeline and can be used at different stages of the experimental workflow.
 
@@ -17,7 +17,7 @@ This folder contains auxiliary scripts and notebooks used for data preprocessing
 
 ---
 
-## `round_json.py` — Smart JSON Rounding
+#### `round_json.py` — Smart JSON Rounding
 
 Rounds all numeric values in a JSON file using a precision-aware strategy: numbers ≥ 1 are rounded to a fixed number of decimal places, while numbers between 0 and 1 are rounded to a given number of significant digits. Useful for cleaning up metric result files before sharing or publishing.
 
@@ -37,7 +37,7 @@ python round_json.py input.json output.json -d 2
 
 ---
 
-## `split_dataset.py` — Dataset Splitter
+#### `split_dataset.py` — Dataset Splitter
 
 Splits an annotated image dataset into train, test, and validation subsets. Images and their corresponding metadata entries are matched via a JSON file, then randomly distributed according to either absolute counts or proportional ratios.
 
@@ -91,7 +91,7 @@ output/
 
 ---
 
-## `violin_box_analysis.py` — Distribution Analysis with Statistical Tests
+#### `violin_box_analysis.py` — Distribution Analysis with Statistical Tests
 
 Generates combined violin + boxplot + strip plot figures for each metric and section found in the JSON result files. Also runs non-parametric statistical tests (Kruskal-Wallis across all groups, and pairwise Wilcoxon signed-rank tests) and saves all results to a CSV file.
 
@@ -123,7 +123,7 @@ python violin_box_analysis.py \
 
 ---
 
-## `dataset_characterization.py` — Dataset Characterization Plots
+#### `dataset_characterization.py` — Dataset Characterization Plots
 
 Compares multiple datasets visually by plotting overlapping step histograms for numeric columns and grouped percentage bar charts for categorical columns. Automatically detects and uses only columns common across all provided datasets.
 
@@ -153,7 +153,7 @@ python dataset_characterization.py \
 
 ---
 
-## `metric_comparison.py` — Metric Comparison with Summary Statistics
+#### `metric_comparison.py` — Metric Comparison with Summary Statistics
 
 Loads multiple JSON metric result files and generates histograms with KDE, boxplots with individual data points overlaid, and a summary statistics Excel file (count, mean, std, median) per section, metric, and dataset.
 
@@ -191,7 +191,7 @@ output/
 
 ---
 
-## `SHAP_Values.ipynb` — Model Interpretability
+#### `SHAP_Values.ipynb` — Model Interpretability
 
 Performs SHAP (SHapley Additive exPlanations) analysis to interpret model predictions and identify which input features contribute most to the extraction results. Intended to be run after model inference and can help diagnose failure modes or understand model behaviour across chart types.
 
@@ -201,7 +201,7 @@ jupyter notebook SHAP_Values.ipynb
 
 ---
 
-## Dependencies
+#### Dependencies
 
 ```bash
 pip install pandas numpy matplotlib seaborn scipy openpyxl jupyter shap
