@@ -1,3 +1,5 @@
+
+import argparse
 import matplotlib.pyplot as plt
 import seaborn as sns
 import pandas as pd
@@ -139,32 +141,47 @@ def process_multiple_datasets(files, names, colors, output_folder="characterizat
 
     print(f"All plots saved in: {base_out.resolve()}")
 
-# --- Example usage ---
-if __name__ == "__main__":
-    files = [
-        r"C:/Users/Admin/OneDrive - Universidade de Lisboa/Tese/Criação de um dataset real/images_data_2.json",
-        r"C:/Users/Admin/OneDrive - Universidade de Lisboa/Tese/dataset2.0/data/characterization/synthetic_figures_lora_test_1_original.json",
-        r"C:/Users/Admin/OneDrive - Universidade de Lisboa/Tese/dataset2.0/data/characterization/synthetic_figures_atoa_total.json",
-        r"C:/Users/Admin/OneDrive - Universidade de Lisboa/Tese/dataset2.0/data/characterization/synthetic_figures_lora_test_random.json",
-        r"C:/Users/Admin/OneDrive - Universidade de Lisboa/Tese/dataset2.0/data/characterization/synthetic_figures_sem_lora.json",
-        r"C:/Users/Admin/OneDrive - Universidade de Lisboa/Tese/dataset2.0/data/characterization/synthetic_figures_w_lora.json",
-        r"C:/Users/Admin/OneDrive - Universidade de Lisboa/Tese/dataset2.0/data/characterization/synthetic_figures_simple.json",
-        r"C:/Users/Admin/OneDrive - Universidade de Lisboa/Tese/dataset2.0/data/characterization/synthetic_figures_simple_w_range.json",
-        # add more JSONs if needed
-    ]
-    names = ["Literature-based dataset", "Synthetic Dataset (1st dataset)", "Synthetic Dataset(Completely random)", "Synthetic Dataset (w/some level of randomness)", "Synthetic Dataset (pre LoRA)", "Synthetic Dataset (pos LoRA)", "Synthetic Dataset (simple)", "Synthetic Dataset (simple w/range)" ]
-    colors = [
-    "#4c4e3e",  # Real Dataset - strong green (stands out)
-     # Synthetic Points - burnt orange
-    "#9c9c9c",  # Synthetic Label - purple
-    "#a3cc7a", 
-    "#63976e",   # Synthetic Ratios - pink
-    "#FFB9F6",  # Real Dataset - strong green (stands out)
-    "#bb5bb3",  # Synthetic Points - burnt orange
-    "#8cc2f5",  # Synthetic Label - purple
-    "#4a80be"   # Synthetic Ratios - pink
-]  # greenish, orange pastel
+def main():
+    parser = argparse.ArgumentParser(description="Compare multiple dataset JSON files.")
 
-    process_multiple_datasets(files, names, colors)
+    parser.add_argument(
+        "--files",
+        nargs="+",
+        required=True,
+        help="List of JSON files"
+    )
+
+    parser.add_argument(
+        "--names",
+        nargs="+",
+        required=True,
+        help="List of dataset names"
+    )
+
+    parser.add_argument(
+        "--colors",
+        nargs="+",
+        required=True,
+        help="List of colors for each dataset"
+    )
+
+    parser.add_argument(
+        "--output",
+        default="characterization_plots",
+        help="Output folder"
+    )
+
+    args = parser.parse_args()
+
+    process_multiple_datasets(
+        args.files,
+        args.names,
+        args.colors,
+        args.output
+    )
+
+
+if __name__ == "__main__":
+    main()
 
 
